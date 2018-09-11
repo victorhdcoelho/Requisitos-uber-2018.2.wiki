@@ -1,4 +1,4 @@
-<img scr="https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/imagens/LogoPrincipal.jpg" width=600px heigth=200px>
+![<style="display: block; margin: 0 auto;width=400px heigth=100px>](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/imagens/LogoPrincipal.jpg)
 
 # Bem-vindo a Requisitos-uber-2018.2 wiki!
 Para contribuir com esse repositório deve-se seguir as seguinte regras:
