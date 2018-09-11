@@ -1,1 +1,0 @@
-[RichPictures](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/tree/master/docs/RichPicture)
