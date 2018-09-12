@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |11/09/2018|1.0|Criação e Adição de conteudos|Davi Alves|
+|11/09/2018|1.1|Adição de conteúdo introdutório|João Pedro|
 
 ## Versões
 
