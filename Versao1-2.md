@@ -1,0 +1,21 @@
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|18/09/2018|1.0|Criação e Adição de conteudos|Davi Alves|
+
+## Versão 1.2
+
+### Passageiro Bag SUV 
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1.2/PassageiroBagSUV_1.png)
+### Passageiro Black
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1.2/PassageiroBlack_1.png)
+### Passageiro geral
+#### 1.0
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1.2/passageiro-geral_2.png)
+#### 1.1
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1.2/PassageiroGeral_2.jpg)
+#### 1.2
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1.2/PassageiroGeral_3.png)
+### Passageiro Pool
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1.2/PassageiroPool_1.png)
+### Passageiro X
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1.2/PassageiroX_1.png)

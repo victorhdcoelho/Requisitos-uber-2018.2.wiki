@@ -12,4 +12,4 @@ Estes desenhos são realizados durante o estágio de pré-análise (como artefad
 
 ## [Versão 1.1](Versao1-1)
 
-[Versão 1.2](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/tree/master/docs/RichPicture/versao1.2)
+## [Versão 1.2](Versao1-2)
