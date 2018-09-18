@@ -10,16 +10,16 @@
 * Passageiro e Motorista
 
 ### Recursos: 
-* Carro, Celular, [Corrida](corrida), Aplicativo, Conexão com a Internet.
+* Carro, Celular, [Corrida](Viagem), Aplicativo, Conexão com a Internet.
 
 ### Episódios: 
 * Passageiro solicita cancelamento
 * Passageiro recebe informações acerca do cancelamento
 * Passageiro é informado se pagará um valor por [cancelar a viagem](cancelar-viagem) e qual é este valor
 * Passageiro confirma cancelamento
-* Passageiro está apto a solicitar nova viagem
-* Motorista recebe a informação da viagem cancelada
-* Motorista está apto a receber novas viagens
+* Passageiro está apto a solicitar nova [viagem](Viagem)
+* Motorista recebe a informação da [viagem](Viagem) cancelada
+* Motorista está apto a receber novas [viagens](Viagem)
 
 ### Restrições: 
 * O passageiro deve ter solicitado a viagem
@@ -27,7 +27,7 @@
 * A taxa de cancelamento deve ser aplicada quando o passageiro cancela a viagem mais de 5 minutos depois de chamá-la
 * A taxa de cancelamento não deve ser aplicada ao passageiro, caso o motorista esteja mais de 5 minutos atrasado
 * A taxa de cancelamento não deve ser aplicada ao passageiro, caso o aplicativo detecte que o motorista não está se deslocando ao local partida
-* Passageiros que cancelem muitas viagens em um curto período de tempo começam a ser taxados por novos cancelamentos, independente das restrições acima
+* Passageiros que [cancelem muitas viagens](cancelar-viagem) em um curto período de tempo começam a ser taxados por novos cancelamentos, independente das restrições acima
 ### Exceções: 
 * Celular deixa de funcionar
 * Aplicativo trava
