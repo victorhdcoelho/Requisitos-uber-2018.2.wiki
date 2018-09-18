@@ -1,1 +1,3 @@
-[Cenario 001]()
+* [Cenário 001 - Cancelar Viagem (Passageiro)](cancelar-viagem-passageiro)
+* [Cenário 002 - Cancelar Viagem (Motorista)](cancelar-viagem-motorista)
+* [Cenário 003 - Cancelar Viagem (Em Andamento)](cancelar-viagem-andamento)
