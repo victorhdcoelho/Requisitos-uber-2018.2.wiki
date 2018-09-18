@@ -2,6 +2,7 @@
 |----|------|---------|-----|
 |18/09/2018|1.0|Adição de cenários iniciais|Davi Alves, Renan Schadt, Rômulo Souza|
 
+***
 
 * [Cenário 001 - Cancelar Viagem (Passageiro)](cancelar-viagem-passageiro)
 * [Cenário 002 - Cancelar Viagem (Motorista)](cancelar-viagem-motorista)
