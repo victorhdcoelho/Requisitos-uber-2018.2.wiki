@@ -4,18 +4,18 @@
 ### Contexto: 
 * Passageiro solicitou uma viagem
 * Motorista confirmou a viagem
-* Passageiro deseja cancelar a viagem
+* Passageiro deseja [cancelar a viagem](cancelar-viagem)
 * Motorista ainda não chegou ao local de partida
 ### Atores: 
 * Passageiro e Motorista
 
 ### Recursos: 
-* Carro, Celular, Corrida, Aplicativo, Conexão com a Internet.
+* Carro, Celular, [Corrida](corrida), Aplicativo, Conexão com a Internet.
 
 ### Episódios: 
 * Passageiro solicita cancelamento
 * Passageiro recebe informações acerca do cancelamento
-* Passageiro é informado se pagará um valor por cancelar a viagem e qual é este valor
+* Passageiro é informado se pagará um valor por [cancelar a viagem](cancelar-viagem) e qual é este valor
 * Passageiro confirma cancelamento
 * Passageiro está apto a solicitar nova viagem
 * Motorista recebe a informação da viagem cancelada
