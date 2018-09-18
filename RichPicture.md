@@ -5,9 +5,9 @@
 |18/09/2018|1.1.1|Organização da versão 1.0|Davi Alves|
 
 ## Introdução
-As Rich Pictures foram desenvolvidas como parte da Soft Systems Methodology, de Peter Checkland, para reunir informações sobre uma situação complexa. A ideia de usar desenhos ou figuras para pensar sobre problemas é comum em vários métodos de resolução de problemas ou de pensamento criativo (incluindo terapia) porque nossa consciência intuitiva se comunica mais facilmente em impressões e símbolos do que em palavras. Desenhos podem evocar e registrar _insights_ sobre uma situação e diferentes técnicas de visualização, como braistorming visual, manipulação de imagens e sonhos criativos, foram desenvolvidas enfatizando uma dessas duas finalidades sobre a outra. 
+<p align="justify">As Rich Pictures foram desenvolvidas como parte da Soft Systems Methodology, de Peter Checkland, para reunir informações sobre uma situação complexa. A ideia de usar desenhos ou figuras para pensar sobre problemas é comum em vários métodos de resolução de problemas ou de pensamento criativo (incluindo terapia) porque nossa consciência intuitiva se comunica mais facilmente em impressões e símbolos do que em palavras. Desenhos podem evocar e registrar _insights_ sobre uma situação e diferentes técnicas de visualização, como braistorming visual, manipulação de imagens e sonhos criativos, foram desenvolvidas enfatizando uma dessas duas finalidades sobre a outra. 
 Estes desenhos são realizados durante o estágio de pré-análise (como artefado de pré-rastreabilidade), antes que se saiba claramente quais partes da situação devem ser consideradas como processo ou como estrutura. 
-
+</p>
 ## [Versão 1.0](Versao1-0)
 
 ## [Versão 1.1](Versao1-1)
