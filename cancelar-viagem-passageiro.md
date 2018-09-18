@@ -1,6 +1,6 @@
 # Cenário 001 - Cancelar Viagem (Passageiro) 
 ### Objetivo: 
-* Descrever as etapas do cancelamento de viagem por parte do passageiro.
+* Descrever as etapas do [cancelamento de viagem](cancelar-viagem) por parte do passageiro.
 ### Contexto: 
 * Passageiro solicitou uma viagem
 * Motorista confirmou a viagem
