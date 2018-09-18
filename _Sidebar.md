@@ -27,5 +27,5 @@
 ***
 ### Modelagem
 
-* [Cenários](Cenarios)
+* [Cenários](Cenários)
 * [Léxicos]()
