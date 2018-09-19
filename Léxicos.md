@@ -23,7 +23,7 @@
 * [Destino Final]((Léxico)-Destino-Final)
 * [Forma de Pagamento definida](forma-de-pagamento-definida)
 * [Local de Partida]((léxico)-local-de-partida)
-* [Menu]((léxico)menu)
+* [Menu]((léxico)-menu)
 * [Motorista](motorista)
 * [Pagamento realizado](pagamento-realizado)
 * [Problemas com o Smartphone](problemas-com-o-smartphone)
