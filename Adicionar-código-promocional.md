@@ -29,3 +29,8 @@
 * Travamento do aplicativo
 * Falha na transmissão de informações para a central de processamento Uber
 * Código inválido
+
+### Fontes: 
+* Uber Ajuda - https://help.uber.com/pt_BR/h/f9120b9c-e841-4077-b49d-ef30faf8c733
+* Aplicativo Uber.
+* Formas de Pagamento na Uber - https://www.youtube.com/watch?v=PbYaIOI2doY
