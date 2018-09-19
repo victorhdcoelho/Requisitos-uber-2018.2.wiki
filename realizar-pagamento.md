@@ -4,7 +4,7 @@
 ### Contexto: 
 * Tela de Pagamentos.
 ### Atores: 
-* Passageiro
+* [Passageiro]((léxico)-passageiro)
 
 ### Recursos: 
 * Celular, Aplicativo, Conexão com a Internet.
@@ -12,7 +12,7 @@
 ### Episódios: 
 * Passageiro solicita um Uber.
 * Passageiro define o local de partida.
-* Passageiro concorda com o método de pagamento definido como favorito.
+* Passageiro concorda com o [método de pagamento definido]((léxico)-forma-de-pagamento-definida) como favorito.
 * Passageiro pode alterar método de pagamento.
 * Passageiro realiza pagamento.
 * Passageiro aguarda retorno da operação.
