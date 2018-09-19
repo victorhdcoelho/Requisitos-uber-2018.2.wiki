@@ -24,5 +24,7 @@
 * Aplicativo trava
 * Falha na transmissão de informações para a central de processamento Uber
 
-
+## Fontes:
+* Aplicativo Uber.
+* Formas de Pagamento na Uber - https://www.youtube.com/watch?v=PbYaIOI2doY
 
