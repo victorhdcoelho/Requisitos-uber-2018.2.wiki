@@ -28,7 +28,7 @@
 
 ### Restrições: 
 * O passageiro deve ter solicitado a viagem
-* O [Motorista](motorista) deve ter confirmado a viagem
+* O [motorista](motorista) deve ter confirmado a viagem
 * O passageiro deve estar embarcado
 
 ### Exceções: 
