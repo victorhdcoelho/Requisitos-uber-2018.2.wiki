@@ -12,7 +12,7 @@
 * Passageiro e [Motorista](motorista)
 
 ### Recursos: 
-* Carro, Celular, [Corrida](viagem), [Aplicativo](aplicativo), Conexão com a Internet
+* Carro, [Celular](smartphone), [Corrida](viagem), [Aplicativo](aplicativo), Conexão com a Internet
 
 ### Episódios: 
 * [Motorista](motorista) solicita cancelamento
