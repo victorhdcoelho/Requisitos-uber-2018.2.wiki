@@ -4,26 +4,26 @@
 * Descrever as etapas para configurar a conta no [aplicativo](aplicativo) de passageiros
 
 ### Contexto: 
-* [Passageiro]((léxico)passageiro) deseja editar suas configurações
-* [Passageiro]((léxico)passageiro) está com o aplicativo aberto na tela inicial
+* [Passageiro](passageiro) deseja editar suas configurações
+* [Passageiro](passageiro) está com o aplicativo aberto na tela inicial
 
 ### Atores: 
-* [Passageiro]((léxico)passageiro)
+* [Passageiro](passageiro)
 
 ### Recursos: 
 * Celular, [aplicativo](aplicativo), Conexão com a Internet
 
 ### Episódios: 
-* [Passageiro]((léxico)passageiro) abre [menu]((léxico)menu) lateral
-* [Passageiro]((léxico)passageiro) abre menu de configurações
-* [Passageiro]((léxico)passageiro) seleciona bloco com sua foto, seu nome e seu número
-* [Passageiro]((léxico)passageiro) vê os campos com seus dados na tela
-* [Passageiro]((léxico)passageiro) altera os dados que ele desejar
-* [Passageiro]((léxico)passageiro) salva as alterações feitas
+* [Passageiro](passageiro) abre [menu]((léxico)menu) lateral
+* [Passageiro](passageiro) abre menu de configurações
+* [Passageiro](passageiro) seleciona bloco com sua foto, seu nome e seu número
+* [Passageiro](passageiro) vê os campos com seus dados na tela
+* [Passageiro](passageiro) altera os dados que ele desejar
+* [Passageiro](passageiro) salva as alterações feitas
 * Alterações ficam salvas pelo [aplicativo](aplicativo) (pós-condição)
 
 ### Restrições: 
-* O [Passageiro]((léxico)passageiro) deve digitar as novas alterações corretamente
+* O [Passageiro](passageiro) deve digitar as novas alterações corretamente
 
 
 ### Exceções: 
