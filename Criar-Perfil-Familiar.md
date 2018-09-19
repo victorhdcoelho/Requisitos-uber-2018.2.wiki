@@ -4,32 +4,32 @@
 * Descrever as etapas para configurar um [perfil familiar]((léxico)-perfil-familiar) no [aplicativo da Uber](aplicativo).
 
 ### Contexto: 
-* Passageiro deseja configurar um [perfil familiar]((léxico)-perfil-familiar)
-* Passageiro está com o [aplicativo](aplicativo) aberto na tela inicial
+* [Passageiro]((léxico)-passageiro) deseja configurar um [perfil familiar]((léxico)-perfil-familiar)
+* [Passageiro]((léxico)-passageiro) está com o [aplicativo](aplicativo) aberto na tela inicial
 
 ### Atores: 
-* Passageiros
+* [Passageiros]((léxico)-passageiro)
 
 ### Recursos: 
 * [Celular](smartphone), [Aplicativo](aplicativo), Conexão com a Internet
 
 ### Episódios: 
-* Passageiro abre [menu lateral]((léxico)-menu)
-* Passageiro abre menu de configurações
-* Passageiro seleciona “Configure seu Perfil Familiar”
-* Passageiro recebe informações acerca do funcionamento do [perfil familiar]((léxico)-perfil-familiar)
-* Passageiro escolhe entre os contatos salvos no celular
-* Passageiro aceita os termos de serviço
+* [Passageiro]((léxico)-passageiro) abre [menu lateral]((léxico)-menu)
+* [Passageiro]((léxico)-passageiro) abre menu de configurações
+* [Passageiro]((léxico)-passageiro) seleciona “Configure seu Perfil Familiar”
+* [Passageiro]((léxico)-passageiro) recebe informações acerca do funcionamento do [perfil familiar]((léxico)-perfil-familiar)
+* [Passageiro]((léxico)-passageiro) escolhe entre os contatos salvos no celular
+* [Passageiro]((léxico)-passageiro) aceita os termos de serviço
 * Convite é enviado para os membros chamados (pós-condição)
 * [Perfil familiar]((léxico)-perfil-familiar) é formado após ao menos um convite ser aceito (pós-condição)
 
 ### Restrições: 
-* Passageiro pode selecionar até quatro contatos para formar um [perfil familiar]((léxico)-perfil-familiar) (Episódio 5)
-* O passageiro deve ter conexão com a internet
+* [Passageiro]((léxico)-passageiro) pode selecionar até quatro contatos para formar um [perfil familiar]((léxico)-perfil-familiar) (Episódio 5)
+* O [passageiro]((léxico)-passageiro) deve ter conexão com a internet
 
 
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
-* Passageiro seleciona os contatos errados
+* [Passageiro]((léxico)-passageiro) seleciona os contatos errados
