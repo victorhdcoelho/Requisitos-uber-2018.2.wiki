@@ -18,7 +18,7 @@
 
 ### Episódios: 
 * [passageiro]((léxico)-passageiro) vê sua quantidade de bagagem
-* [passageiro]((léxico)-passageiro) pede o uber SUV ou BAG.
+* [passageiro]((léxico)-passageiro) [pede]((léxico)-pedir) o uber SUV ou BAG.
 * [passageiro]((léxico)-passageiro) escolhe forma de pagamento.
 * [Motorista]((léxico)-motorista) aceita pedido.
 * [Motorista]((léxico)-motorista) dirige até [passageiro]((léxico)-passageiro).
