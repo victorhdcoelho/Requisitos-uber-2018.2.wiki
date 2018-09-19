@@ -19,7 +19,7 @@
 * [passageiro]((léxico)-passageiro) [escolher]((léxico)-escolher) forma de pagamento.
 * Uber [notifica]((léxico)-notificar) [Motorista]((léxico)-motorista).
 * [Motorista]((léxico)-motorista) aceita pedido.
-* [Motorista]((léxico)-motorista) dirige até [passageiro]((léxico)-passageiro).
+* [Motorista]((léxico)-motorista) [dirige]((léxico)-dirigir) até [passageiro]((léxico)-passageiro).
 * [passageiro]((léxico)-passageiro) pega carona com motorista.
 * [Motorista]((léxico)-motorista) coloca a bagagem no [carro]((léxico)-carro).
 * [Motorista]((léxico)-motorista) leva [passageiro]((léxico)-passageiro) para o destino.
