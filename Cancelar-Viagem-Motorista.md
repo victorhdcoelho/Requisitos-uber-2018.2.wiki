@@ -6,13 +6,12 @@
 ### Contexto: 
 * [Motorista](motorista) [confirmou a viagem]((léxico)-confirmar-viagem)
 * [Motorista](motorista) deseja [cancelar a viagem](cancelar-viagem)
-* Passageiro ainda não entrou no carro do motorista
-
+* [Passageiro]((léxico)-passageiro) ainda não entrou no carro do [motorista](motorista)
 ### Atores: 
-* Passageiro e [Motorista](motorista)
+* [Passageiro]((léxico)-passageiro) e [Motorista](motorista)
 
 ### Recursos: 
-* Carro, [Celular](smartphone), [Corrida](viagem), [Aplicativo](aplicativo), Conexão com a Internet
+* [Carro]((léxico)carro), [Celular](smartphone), [Corrida](viagem), [Aplicativo](aplicativo), Conexão com a Internet
 
 ### Episódios: 
 * [Motorista](motorista) solicita cancelamento
@@ -20,16 +19,16 @@
 * [Motorista](motorista) informa motivo do cancelamento
 * [Motorista](motorista) confirma cancelamento
 * [Motorista](motorista) está apto a [receber nova viagem]((léxico)-receber-viagem) (pós-condição)
-* Passageiro recebe a informação da viagem cancelada
-* Passageiro está apto a [solicitar novas viagens]((léxico)-chamar-um-uber) (pós-condição)
+* [Passageiro]((léxico)-passageiro) recebe a informação da viagem cancelada
+* [Passageiro]((léxico)-passageiro) está apto a [solicitar novas viagens]((léxico)-chamar-um-uber) (pós-condição)
 
 ### Restrições:
-* O passageiro deve ter [solicitado a viagem]((léxico)-chamar-um-uber)
+* O [passageiro]((léxico)-passageiro) deve ter [solicitado a viagem]((léxico)-chamar-um-uber)
 * O [motorista](motorista) deve ter [confirmado a viagem]((léxico)-confirmar-viagem)
-* O índice de viagens canceladas do motorista deve subir
+* O índice de viagens canceladas do [motorista](motorista) deve subir
 
 ### Exceções:
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Travamento do aplicativo](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
-* Falha na recepção de informações por parte do passageiro
+* Falha na recepção de informações por parte do [passageiro]((léxico)-passageiro)
