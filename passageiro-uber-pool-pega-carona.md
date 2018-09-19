@@ -21,8 +21,8 @@
 * [passageiro]((léxico)-passageiro) 2 [pede]((léxico)-pedir) o uber
 * [passageiros]((léxico)-passageiro) [escolhem]((léxico)-escolher) suas formas de pagamento.
 * [Motorista]((léxico)-motorista) aceita pedido.
-* [Motorista]((léxico)-motorista) dirige até [passageiro]((léxico)-passageiro) 1.
-* Durante a [corrida]((léxico)-corrida) [Motorista]((léxico)-motorista) dirige para o [passageiro]((léxico)-passageiro) 2.
+* [Motorista]((léxico)-motorista) [dirige]((léxico)-dirigir) até [passageiro]((léxico)-passageiro) 1.
+* Durante a [corrida]((léxico)-corrida) [Motorista]((léxico)-motorista) [dirige]((léxico)-dirigir) para o [passageiro]((léxico)-passageiro) 2.
 * [passageiro]((léxico)-passageiro) 1 pega carona com [Motorista]((léxico)-motorista).
 * [passageiro]((léxico)-passageiro) 2 pega carona com [Motorista]((léxico)-motorista).
 * [Motorista]((léxico)-motorista) leva [passageiro]((léxico)-passageiro) 1 para o destino.
