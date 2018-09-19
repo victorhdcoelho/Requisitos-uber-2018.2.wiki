@@ -3,6 +3,7 @@
 |18/09/2018|1.0|Adição de cenários iniciais|Davi Alves, Renan Schadt, Rômulo Souza|
 |18/09/2018|1.1|Adição de cenários Formas de Pagamento|Luciano Santos|
 |18/09/2018|1.2|Adição de cenários relacionados a carros|Davi Alves|
+|18/09/2018|1.3|Adição de cenários relacionados à avaliação|Rômulo  Souza|
 
 ***
 
