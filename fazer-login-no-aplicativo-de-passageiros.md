@@ -17,6 +17,7 @@
 * Passageiro escolhe se deseja logar com número de celular ou com rede social
 * Se desejar entrar com rede social, o usuário deve escolher uma conta já existente em uma das redes sociais disponíveis
 * Se desejar entrar pelo número de telefone, o usuário deve inserir seu número de telefone anteriormente cadastrado.
+* O usuário deve digitar sua senha anteriormente cadastrada
 
 ### Restrições: 
 * O passageiro deve digitar um número existente
@@ -28,3 +29,4 @@
 * Aplicativo trava
 * Falha na transmissão de informações para a central de processamento Uber
 * Passageiro seleciona uma rede social na qual ele não tem conta
+* Usuário digita a senha incorretamente
