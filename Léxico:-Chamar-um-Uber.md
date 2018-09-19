@@ -2,11 +2,13 @@
 * Verbo
 
 ### Noção
-* Ação realizada pelo passageiro ao solicitar uma viagem.
+* Ato realizado pelo passageiro.
+* Pede a Uber um motorista próximo que o busque no local de partida e o entregue no destino final.
 
 ### Impacto
-* O passageiro chama um Uber para se deslocar.
-* Uber busca o passageiro em sua localização inicial.
+* Uma solicitação de viagem é encaminhada aos motoristas próximos.
+* O motorista está apto a confirmar ou não a viagem.
 
 ### Sinonimos 
 * Chamar um carro
+* Solicitar viagem
