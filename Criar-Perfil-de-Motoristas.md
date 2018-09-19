@@ -21,7 +21,7 @@
 * Pelo celular, [a pessoa](motorista) baixa o [aplicativo UBER Driver](aplicativo-motorista) pelo seu [Smartphone](smartphone). 
 * O [Motorista](motorista) informa no próprio [aplicativo](aplicativo-motorista) suas informações para cadastro.
 * O [Motorista](motorista) informa nome completo, cidade, número de telefone, e-mail, senha, número e tipo da CNH com EAR (Exerção de Atividade Remunerada) e Atestado de Antecedentes Criminais.
-* O [Motorista](motorista) deve cadastrar também informações do [carro]((léxico)-carro).
+* O [Motorista](motorista) deve cadastrar também informações do [carro]((léxico)carro).
 
 ### Restrições: 
 * O [Motorista](motorista) deve realizar o seu cadastro para começar o trabalho.
