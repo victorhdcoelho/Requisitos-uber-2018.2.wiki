@@ -28,6 +28,7 @@
 * [Cenário 018 - Adicionar um Código Promocional](adicionar-código-promocional)
 * [Cenário 019 - Fazer login no Aplicativo de Passageiros](fazer-login-no-aplicativo-de-passageiros)
 * [Cenário 020 - Abrir menu do Aplicativo de Passageiros](abrir-menu-do-aplicativo-de-passageiros)
-* [Cenário 021 - Selecionar o Destino da Viagem](selecionar-destino-da-viagem)
-* [cenário 022 - Escolher o tipo de carro](escolher-o-tipo-de-carro)
+* [Cenário 021 - Editar conta no Aplicativo de Passageiros](editar-conta-no-aplicativo-de-passageiros)
+* [Cenário 022 - Selecionar o Destino da Viagem](selecionar-destino-da-viagem)
+* [Cenário 023 - Escolher o Tipo de Carro](escolher-o-tipo-de-carro)
 
