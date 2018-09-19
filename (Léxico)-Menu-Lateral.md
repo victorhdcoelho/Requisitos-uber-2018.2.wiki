@@ -7,5 +7,3 @@
 
 ### Impacto
 * O menu lateral permite acesso as mais diversas funções de maneira limpa e direta.
-
-### Sinonimos 
