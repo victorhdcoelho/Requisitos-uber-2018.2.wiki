@@ -4,6 +4,7 @@
 |18/09/2018|1.1|Adição de cenários Formas de Pagamento|Luciano Santos|
 |18/09/2018|1.2|Adição de cenários relacionados a carros|Davi Alves|
 |18/09/2018|1.3|Adição de cenários relacionados à avaliação|Rômulo  Souza|
+|19/09/2018|1.4|Adição de cenários relacionados a aplicativo - passageiro|João Vítor Morandi|
 
 ***
 
@@ -25,4 +26,8 @@
 * [Cenário 016 - Adicionar uma Forma de Pagamento](adicionar-uma-forma-de-pagamento)
 * [Cenário 017 - Realizar um Pagamento](realizar-pagamento)
 * [Cenário 018 - Adicionar um Código Promocional](adicionar-código-promocional)
+* [Cenário 019 - Fazer login no Aplicativo de Passageiros](fazer-login-no-aplicativo-de-passageiros)
+* [Cenário 020 - Abrir menu do Aplicativo de Passageiros](abrir-menu-do-aplicativo-de-passageiros)
+* [Cenário 021 - Selecionar o Destino da Viagem](selecionar-destino-da-viagem)
+* [cenário 022 - Escolher o tipo de carro](escolher-o-tipo-de-carro)
 
