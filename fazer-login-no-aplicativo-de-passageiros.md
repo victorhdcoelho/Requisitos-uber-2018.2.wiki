@@ -17,10 +17,10 @@
 * [Passageiro]((léxico)-Passageiro) [escolhe]((léxico)escolher) se deseja logar com número de celular ou com rede social
 * Se desejar entrar com rede social, o [passageiro]((léxico)-Passageiro) deve escolher uma [conta](conta) já existente em uma das redes sociais disponíveis
 * Se desejar entrar pelo número de telefone, o [passageiro]((léxico)Passageiro) deve inserir seu número de telefone anteriormente cadastrado.
-* O [passageiro]((léxico)Passageiro) deve digitar sua senha anteriormente cadastrada
+* O [passageiro]((léxico)-Passageiro) deve digitar sua senha anteriormente cadastrada
 
 ### Restrições: 
-* O [passageiro]((léxico)-Passageiro) deve digitar um número existente
+* O [passageiro]((léxico)-Passageiro) deve digitar um número existente, caso ele queira entrar com o número do [telefone](Smartphone)
 * O [passageiro]((léxico)-Passageiro) deve ter conexão com a internet
 
 
