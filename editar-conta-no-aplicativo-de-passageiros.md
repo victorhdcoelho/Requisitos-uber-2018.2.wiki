@@ -14,7 +14,7 @@
 * Celular, [aplicativo](aplicativo), Conexão com a Internet
 
 ### Episódios: 
-* [Passageiro](passageiro) abre [menu]((léxico)menu) lateral
+* [Passageiro](passageiro) abre [menu](menu) lateral
 * [Passageiro](passageiro) abre menu de configurações
 * [Passageiro](passageiro) seleciona bloco com sua foto, seu nome e seu número
 * [Passageiro](passageiro) vê os campos com seus dados na tela
