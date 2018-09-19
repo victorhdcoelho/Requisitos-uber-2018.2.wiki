@@ -26,6 +26,6 @@
 * [Problemas com o Smartphone](problemas-com-o-smartphone)
 * [Aplicativo não Funciona](aplicativo-não-funciona)
 * Assalto.
-* [Falha na transmissões de informações](aplicativo-não-funciona) para a central de processamento UBER.
+* Falha na transmissões de informações para a central de processamento UBER.
 * [Motorista](motorista) digitar senha e-mail ou telefone incorretos.
 * [Motorista](motorista) digitar senha incorreta.
