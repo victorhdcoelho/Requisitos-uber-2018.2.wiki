@@ -7,7 +7,7 @@
 * O [passageiro]((léxico)-passageiro)  escolher local da viagem e tipo de [carro]((léxico)-carro).
 * O [passageiro]((léxico)-passageiro) tem muita bagagem.
 * O [passageiro]((léxico)-passageiro) escolhe SUV ou BAG uber como [carro]((léxico)-carro).
-* Uber notifica o [Motorista]((léxico)-motorista). 
+* Uber [notifica]((léxico)-notificar) o [Motorista]((léxico)-motorista). 
 * [Motorista]((léxico)-motorista) está disposto a ir ao local de encontro.
 
 ### Atores: 
