@@ -1,7 +1,7 @@
-# Cenário 027 - [Motorista]((léxico)-motorista) não aceita corrida
+# Cenário 027 - [Motorista]((léxico)-motorista) não aceita [corrida]((léxico)-corrida)
 
 ### Objetivo: 
-* [Motorista]((léxico)-motorista) não aceita a corrida do [passageiro]((léxico)-passageiro) para leva-lo ao destino e segue viagem.
+* [Motorista]((léxico)-motorista) não aceita a [corrida]((léxico)-corrida) do [passageiro]((léxico)-passageiro) para leva-lo ao destino e segue viagem.
 
 ### Contexto: 
 * O [passageiro]((léxico)-passageiro)  escolher local da viagem e tipo de [carro]((léxico)-carro).
@@ -15,8 +15,8 @@
 * Internete, aplicativo uber, celular, [carro]((léxico)-carro). 
 
 ### Episódios: 
-* [passageiro]((léxico)-passageiro) pede a corrida e a uber notifica o [Motorista]((léxico)-motorista).
-* [Motorista]((léxico)-motorista) não aceita a corrida e a uber notifica o [passageiro]((léxico)-passageiro).
+* [passageiro]((léxico)-passageiro) pede a [corrida]((léxico)-corrida) e a uber notifica o [Motorista]((léxico)-motorista).
+* [Motorista]((léxico)-motorista) não aceita a [corrida]((léxico)-corrida) e a uber notifica o [passageiro]((léxico)-passageiro).
 * Uber aumenta a porcetagem de viagens não aceitas e notifica ao [Motorista]((léxico)-motorista).
 
 ### Restrições: 
