@@ -2,31 +2,31 @@
 
 ### Objetivo: 
 
-* Mostrar o processo de criação de cadastro dos carros de motoristas
+* Mostrar o processo de criação de cadastro dos [carros]((léxico)-carro) de [Motoristas](motorista)
 
 ### Contexto: 
-* Motorista cadastrar um carro.
-* Para cadastro, o usuário deve entrar no aplicativo ou site e logar seu perfil.
+* [Motorista](motorista) cadastrar um [carro]((léxico)-carro).
+* Para cadastro, o [Motorista](motorista) deve entrar no [aplicativo](aplicativo-motorista) ou [site]((léxico)-site) e logar seu perfil.
 
 ### Atores: 
-* Carros, Motoristas
+* [Carro]((léxico)-carro), [Motorista](motorista)
 
 ### Recursos: 
-* Celular ou Computador, Aplicativo UBER driver, Conexão com a Internet
+* [Smartphone](smartphone) ou [Site]((léxico)-site), [Aplicativo do Motorista](aplicativo-motorista), Conexão com a Internet
 
 ### Episódios: 
-* A Pessoa pode cadastrar o carro via telefone ou site.
-* A Pessoa informa seu login e senha.
-* O Motorista informa as principais informações do carro que são: fabricante, o modelo, o ano, a placa do veículo e sua cor exterior.
-* O Motorista pode adicionar mais de um tipo de carro.
+* A [Pessoa](motorista) pode cadastrar o [carro]((léxico)-carro) via telefone ou [site]((léxico)-site).
+* A [Pessoa](motorista) informa seu login e senha.
+* O [Motorista](motorista) informa as principais informações do [carro]((léxico)-carro) que são: fabricante, o modelo, o ano, a placa do veículo e sua cor exterior.
+* O [Motorista](motorista) pode adicionar mais de um tipo de [carro]((léxico)-carro).
 
 ### Restrições: 
-* O Motorista deve ter um perfil para cadastrar o carro.
-* O Motorista deve ter conexão com a internet.
+* O [Motorista](motorista) deve ter um perfil para cadastrar o [carro]((léxico)-carro).
+* O [Motorista](motorista) deve ter conexão com a internet.
 
 ### Exceções: 
-* Site está fora do Ar.
-* Celular deixar de funcionar.
-* Aplicativo travar.
+* [Site]((léxico)-site) está fora do Ar.
+* [Problemas com o Smartphone](problemas-com-o-smartphone)
+* [Aplicativo não Funciona](aplicativo-não-funciona).
 * Falha na transmissão de informações para a central de processamento UBER.
-* Motorista cadastrar alguma informação incorreta.
+* [Motorista](motorista) cadastrar alguma informação incorreta.
