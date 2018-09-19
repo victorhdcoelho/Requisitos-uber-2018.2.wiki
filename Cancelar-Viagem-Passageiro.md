@@ -17,9 +17,9 @@
 * Passageiro recebe informações acerca do cancelamento
 * Passageiro é informado se pagará um valor por [cancelar a viagem](cancelar-viagem) e qual é este valor
 * Passageiro confirma cancelamento
-* Passageiro está apto a solicitar nova [viagem](Viagem)
+* Passageiro está apto a solicitar nova [viagem](Viagem) (pós-condição)
 * Motorista recebe a informação da [viagem](Viagem) cancelada
-* Motorista está apto a receber novas [viagens](Viagem)
+* Motorista está apto a receber novas [viagens](Viagem) (pós-condição)
 
 ### Restrições: 
 * O passageiro deve ter solicitado a viagem
