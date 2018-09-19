@@ -7,7 +7,7 @@
 * O passageiro  escolher local da viagem e tipo de [carro]((léxico)-carro).
 * O passageiro tem muita bagagem.
 * O passageiro escolhe SUV ou BAG uber como [carro]((léxico)-carro).
-* Uber notifica o motorista. 
+* Uber notifica o [Motorista]((léxico)-motorista). 
 * [Motorista]((léxico)-motorista) está disposto a ir ao local de encontro.
 
 ### Atores: 
@@ -22,7 +22,7 @@
 * Passageiro escolhe forma de pagamento.
 * [Motorista]((léxico)-motorista) aceita pedido.
 * [Motorista]((léxico)-motorista) dirige até passageiro.
-* Passageiro pega carona com motorista.
+* Passageiro pega carona com [Motorista]((léxico)-motorista).
 * [Motorista]((léxico)-motorista) coloca a bagagem no [carro]((léxico)-carro).
 * [Motorista]((léxico)-motorista) leva passageiro para o destino.
 * [Motorista]((léxico)-motorista) e passageiro se avaliam.
