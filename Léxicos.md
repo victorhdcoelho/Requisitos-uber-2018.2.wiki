@@ -11,3 +11,4 @@
 * [Motorista](Motorista)
 * [Aplicativo Motorista](aplicativo-motorista)
 * [Adicionar Forma de Pagamento](adicionar-forma-de-pagamento)
+* [Forma de Pagamento definida](forma-de-pagamento-definida)
