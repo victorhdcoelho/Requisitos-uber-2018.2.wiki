@@ -22,8 +22,8 @@
 * Motorista está apto a [receber novas viagens]((léxico)-receber-viagem) (pós-condição)
 
 ### Restrições: 
-* O passageiro deve ter solicitado a viagem((léxico)-chamar-um-uber)
-* O motorista deve ter confirmado a viagem((léxico)-confirmar-viagem) 
+* O passageiro deve ter [solicitado a viagem]((léxico)-chamar-um-uber)
+* O motorista deve ter [confirmado a viagem]((léxico)-confirmar-viagem) 
 * A [taxa de cancelamento]((léxico)-taxa-de-cancelamento) deve ser aplicada quando o passageiro cancela a viagem mais de 5 minutos depois de chamá-la
 * A [taxa de cancelamento]((léxico)-taxa-de-cancelamento) não deve ser aplicada ao passageiro, caso o motorista esteja mais de 5 minutos atrasado
 * A [taxa de cancelamento]((léxico)-taxa-de-cancelamento) não deve ser aplicada ao passageiro, caso o aplicativo detecte que o motorista não está se deslocando ao local partida
