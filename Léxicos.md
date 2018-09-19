@@ -1,10 +1,13 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |18/09/2018|1.0|Adição de léxicos iniciais|Davi Alves, Renan Schadt, Rômulo Souza|
-|18/09/2018|2.0|Adição dos léxicos de Motorista e App Motorista| João Lucas|
+|18/09/2018|1.1|Adição dos léxicos de Motorista e App Motorista| João Lucas|
+|18/09/2018|1.2|Adição dos léxicos de Formas de Pagamento| Luciano Santos|
+
 ***
 
 * [Cancelar Viagem](cancelar-viagem)
 * [Viagem](Viagem)
 * [Motorista](Motorista)
 * [Aplicativo Motorista](aplicativo-motorista)
+* [Adicionar Forma de Pagamento](adicionar-forma-de-pagamento)
