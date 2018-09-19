@@ -1,6 +1,6 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|18/09/2018|1.0|Adição de cenários iniciais|Davi Alves, Renan Schadt, Rômulo Souza|
+|18/09/2018|1.0|Adição de léxicos iniciais|Davi Alves, Renan Schadt, Rômulo Souza|
 |18/09/2018|2.0|Adição dos léxicos de Motorista e App Motorista| João Lucas|
 ***
 
