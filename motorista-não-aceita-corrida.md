@@ -4,7 +4,7 @@
 * [Motorista]((léxico)-motorista) não aceita a [corrida]((léxico)-corrida) do [passageiro]((léxico)-passageiro) para leva-lo ao destino e segue viagem.
 
 ### Contexto: 
-* O [passageiro]((léxico)-passageiro)  escolher local da viagem e tipo de [carro]((léxico)-carro).
+* O [passageiro]((léxico)-passageiro)  [escolher]((léxico)-escolher) local da viagem e tipo de [carro]((léxico)-carro).
 * Uber [notifica]((léxico)-notificar) o [Motorista]((léxico)-motorista). 
 * [Motorista]((léxico)-motorista) não está disposto a ir ao local de encontro.
 
