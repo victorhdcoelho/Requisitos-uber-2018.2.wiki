@@ -8,6 +8,7 @@
 |19/09/2018|1.5|Adição dos léxicos de Passageiros|Victor Hugo|
 |19/09/2018|1.6|Adição dos léxicos de Feedback|João Pedro|
 |19/09/2018|1.7|Adição dos léxicos de Site|João Lucas|
+|19/09/2018|1.8|Adição dos léxicos de Cancelamento de Viagem|Renan Schadt|
 
 ***
 * [Aceitar]((léxico)-aceitar)
