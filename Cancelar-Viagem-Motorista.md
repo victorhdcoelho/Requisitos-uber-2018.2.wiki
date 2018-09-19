@@ -1,35 +1,35 @@
 # Cenário 002 - Cancelar Viagem (Motorista)
 
 ### Objetivo:
-* Descrever as etapas do cancelamento de viagem por parte do motorista.
+* Descrever as etapas do [cancelamento de viagem](cancelar-viagem) por parte do [motorista](motorista).
 
 ### Contexto: 
-* Motorista confirmou a viagem
-* Motorista deseja cancelar a viagem
+* [Motorista](motorista) [confirmou a viagem]((léxico)-confirmar-viagem)
+* [Motorista](motorista) deseja [cancelar a viagem](cancelar-viagem)
 * Passageiro ainda não entrou no carro do motorista
 
 ### Atores: 
-* Passageiro e Motorista
+* Passageiro e [Motorista](motorista)
 
 ### Recursos: 
-* Carro, Celular, Corrida, Aplicativo, Conexão com a Internet
+* Carro, Celular, [Corrida](viagem), [Aplicativo](aplicativo), Conexão com a Internet
 
 ### Episódios: 
-* Motorista solicita cancelamento
-* Motorista recebe informações acerca do cancelamento
-* Motorista informa motivo do cancelamento
-* Motorista confirma cancelamento
-* Motorista está apto a receber nova viagem (pós-condição)
+* [Motorista](motorista) solicita cancelamento
+* [Motorista](motorista) recebe informações acerca do cancelamento
+* [Motorista](motorista) informa motivo do cancelamento
+* [Motorista](motorista) confirma cancelamento
+* [Motorista](motorista) está apto a [receber nova viagem]((léxico)-receber-viagem) (pós-condição)
 * Passageiro recebe a informação da viagem cancelada
-* Passageiro está apto a solicitar novas viagens (pós-condição)
+* Passageiro está apto a [solicitar novas viagens]((léxico)-chamar-um-uber) (pós-condição)
 
 ### Restrições:
-* O passageiro deve ter solicitado a viagem
-* O motorista deve ter confirmado a viagem
+* O passageiro deve ter solicitado a viagem((léxico)-chamar-um-uber)
+* O motorista deve ter confirmado a viagem((léxico)-confirmar-viagem)
 * O índice de viagens canceladas do motorista deve subir
 
 ### Exceções:
 * Celular deixa de funcionar
-* Travamento do aplicativo
+* Travamento do [aplicativo](aplicativo)
 * Falha na transmissão de informações para a central de processamento Uber
 * Falha na recepção de informações por parte do passageiro
