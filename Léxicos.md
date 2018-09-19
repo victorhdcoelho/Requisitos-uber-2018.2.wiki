@@ -16,6 +16,7 @@
 * [Forma de Pagamento definida](forma-de-pagamento-definida)
 * [Motorista](Motorista)
 * [Pagamento realizado](pagamento-realizado)
+* [Problemas com o Smartphone](problemas-com-o-smartphone)
 * [Realizar um Pagamento](realizar-um-pagamento)
 * [Viagem](Viagem)
 * [Viagem Finalizada](viagem-finalizada)
