@@ -26,7 +26,7 @@
 
 ### Exceções: 
 * [Celular](Smartphone) deixa de funcionar
-* [Aplicativo]((léxico)-Passageiro) trava
+* [Aplicativo](Aplicativo) trava
 * Falha na transmissão de informações para a central de processamento Uber
 * [Passageiro]((léxico)-Passageiro) seleciona uma rede social na qual ele não tem conta
 * [Passageiro]((léxico)-Passageiro) digita a senha incorretamente
