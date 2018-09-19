@@ -6,11 +6,13 @@
 |18/09/2018|1.3|Adição dos léxicos de Avaliação| Rômulo Souza|
 |19/09/2018|1.4|Adição dos léxicos de Aplicativo - Passageiro| João Vítor Morandi|
 |19/09/2018|1.5|Adição dos léxicos de Passageiros|Victor Hugo|
+|19/09/2018|1.6|Adição dos léxicos de Feedback|João Pedro|
 
 ***
 * [Aceitar]((léxico)-aceitar)
 * [Adicionar Forma de Pagamento]((léxico)-adicionar-forma-de-pagamento)
 * [Adicionar um código promocional]((léxico)-adicionar-um-código-promocional)
+* [Ajuda]((Léxico)-Ajuda)
 * [Aplicativo](aplicativo)
 * [Aplicativo do Motorista](aplicativo-motorista)
 * [Aplicativo não Funciona](aplicativo-não-funciona)
