@@ -8,6 +8,7 @@
 |19/09/2018|1.5|Adição de cenários relacionados a passageiros|Victor Hugo|
 |19/09/2018|1.6|Adição de cenários relacionados a motorista|João Lucas|
 |19/09/2018|1.7|Adição de cenários relacionados a Formas de Pagamento|Luciano Santos|
+|19/09/2018|1.7|Adição de léxicos relacionados a Cancelamento de Viagem|Renan Schadt|
 
 
 ***
