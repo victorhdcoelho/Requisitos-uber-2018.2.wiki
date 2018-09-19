@@ -7,6 +7,7 @@
 ***
 
 * [Avaliação do Passageiro](avaliação-do-passageiro)
+* [Avaliação do Motorista](avaliação-do-motorista)
 * [Cancelar Viagem](cancelar-viagem)
 * [Viagem](Viagem)
 * [Viagem Finalizada](viagem-finalizada)
