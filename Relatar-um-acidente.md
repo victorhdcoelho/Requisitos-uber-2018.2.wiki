@@ -7,7 +7,7 @@
 
 * Após concluída a [viagem](viagem) e [avaliação](avaliação-do-motorista)
 * Em qualquer localização
-* Passageiro/Motorista envolvidos em um acidente 
+* [Passageiro](passageiro)/[Motorista](motorista) envolvidos em um acidente 
 
 ### Atores: 
 * [Passageiro](passageiro), [motorista](motorista) e suporte Uber
@@ -19,7 +19,7 @@
 * [Viagem finalizada](viagem-finalizada)
 * [Passageiro](passageiro) abre o aplicativo
 * [Passageiro](passageiro) consulta viagem já realizada
-* [Passageiro](passageiro) acessa Ajuda
+* [Passageiro](passageiro) acessa [Ajuda](Léxico:-Ajuda)
 * [Passageiro](passageiro) relata o acidente 
 * Suporte da Uber entra em contato com o [Passageiro](passageiro) no aplicativo 
 
