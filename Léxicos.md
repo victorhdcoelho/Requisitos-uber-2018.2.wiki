@@ -9,7 +9,8 @@
 
 * [Adicionar Forma de Pagamento](adicionar-forma-de-pagamento)
 * [Adicionar um código promocional](adicionar-um-código-promocional)
-* [Aplicativo Motorista](aplicativo-motorista)
+* [Aplicativo](aplicativo)
+* [Aplicativo do Motorista](aplicativo-motorista)
 * [Avaliação do Motorista](avaliação-do-motorista)
 * [Avaliação do Passageiro](avaliação-do-passageiro)
 * [Cancelar Viagem](cancelar-viagem)
