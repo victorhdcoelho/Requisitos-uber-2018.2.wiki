@@ -8,6 +8,7 @@
 * [Cenário 001 - Cancelar Viagem (Passageiro)](cancelar-viagem-passageiro)
 * [Cenário 002 - Cancelar Viagem (Motorista)](cancelar-viagem-motorista)
 * [Cenário 003 - Cancelar Viagem (Em Andamento)](cancelar-viagem-andamento)
+* [Cenário 006 - Avaliação do Passageiro](avaliação-do-passageiro)
 * [Cenário 016 - Adicionar uma Forma de Pagamento](adicionar-uma-forma-de-pagamento)
 * [Cenário 017 - Realizar um Pagamento](realizar-pagamento)
 * [Cenário 018 - Adicionar um Código Promocional](adicionar-código-promocional)
