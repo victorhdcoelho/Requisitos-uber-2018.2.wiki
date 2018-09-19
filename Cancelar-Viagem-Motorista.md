@@ -32,3 +32,6 @@
 * [Travamento do aplicativo](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
 * Falha na recepção de informações por parte do [passageiro]((léxico)-passageiro)
+
+### Fonte:
+https://help.uber.com/h/053be67d-5404-40ba-a54e-9d5c864fe1c8
