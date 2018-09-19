@@ -14,3 +14,4 @@
 
 ### Sinonimos 
 * Smartphone defeituoso
+* Celular deixa de funcionar
