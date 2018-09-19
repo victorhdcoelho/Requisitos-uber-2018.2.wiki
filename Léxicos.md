@@ -25,7 +25,7 @@
 * [Local de Partida]((léxico)-local-de-partida)
 * [Menu]((léxico)-menu)
 * [Motorista](motorista)
-* [Pagamento realizado](pagamento-realizado)
+* [Pagamento realizado]((léxico)-pagamento-realizado)
 * [Problemas com o Smartphone](problemas-com-o-smartphone)
 * [Realizar um Pagamento](realizar-um-pagamento)
 * [Receber Viagem]((Léxico)-Receber-Viagem)
