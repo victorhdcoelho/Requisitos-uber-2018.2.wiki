@@ -22,12 +22,12 @@
 * [passageiros]((léxico)-passageiro) escolhem suas formas de pagamento.
 * [Motorista]((léxico)-motorista) aceita pedido.
 * [Motorista]((léxico)-motorista) dirige até [passageiro]((léxico)-passageiro) 1.
-* Durante a corrida [Motorista]((léxico)-motorista) dirige para o [passageiro]((léxico)-passageiro) 2.
+* Durante a [corrida]((léxico)-corrida) [Motorista]((léxico)-motorista) dirige para o [passageiro]((léxico)-passageiro) 2.
 * [passageiro]((léxico)-passageiro) 1 pega carona com [Motorista]((léxico)-motorista).
 * [passageiro]((léxico)-passageiro) 2 pega carona com [Motorista]((léxico)-motorista).
 * [Motorista]((léxico)-motorista) leva [passageiro]((léxico)-passageiro) 1 para o destino.
 * [Motorista]((léxico)-motorista) leva [passageiro]((léxico)-passageiro) 2 para o destino.
-* A corrida ACABA. 
+* A [corrida]((léxico)-corrida) ACABA. 
 
 ### Restrições: 
 * Ter internete.
