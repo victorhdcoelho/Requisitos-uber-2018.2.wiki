@@ -27,8 +27,8 @@
 * Passageiro está apto a [solicitar novas viagens]((léxico)-chamar-um-uber)
 
 ### Restrições: 
-* O passageiro deve ter solicitado a viagem
-* O [motorista](motorista) deve ter confirmado a viagem
+* O passageiro deve ter [solicitado a viagem]((léxico)-chamar-um-uber)
+* O [motorista](motorista) deve ter [confirmado a viagem]((léxico)-confirmar-viagem)
 * O passageiro deve estar [embarcado]((léxico)-viagem-em-andamento)
 
 ### Exceções: 
