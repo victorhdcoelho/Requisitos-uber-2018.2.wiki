@@ -15,7 +15,7 @@
 * Internete, aplicativo uber, celular, [carro]((léxico)-carro). 
 
 ### Episódios: 
-* [passageiro]((léxico)-passageiro) pede o uber.
+* [passageiro]((léxico)-passageiro) [pede]((léxico)-pedir) o uber.
 * [passageiro]((léxico)-passageiro) escolhe forma de pagamento.
 * Uber [notifica]((léxico)-notificar) [Motorista]((léxico)-motorista).
 * [Motorista]((léxico)-motorista) aceita pedido.
