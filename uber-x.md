@@ -4,13 +4,13 @@
 * Efetuar uma viagem comum 
 
 ### Contexto: 
-* Passageiro deseja fazer uma viagem comum pagando preço acessivel
+* [Passageiro](Passageiro) deseja fazer uma viagem comum pagando preço acessivel
 
 ### Atores: 
-* Passageiro e [Motorista](Motorista)
+* [Passageiro](Passageiro) e [Motorista](Motorista)
 
 ### Recursos: 
-* [Carro](Carro) comum com 4 lugares, [Celular](Celular), [Aplicativo](Aplicativo), Conexão com a Internet.
+* [Carro](Carro) comum com 4 lugares, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet.
 
 ### Episódios: 
-* Passageiro opta por viagem comum 
+* [Passageiro](Passageiro) opta por viagem comum 
