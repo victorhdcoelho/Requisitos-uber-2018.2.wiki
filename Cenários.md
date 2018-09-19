@@ -46,3 +46,4 @@
 * [Cenário 040 - Editar conta no Aplicativo de Passageiros](editar-conta-no-aplicativo-de-passageiros)
 * [Cenário 041 - Selecionar o Destino da Viagem](selecionar-destino-da-viagem)
 * [Cenário 042 - Escolher o Tipo de Carro](escolher-o-tipo-de-carro)
+* [Cenário 043 - Opiniões sobre o Motorista](opiniões-sobre-o-motorista)
