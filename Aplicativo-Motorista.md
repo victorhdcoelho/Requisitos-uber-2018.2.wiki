@@ -2,6 +2,7 @@
 * Objeto
 
 ### Noção
+* Cadastra e executa login dos seus usuários.
 * Recebe as solicitações e localizações de viagem.
 * Apresenta botão de forma de pagamento por cartão crédito/débito.
 * Apresenta botão para transferir a parte da empresa UBER.
