@@ -11,4 +11,4 @@
 ### Sinonimos 
 * Aceitar viagem
 * Confirmou a viagem
-* Confirmada a viagem
+* Confirmado a viagem
