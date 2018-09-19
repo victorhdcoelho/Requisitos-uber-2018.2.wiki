@@ -32,6 +32,7 @@
 * [Dirigir]((léxico)-dirigir)
 * [Escolher]((léxico)-escolher)
 * [Forma de Pagamento definida]((léxico)-forma-de-pagamento-definida)
+* [Itens perdidos]((Léxico)-itens-perdidos)
 * [Local de Partida]((léxico)-local-de-partida)
 * [Menu]((léxico)-menu)
 * [Motorista](motorista)
