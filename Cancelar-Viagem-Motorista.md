@@ -12,16 +12,16 @@
 * Passageiro e Motorista
 
 ### Recursos: 
-* Carro, Celular, Corrida, Aplicativo, Conexão com a Internet.
+* Carro, Celular, Corrida, Aplicativo, Conexão com a Internet
 
 ### Episódios: 
 * Motorista solicita cancelamento
 * Motorista recebe informações acerca do cancelamento
 * Motorista informa motivo do cancelamento
 * Motorista confirma cancelamento
-* Motorista está apto a receber nova viagem
+* Motorista está apto a receber nova viagem (pós-condição)
 * Passageiro recebe a informação da viagem cancelada
-* Passageiro está apto a solicitar novas viagens
+* Passageiro está apto a solicitar novas viagens (pós-condição)
 
 ### Restrições:
 * O passageiro deve ter solicitado a viagem
