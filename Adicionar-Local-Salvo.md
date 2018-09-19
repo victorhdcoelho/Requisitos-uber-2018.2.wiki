@@ -32,3 +32,6 @@
 * [Aplicativo trava](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
 * [Passageiro]((léxico)-passageiro) seleciona a localização errada
+
+### Fonte:
+https://help.uber.com/pt_BR/h/b5349d6c-2b6b-4065-b250-c2d56192b42c
