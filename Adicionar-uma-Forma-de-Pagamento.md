@@ -10,7 +10,6 @@
 * Celular, Aplicativo, Conexão com a Internet.
 
 ### Episódios: 
-* Passageiro solicita cancelamento
 * Passageiro inicia o app da Uber.
 * Passageiro abre menu lateral.
 * Passageiro seleciona Pagamento.
