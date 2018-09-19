@@ -1,31 +1,31 @@
 # Cenário 026 - motorista aceita corrida
 
 ### Objetivo: 
-* Motorista aceita a corrida do passageiro para leva-lo ao destino.
+* [Motorista]((léxico)-motorista) [aceita]((léxico)-aceitar) a [corrida]((léxico)-corrida) do [passageiro]((léxico)-passageiro) para leva-lo ao [destino]((léxico)-destino-final).
 
 ### Contexto: 
-* O passageiro  escolher local da viagem e tipo de carro.
-* Uber notifica o motorista. 
-* Motorista está disposto a ir ao local de encontro.
+* O [passageiro]((léxico)-passageiro)  [escolher]((léxico)-escolher) local da viagem e tipo de [carro]((léxico)-carro).
+* Uber [notifica]((léxico)-notificar) o motorista. 
+* [Motorista]((léxico)-motorista) está disposto a ir ao local de encontro.
 
 ### Atores: 
-* Passageiro, motorista, uber
+* [passageiro]((léxico)-passageiro), [Motorista]((léxico)-motorista), uber
 
 ### Recursos: 
 * Internete, aplicativo uber, celular, carro. 
 
 ### Episódios: 
-* Passageiro pede a corrida e notifica o motorista.
-* Motorista aceita a corrida e notifica o passageiro.
-* Motorista dar carona ao passageiro.
-* Motorista recebe o dinheiro e repassa parte à uber.
-* Motorista avalia passageiro.
-* Passageiro uber pega carona com motorista da uber que aceita a corrida. 
+* [passageiro]((léxico)-passageiro) pede a [corrida]((léxico)-corrida) e notifica o motorista.
+* [Motorista]((léxico)-motorista) aceita a [corrida]((léxico)-corrida) e notifica o [passageiro]((léxico)-passageiro).
+* [Motorista]((léxico)-motorista) dar carona ao [passageiro]((léxico)-passageiro).
+* [Motorista]((léxico)-motorista) recebe o dinheiro e repassa parte à uber.
+* [Motorista]((léxico)-motorista) avalia [passageiro]((léxico)-passageiro).
+* [passageiro]((léxico)-passageiro) uber pega carona com [Motorista]((léxico)-motorista) da uber que aceita a [corrida]((léxico)-corrida). 
 
 ### Restrições: 
 * Ter internete.
 * Ter aplicativo e ser cadastrado.
-* Ter carro e saber dirgir. 
+* Ter [carro]((léxico)-carro) e saber dirgir. 
 
 
 ### Exceções: 
@@ -33,4 +33,4 @@
 * Assalto.
 * Sequestro.
 * Falta de internete.
-* Carro quebrar. 
+* [carro]((léxico)-carro) quebrar. 
