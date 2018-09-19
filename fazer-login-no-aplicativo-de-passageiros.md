@@ -1,7 +1,7 @@
 # Cenário 031 - Fazer login no Aplicativo de Passageiros
 
 ### Objetivo: 
-* Mostra o processo de login no [aplicativo](aplicativo) de [passageiros](Passageiro)
+* Mostrar o processo de login no [aplicativo](aplicativo) de [passageiros](Passageiro)
 
 ### Contexto: 
 * [Passageiro](Passageiro) deseja entrar no aplicativo sendo que já está cadastrado
