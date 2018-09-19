@@ -1,4 +1,4 @@
-# Cenário 021 - Editar conta no Aplicativo de Passageiros
+# Cenário 040 - Editar conta no Aplicativo de Passageiros
 
 ### Objetivo: 
 * Descrever as etapas para configurar a conta no aplicativo de passageiros
