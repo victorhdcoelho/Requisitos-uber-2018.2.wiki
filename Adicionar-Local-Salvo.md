@@ -14,7 +14,7 @@
 * [Celular](smartphone), [Aplicativo](aplicativo), Conexão com a Internet, Localização.
 
 ### Episódios: 
-* Passageiro abre [menu lateral]((léxico)-menu-lateral)
+* Passageiro abre [menu lateral]((léxico)-menu)
 * Passageiro abre menu de configurações
 * Passageiro seleciona “Adicionar Local Salvo”
 * Passageiro digita endereço do [local que deseja salvar]((léxico)-local-salvo)
