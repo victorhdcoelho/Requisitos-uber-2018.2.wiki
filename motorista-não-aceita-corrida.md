@@ -5,7 +5,7 @@
 
 ### Contexto: 
 * O passageiro  escolher local da viagem e tipo de [carro]((léxico)-carro).
-* Uber notifica o motorista. 
+* Uber notifica o [Motorista]((léxico)-motorista). 
 * [Motorista]((léxico)-motorista) não está disposto a ir ao local de encontro.
 
 ### Atores: 
