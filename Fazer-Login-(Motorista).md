@@ -1,4 +1,4 @@
-# Cenário 022 - Fazer login no Aplicativo de Motoristas
+# Cenário 022 - Fazer login (Motorista)
 
 ### Objetivo: 
 * Mostrar o processo de login no Aplicativo de Motoristas
