@@ -92,4 +92,4 @@
 * [Cenário 034 - Selecionar o Destino da Viagem](selecionar-destino-da-viagem)
 * [Cenário 035 - Escolher o Tipo de Carro](escolher-o-tipo-de-carro)
 * [Cenário 036 - Opiniões sobre o Motorista](opiniões-sobre-o-motorista)
-* [Cenário 037 - Relatar um acidente](relatar-um-acidente) - Relatar um acidente](relatar-um-acidente)
+* [Cenário 037 - Relatar um acidente](relatar-um-acidente)
