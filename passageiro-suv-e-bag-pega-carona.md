@@ -4,9 +4,9 @@
 * [Motorista]((léxico)-motorista) levar [passageiro]((léxico)-passageiro) SUV ou BAG com sua bagagem para o destino solicitado .
 
 ### Contexto: 
-* O [passageiro]((léxico)-passageiro)  escolher local da viagem e tipo de [carro]((léxico)-carro).
+* O [passageiro]((léxico)-passageiro)  [escolher]((léxico)-escolher) local da viagem e tipo de [carro]((léxico)-carro).
 * O [passageiro]((léxico)-passageiro) tem muita bagagem.
-* O [passageiro]((léxico)-passageiro) escolhe SUV ou BAG uber como [carro]((léxico)-carro).
+* O [passageiro]((léxico)-passageiro) [escolher]((léxico)-escolher) SUV ou BAG uber como [carro]((léxico)-carro).
 * Uber [notifica]((léxico)-notificar) o [Motorista]((léxico)-motorista). 
 * [Motorista]((léxico)-motorista) está disposto a ir ao local de encontro.
 
@@ -19,7 +19,7 @@
 ### Episódios: 
 * [passageiro]((léxico)-passageiro) vê sua quantidade de bagagem
 * [passageiro]((léxico)-passageiro) [pede]((léxico)-pedir) o uber SUV ou BAG.
-* [passageiro]((léxico)-passageiro) escolhe forma de pagamento.
+* [passageiro]((léxico)-passageiro) [escolher]((léxico)-escolher) forma de pagamento.
 * [Motorista]((léxico)-motorista) aceita pedido.
 * [Motorista]((léxico)-motorista) dirige até [passageiro]((léxico)-passageiro).
 * [passageiro]((léxico)-passageiro) pega carona com [Motorista]((léxico)-motorista).
