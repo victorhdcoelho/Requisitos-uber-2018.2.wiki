@@ -21,7 +21,7 @@
 * [passageiro]((léxico)-passageiro) [pede]((léxico)-pedir) o uber SUV ou BAG.
 * [passageiro]((léxico)-passageiro) [escolher]((léxico)-escolher) forma de pagamento.
 * [Motorista]((léxico)-motorista) aceita pedido.
-* [Motorista]((léxico)-motorista) dirige até [passageiro]((léxico)-passageiro).
+* [Motorista]((léxico)-motorista) [dirige]((léxico)-dirigir) até [passageiro]((léxico)-passageiro).
 * [passageiro]((léxico)-passageiro) pega carona com [Motorista]((léxico)-motorista).
 * [Motorista]((léxico)-motorista) coloca a bagagem no [carro]((léxico)-carro).
 * [Motorista]((léxico)-motorista) leva [passageiro]((léxico)-passageiro) para o destino.
