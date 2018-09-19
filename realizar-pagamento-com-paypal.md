@@ -20,7 +20,7 @@
 * Passageiro realizara login no site do paypal.
 * Passageiro escolhera sua forma de pagamento disponível no paypal.
 * Passageiro aguardará o processamento do pagamento pela uber.
-* Passageiro recebe retorno dos sistema uber com o pagamento autorizado
+* Passageiro recebe retorno dos sistema uber com o [pagamento com paypal realizado]((léxico)-pagamento-com-paypal-realizado).
 * Passageiro é transportado até seu destino final.
 
 ### Restrições: 
