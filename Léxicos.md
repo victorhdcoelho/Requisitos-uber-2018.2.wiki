@@ -24,7 +24,7 @@
 * [Pagamento realizado](pagamento-realizado)
 * [Problemas com o Smartphone](problemas-com-o-smartphone)
 * [Realizar um Pagamento](realizar-um-pagamento)
-* [Receber Viagem](léxico:-receber-viagem)
+* [Receber Viagem](léxico: receber-viagem)
 * [Smartphone](smartphone)
 * [Taxa de Cancelamento](léxico:-taxa-de-cancelamento)
 * [Viagem](viagem)
