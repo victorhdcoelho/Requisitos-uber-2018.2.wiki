@@ -17,5 +17,5 @@
 ### Sinônimos 
 * App
 * Software
-* UBER drive
+* UBER driver
 * Programa
