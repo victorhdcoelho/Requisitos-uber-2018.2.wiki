@@ -2,6 +2,7 @@
 |----|------|---------|-----|
 |18/09/2018|1.0|Adição de cenários iniciais|Davi Alves, Renan Schadt, Rômulo Souza|
 |18/09/2018|1.1|Adição de cenários Formas de Pagamento|Luciano Santos|
+|18/09/2018|1.2|Adição de cenários relacionados a carros|Davi Alves|
 
 ***
 
@@ -12,6 +13,11 @@
 * [Cenário 007 - Avaliação dos Motoristas](avaliação-dos-motoristas)
 * [Cenário 008 - Gorjeta do Motorista em Dinheiro](gorjeta-do-motorista-em-dinheiro)
 * [Cenário 009 - Gorjeta do Motorista pelo Aplicativo](gorjeta-do-motorista-pelo-aplicativo)
+* [Cenário 011 - Uber Black](uber-black)
+* [Cenário 012 - Uber pool](uber-pool)
+* [Cenário 013 - Uber X](uber-x)
+* [Cenário 014 - Uber Select](uber-select)
+* [Cenário 015 - Uber SUV](uber-suv)
 * [Cenário 016 - Adicionar uma Forma de Pagamento](adicionar-uma-forma-de-pagamento)
 * [Cenário 017 - Realizar um Pagamento](realizar-pagamento)
 * [Cenário 018 - Adicionar um Código Promocional](adicionar-código-promocional)
