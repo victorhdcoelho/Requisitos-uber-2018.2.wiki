@@ -2,28 +2,28 @@
 ### Objetivo: 
 * Descrever as etapas do [cancelamento de viagem](cancelar-viagem) por parte do passageiro.
 ### Contexto: 
-* Passageiro solicitou uma viagem
-* Motorista confirmou a viagem
+* Passageiro [solicitou uma viagem]((léxico)-chamar-um-uber)
+* [Motorista](motorista) [confirmou a viagem]((léxico)-confirmar-viagem)
 * Passageiro deseja [cancelar a viagem](cancelar-viagem)
-* Motorista ainda não chegou ao local de partida
+* [Motorista](motorista) ainda não chegou ao [local de partida]((léxico)-local-de-partida)
 ### Atores: 
-* Passageiro e Motorista
+* Passageiro e [Motorista](motorista)
 
 ### Recursos: 
-* Carro, Celular, [Corrida](Viagem), Aplicativo, Conexão com a Internet.
+* Carro, [Celular](smartphone), [Corrida](Viagem), [Aplicativo](aplicativo), Conexão com a Internet.
 
 ### Episódios: 
 * Passageiro solicita cancelamento
 * Passageiro recebe informações acerca do cancelamento
 * Passageiro é informado se pagará um valor por [cancelar a viagem](cancelar-viagem) e qual é este valor
 * Passageiro confirma cancelamento
-* Passageiro está apto a solicitar nova [viagem](Viagem) (pós-condição)
+* Passageiro está apto a [solicitar nova viagem]((léxico)-chamar-um-uber) (pós-condição)
 * Motorista recebe a informação da [viagem](Viagem) cancelada
-* Motorista está apto a receber novas [viagens](Viagem) (pós-condição)
+* Motorista está apto a [receber novas viagens]((léxico)-receber-viagem) (pós-condição)
 
 ### Restrições: 
-* O passageiro deve ter solicitado a viagem
-* O motorista deve ter confirmado a viagem
+* O passageiro deve ter solicitado a viagem((léxico)-chamar-um-uber)
+* O motorista deve ter confirmado a viagem((léxico)-confirmar-viagem) 
 * A [taxa de cancelamento]((léxico)-taxa-de-cancelamento) deve ser aplicada quando o passageiro cancela a viagem mais de 5 minutos depois de chamá-la
 * A [taxa de cancelamento]((léxico)-taxa-de-cancelamento) não deve ser aplicada ao passageiro, caso o motorista esteja mais de 5 minutos atrasado
 * A [taxa de cancelamento]((léxico)-taxa-de-cancelamento) não deve ser aplicada ao passageiro, caso o aplicativo detecte que o motorista não está se deslocando ao local partida
