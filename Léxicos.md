@@ -8,6 +8,7 @@
 
 * [Cancelar Viagem](cancelar-viagem)
 * [Viagem](Viagem)
+* [Viagem Finalizada](viagem-finalizada)
 * [Motorista](Motorista)
 * [Aplicativo Motorista](aplicativo-motorista)
 * [Adicionar Forma de Pagamento](adicionar-forma-de-pagamento)
