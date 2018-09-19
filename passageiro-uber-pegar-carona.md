@@ -5,7 +5,7 @@
 
 ### Contexto: 
 * O passageiro  escolher local da viagem e tipo de [carro]((léxico)-carro).
-* Uber notifica o motorista. 
+* Uber notifica o [Motorista]((léxico)-motorista). 
 * [Motorista]((léxico)-motorista) está disposto a ir ao local de encontro.
 
 ### Atores: 
@@ -17,7 +17,7 @@
 ### Episódios: 
 * Passageiro pede o uber.
 * Passageiro escolhe forma de pagamento.
-* Uber notifica motorista.
+* Uber notifica [Motorista]((léxico)-motorista).
 * [Motorista]((léxico)-motorista) aceita pedido.
 * [Motorista]((léxico)-motorista) dirige até passageiro.
 * Passageiro pega carona com motorista.
