@@ -22,7 +22,7 @@
 ### Restrições: 
 * Ter internete.
 * Ter aplicativo e ser cadastrado.
-* Ter [carro]((léxico)-carro) e saber dirgir. 
+* Ter [carro]((léxico)-carro) e saber [dirigir]((léxico)-dirigir). 
 
 
 ### Exceções: 
