@@ -13,7 +13,7 @@
 * Passageiro inicia o app da Uber.
 * Passageiro abre menu lateral.
 * Passageiro seleciona Pagamento.
-* Passageiro pode [adicionar forma de pagamento]((léxico)-adicionar-forma-de-pagamento]: [Dinheiro](realizar-pagamento-com-dinheiro), [Paypal](realizar-pagamento-com-paypal) e Uber pré-pago.
+* Passageiro pode [adicionar forma de pagamento]((léxico)-adicionar-forma-de-pagamento): [Dinheiro](realizar-pagamento-com-dinheiro), [Paypal](realizar-pagamento-com-paypal) e Uber pré-pago.
 * Passageiro está apto a utilizar aquela forma de pagamento.
 
 ### Restrições: 
