@@ -4,8 +4,8 @@
 * [passageiros]((léxico)-passageiro) que estão solicitando uber pool na mesma área serem pegos pelo uber e deixados no destino.
 
 ### Contexto: 
-* O [passageiro]((léxico)-passageiro) 1  escolher local da viagem e tipo de [carro]((léxico)-carro).
-* O [passageiro]((léxico)-passageiro) 2 escolhe local perto do [passageiro]((léxico)-passageiro) 1.
+* O [passageiro]((léxico)-passageiro) 1  [escolher]((léxico)-escolher) local da viagem e tipo de [carro]((léxico)-carro).
+* O [passageiro]((léxico)-passageiro) 2 [escolher]((léxico)-escolher) local perto do [passageiro]((léxico)-passageiro) 1.
 * Os [passageiro]((léxico)-passageiro) querem pagar menos em uma viagem.
 * Uber [notifica]((léxico)-notificar) o [Motorista]((léxico)-motorista). 
 * [Motorista]((léxico)-motorista) está disposto a ir aos locais de encontro.
@@ -19,7 +19,7 @@
 ### Episódios: 
 * [passageiro]((léxico)-passageiro) [pede]((léxico)-pedir) o uber.
 * [passageiro]((léxico)-passageiro) 2 [pede]((léxico)-pedir) o uber
-* [passageiros]((léxico)-passageiro) escolhem suas formas de pagamento.
+* [passageiros]((léxico)-passageiro) [escolhem]((léxico)-escolher) suas formas de pagamento.
 * [Motorista]((léxico)-motorista) aceita pedido.
 * [Motorista]((léxico)-motorista) dirige até [passageiro]((léxico)-passageiro) 1.
 * Durante a [corrida]((léxico)-corrida) [Motorista]((léxico)-motorista) dirige para o [passageiro]((léxico)-passageiro) 2.
