@@ -14,7 +14,7 @@
 * [Passageiro]((léxico)-passageiro) e [Motorista](motorista)
 
 ### Recursos: 
-* Carro, [Celular](smartphone), [Corrida](viagem), [Aplicativo](aplicativo), Conexão com a Internet.
+* [Carro]((léxico)carro), [Celular](smartphone), [Corrida](viagem), [Aplicativo](aplicativo), Conexão com a Internet.
 
 ### Episódios: 
 * [Passageiro]((léxico)-passageiro) solicita cancelamento
