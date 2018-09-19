@@ -5,6 +5,7 @@
 |18/09/2018|1.2|Adição dos léxicos de Formas de Pagamento| Luciano Santos|
 |18/09/2018|1.3|Adição dos léxicos de Avaliação| Rômulo Souza|
 |19/09/2018|1.4|Adição dos léxicos de Aplicativo - Passageiro| João Vítor Morandi|
+|19/09/2018|1.5|Adição dos léxicos de Passageiros|Victor Hugo|
 
 ***
 
@@ -36,3 +37,12 @@
 * [Viagem](viagem)
 * [Viagem Finalizada](viagem-finalizada)
 * [Viagem em Andamento]((léxico)-viagem-em-andamento)
+* [Aceitar]((léxico)-aceitar)
+* [Avaliar]((léxico)-avaliar)
+* [Corrida]((léxico)-corrida)
+* [Dirigir]((léxico)-dirigir)
+* [Escolher]((léxico)-escolher)
+* [Notificar]((léxico)-notificar)
+* [Receber]((léxico)-receber)
+* [Repassar]((léxico)-repassar)
+* [Carro]((léxico)-carro)
