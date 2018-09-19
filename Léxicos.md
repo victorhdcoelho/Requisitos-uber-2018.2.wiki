@@ -38,6 +38,7 @@
 * [Motorista](motorista)
 * [Notificar]((léxico)-notificar)
 * [Pagamento realizado]((léxico)-pagamento-realizado)
+* [Pagamento com Dinheiro Realizado]((léxico)-pagamento-com-dinheiro-realizado)
 * [Passageiro]((léxico)-passageiro)
 * [Problemas com o Smartphone](problemas-com-o-smartphone)
 * [Problemas com Site]((léxico)-problemas-com-site)
