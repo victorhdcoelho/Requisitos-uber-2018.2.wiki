@@ -7,7 +7,7 @@
 * O [passageiro]((léxico)-passageiro) 1  escolher local da viagem e tipo de [carro]((léxico)-carro).
 * O [passageiro]((léxico)-passageiro) 2 escolhe local perto do [passageiro]((léxico)-passageiro) 1.
 * Os [passageiro]((léxico)-passageiro) querem pagar menos em uma viagem.
-* Uber notifica o [Motorista]((léxico)-motorista). 
+* Uber [notifica]((léxico)-notificar) o [Motorista]((léxico)-motorista). 
 * [Motorista]((léxico)-motorista) está disposto a ir aos locais de encontro.
 
 ### Atores: 
