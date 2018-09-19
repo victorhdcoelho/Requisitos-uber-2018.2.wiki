@@ -12,7 +12,7 @@
 * [passageiro]((léxico)-passageiro), [Motorista]((léxico)-motorista), uber
 
 ### Recursos: 
-* Internete, aplicativo uber, celular, carro. 
+* Internete, aplicativo uber, celular, [carro]((léxico)-carro). 
 
 ### Episódios: 
 * [passageiro]((léxico)-passageiro) pede a [corrida]((léxico)-corrida) e notifica o [Motorista]((léxico)-motorista).
