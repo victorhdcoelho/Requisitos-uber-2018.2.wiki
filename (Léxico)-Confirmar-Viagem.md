@@ -10,3 +10,4 @@
 
 ### Sinonimos 
 * Aceitar viagem
+* Confirmou a viagem
