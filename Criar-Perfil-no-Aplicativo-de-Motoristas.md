@@ -16,7 +16,9 @@
 * Celular, Aplicativo UBER driver, Conexão com a Internet
 
 ### Episódios: 
-* O Motorista baixa o aplicativo UBER driver pelo seu Smartphone. 
+* A Pessoa pode cadastrar via telefone ou site.
+* A pessoa informa suas informações para cadastro pelo site.
+* Pelo celular, a pessoa baixa o aplicativo UBER driver pelo seu Smartphone. 
 * O Motorista informa no próprio aplicativo suas informações para cadastro.
 * O Motorista informa nome completo, cidade, número de telefone, e-mail, senha, número e tipo da CNH com EAR (Exerção de Atividade Remunerada) e Atestado de Antecedentes Criminais.
 * O Motorista deve cadastrar também informações do carro.
