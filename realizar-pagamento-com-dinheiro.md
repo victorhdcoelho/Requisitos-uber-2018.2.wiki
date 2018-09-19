@@ -18,7 +18,7 @@
 * Passageiro seleciona Forma de Pagamento em dinheiro.
 * Passageiro aguarda até à chegada no destino final.
 * Passageiro aguarda retorno dos sistema uber com o valor da corrida.
-* Passageiro realiza pagamento em dinheiro.
+* Passageiro [realiza pagamento em dinheiro]((léxico)-pagamento-com-dinheiro-realizado).
 * Após o passageiro pagar ele aguarda o troco, se não tiver necessidade de troco passageiro, segue com seus afazeres.
 
 ### Restrições: 
