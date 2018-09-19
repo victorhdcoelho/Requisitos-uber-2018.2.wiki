@@ -4,6 +4,7 @@
 |18/09/2018|1.1|Adição dos léxicos de Motorista e App Motorista| João Lucas|
 |18/09/2018|1.2|Adição dos léxicos de Formas de Pagamento| Luciano Santos|
 |18/09/2018|1.3|Adição dos léxicos de Avaliação| Rômulo Souza|
+|19/09/2018|1.4|Adição dos léxicos de Aplicativo - Passageiro| João Vítor Morandi|
 
 ***
 
@@ -18,15 +19,18 @@
 * [Chamar um Uber]((léxico)-chamar-um-uber)
 * [Código Promocional Aceito](código-promocional-aceito)
 * [Confirmar Viagem]((léxico)-confirmar-viagem)
+* [Conta](conta)
 * [Destino Final]((Léxico)-Destino-Final)
 * [Forma de Pagamento definida](forma-de-pagamento-definida)
 * [Local de Partida]((léxico)-local-de-partida)
+* [Menu](menu)
 * [Motorista](motorista)
 * [Pagamento realizado](pagamento-realizado)
 * [Problemas com o Smartphone](problemas-com-o-smartphone)
 * [Realizar um Pagamento](realizar-um-pagamento)
 * [Receber Viagem]((Léxico)-Receber-Viagem)
 * [Smartphone](smartphone)
+* [Suas Viagens](suas-viagens)
 * [Taxa de Cancelamento]((léxico)-taxa-de-cancelamento)
 * [Viagem](viagem)
 * [Viagem Finalizada](viagem-finalizada)
