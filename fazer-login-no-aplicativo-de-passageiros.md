@@ -19,7 +19,7 @@
 * Se desejar entrar pelo número de telefone, o usuário deve inserir seu número de telefone anteriormente cadastrado.
 
 ### Restrições: 
-* O passageiro deve selecionar um número existente
+* O passageiro deve digitar um número existente
 * O passageiro deve ter conexão com a internet
 
 
