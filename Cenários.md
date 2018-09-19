@@ -31,5 +31,6 @@
 * [Cenário 021 - Editar conta no Aplicativo de Passageiros](editar-conta-no-aplicativo-de-passageiros)
 * [Cenário 021 - Criar Perfil no Aplicativo de Motoristas](criar-perfil-no-aplicativo-de-motoristas)
 * [Cenário 022 - Selecionar o Destino da Viagem](selecionar-destino-da-viagem)
+* [Cenário 022 - Fazer login no Aplicativo de Motoristas](fazer-login-no-aplicativo-de-motoristas)
 * [Cenário 023 - Escolher o Tipo de Carro](escolher-o-tipo-de-carro)
 
