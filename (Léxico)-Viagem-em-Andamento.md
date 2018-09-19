@@ -11,3 +11,4 @@
 
 ### Sinonimos 
 * Meio da viagem
+* Embarcado
