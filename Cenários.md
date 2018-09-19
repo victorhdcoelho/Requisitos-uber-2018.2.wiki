@@ -48,3 +48,4 @@
 * [Cenário 041 - Selecionar o Destino da Viagem](selecionar-destino-da-viagem)
 * [Cenário 042 - Escolher o Tipo de Carro](escolher-o-tipo-de-carro)
 * [Cenário 043 - Opiniões sobre o Motorista](opiniões-sobre-o-motorista)
+* [Cenário 044 - Relatar um acidente](relatar-um-acidente)
