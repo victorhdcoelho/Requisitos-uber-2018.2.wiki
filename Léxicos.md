@@ -50,5 +50,5 @@
 * [Suas Viagens]((léxico)-suas-viagens)
 * [Taxa de Cancelamento]((léxico)-taxa-de-cancelamento)
 * [Viagem](viagem)
-* [Viagem Finalizada](viagem-finalizada)
 * [Viagem em Andamento]((léxico)-viagem-em-andamento)
+* [Viagem Finalizada](viagem-finalizada)
