@@ -7,7 +7,7 @@
 * Passageiro [solicitou uma viagem]((léxico)-chamar-um-uber)
 * [Motorista](motorista) [confirmou a viagem]((léxico)-confirmar-viagem)
 * [Motorista](motorista) chegou ao [local de partida]((léxico)-local-de-partida)
-* Passageiro embarcou
+* Passageiro [embarcou]((léxico)-viagem-em-andamento)
 * Passageiro deseja [cancelar a viagem](cancelar-viagem)
 
 ### Atores: 
