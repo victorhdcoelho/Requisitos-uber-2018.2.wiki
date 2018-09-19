@@ -24,13 +24,13 @@
 ### Restrições: 
 * O passageiro deve ter solicitado a viagem
 * O motorista deve ter confirmado a viagem
-* A taxa de cancelamento deve ser aplicada quando o passageiro cancela a viagem mais de 5 minutos depois de chamá-la
-* A taxa de cancelamento não deve ser aplicada ao passageiro, caso o motorista esteja mais de 5 minutos atrasado
-* A taxa de cancelamento não deve ser aplicada ao passageiro, caso o aplicativo detecte que o motorista não está se deslocando ao local partida
+* A [taxa de cancelamento]((léxico)-taxa-de-cancelamento) deve ser aplicada quando o passageiro cancela a viagem mais de 5 minutos depois de chamá-la
+* A [taxa de cancelamento]((léxico)-taxa-de-cancelamento) não deve ser aplicada ao passageiro, caso o motorista esteja mais de 5 minutos atrasado
+* A [taxa de cancelamento]((léxico)-taxa-de-cancelamento) não deve ser aplicada ao passageiro, caso o aplicativo detecte que o motorista não está se deslocando ao local partida
 * Passageiros que [cancelem muitas viagens](cancelar-viagem) em um curto período de tempo começam a ser taxados por novos cancelamentos, independente das restrições acima
 ### Exceções: 
-* Celular deixa de funcionar
-* Aplicativo trava
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Aplicativo trava](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
 * Falha na recepção de informações por parte do motorista
 
