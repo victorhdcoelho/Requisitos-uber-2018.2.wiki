@@ -12,3 +12,4 @@
 ### Sinonimos 
 * Chamar um carro
 * Solicitar viagem
+* Solicitar novas viagens
