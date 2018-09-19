@@ -35,6 +35,7 @@
 * [Cenário 021 - Criar Perfil de Motoristas](criar-perfil-de-motoristas)
 * [Cenário 022 - Fazer Login (Motorista)](fazer-login-motorista)
 * [Cenário 023 - Cadastrar Carro de Motorista](cadastrar-carro-de-motorista)
+* [Cenário 024 - Adicionar Mais Carros](adicionar-mais-carros)
 * [Cenário 026 - Motorista Aceita Corrida](motorista-aceita-corrida)
 * [Cenário 027 - Motorista Não Aceita Corrida](motorista-não-aceita-corrida)
 * [Cenário 028 - Passageiro SUV e Bag Pega Carona](passageiro-suv-e-bag-pega-carona)
