@@ -27,4 +27,5 @@
 ### Fontes:
 * Aplicativo Uber.
 * Formas de Pagamento na Uber - https://www.youtube.com/watch?v=PbYaIOI2doY
+* Uber Blog - https://www.uber.com/pt-BR/blog/todas-formas-pagamento-uber/
 
