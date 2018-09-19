@@ -4,31 +4,31 @@
 * Descrever as etapas para [salvar um local]((léxico)-local-salvo) no [aplicativo da Uber](aplicativo).
 
 ### Contexto: 
-* Passageiro deseja [salvar um local]((léxico)-local-salvo)
-* Passageiro está com o [aplicativo](aplicativo) aberto na tela inicial
+* [Passageiro]((léxico)-passageiro) deseja [salvar um local]((léxico)-local-salvo)
+* [Passageiro]((léxico)-passageiro) está com o [aplicativo](aplicativo) aberto na tela inicial
 
 ### Atores: 
-* Passageiro
+* [Passageiro]((léxico)-passageiro)
 
 ### Recursos: 
 * [Celular](smartphone), [Aplicativo](aplicativo), Conexão com a Internet, Localização.
 
 ### Episódios: 
-* Passageiro abre [menu lateral]((léxico)-menu)
-* Passageiro abre menu de configurações
-* Passageiro seleciona “Adicionar Local Salvo”
-* Passageiro digita endereço do [local que deseja salvar]((léxico)-local-salvo)
-* Passageiro define nome que deseja dar ao local
-* Passageiro confirma [local salvo]((léxico)-local-salvo)
+* [Passageiro]((léxico)-passageiro) abre [menu lateral]((léxico)-menu)
+* [Passageiro]((léxico)-passageiro) abre menu de configurações
+* [Passageiro]((léxico)-passageiro) seleciona “Adicionar Local Salvo”
+* [Passageiro]((léxico)-passageiro) digita endereço do [local que deseja salvar]((léxico)-local-salvo)
+* [Passageiro]((léxico)-passageiro) define nome que deseja dar ao local
+* [Passageiro]((léxico)-passageiro) confirma [local salvo]((léxico)-local-salvo)
 * [Local salvo]((léxico)-local-salvo) aparece na tela inicial do [aplicativo](aplicativo) (pós-condição)
 
 ### Restrições: 
-* Passageiro pode selecionar o local manualmente (Episódio 4)
-* O passageiro deve ter conexão com a internet
+* [Passageiro]((léxico)-passageiro) pode selecionar o local manualmente (Episódio 4)
+* O [passageiro]((léxico)-passageiro) deve ter conexão com a internet
 
 
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
-* Passageiro seleciona a localização errada
+* [Passageiro]((léxico)-passageiro) seleciona a localização errada
