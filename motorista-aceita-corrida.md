@@ -1,4 +1,4 @@
-# Cenário 026 - [Motorista]((léxico)-motorista) aceita corrida
+# Cenário 026 - [Motorista]((léxico)-motorista) aceita [corrida]((léxico)-corrida)
 
 ### Objetivo: 
 * [Motorista]((léxico)-motorista) [aceita]((léxico)-aceitar) a [corrida]((léxico)-corrida) do [passageiro]((léxico)-passageiro) para leva-lo ao [destino]((léxico)-destino-final).
