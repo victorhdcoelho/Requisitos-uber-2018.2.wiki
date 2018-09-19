@@ -10,5 +10,5 @@
 * [Cenário 003 - Cancelar Viagem (Em Andamento)](cancelar-viagem-andamento)
 * [Cenário 016 - Adicionar uma Forma de Pagamento](adicionar-uma-forma-de-pagamento)
 * [Cenário 017 - Realizar um Pagamento](realizar-um-pagamento)
-* [Cenário 018 - Adicionar um Código Promocional](adicionar-um-código-promocional)
+* [Cenário 018 - Adicionar um Código Promocional](adicionar-código-promocional)
 
