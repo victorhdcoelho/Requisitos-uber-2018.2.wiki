@@ -5,7 +5,7 @@
 
 ### Contexto: 
 
-* Após concluída a [viagem](viagem) e avaliação
+* Após concluída a [viagem](viagem) e [avaliação](avaliação-do-motorista)
 * Em qualquer localização
 * [Passageiro](passageiro) está apto a fazer a crítica
 
@@ -13,10 +13,10 @@
 * [Passageiro](passageiro) e suporte Uber
 
 ### Recursos: 
-* [Smartphone](smartphone), aplicativo da Uber, conexão com internet
+* [Smartphone](smartphone), [aplicativo](avaliação-do-motorista) da Uber, conexão com internet
 
 ### Episódios: 
-* [Viagem](viagem) finalizada
+* [Viagem finalizada](viagem-finalizada)
 * [Passageiro](passageiro) abre o aplicativo
 * [Passageiro](passageiro) consulta viagem já realizada
 * [Passageiro](passageiro) acessa Ajuda
