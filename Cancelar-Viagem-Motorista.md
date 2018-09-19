@@ -29,7 +29,7 @@
 * O índice de viagens canceladas do motorista deve subir
 
 ### Exceções:
-* Celular deixa de funcionar
-* Travamento do [aplicativo](aplicativo)
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Travamento do aplicativo](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
 * Falha na recepção de informações por parte do passageiro
