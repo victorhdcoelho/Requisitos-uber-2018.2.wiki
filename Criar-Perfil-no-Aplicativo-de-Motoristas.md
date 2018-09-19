@@ -28,6 +28,7 @@
 * O Motorista deve ter conexão com a internet.
 
 ### Exceções: 
+* Site está fora do Ar.
 * Celular deixar de funcionar.
 * Aplicativo travar.
 * Falha na transmissão de informações para a central de processamento UBER.
