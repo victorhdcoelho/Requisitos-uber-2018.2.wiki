@@ -4,7 +4,7 @@
 ### Contexto: 
 * Tela de Pagamento
 ### Atores: 
-* Passageiro
+* [Passageiro]((léxico)-passageiro)
 
 ### Recursos: 
 * Celular, Aplicativo, Conexão com a Internet, Dinheiro em espécie.
