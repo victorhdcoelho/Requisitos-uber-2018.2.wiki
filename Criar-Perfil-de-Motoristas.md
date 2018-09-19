@@ -16,21 +16,21 @@
 * [Celular](smartphone), [UBER Driver](aplicativo-motorista), Conexão com a Internet
 
 ### Episódios: 
-* A [Pessoa](motorista) pode cadastrar via [telefone](smartphone) ou site.
-* A [Pessoa](motorista) informa suas informações para cadastro pelo site.
+* A [Pessoa](motorista) pode cadastrar via [telefone](smartphone) ou [site]((léxico)-site).
+* A [Pessoa](motorista) informa suas informações para cadastro pelo [site]((léxico)-site).
 * Pelo celular, [a pessoa](motorista) baixa o [aplicativo UBER Driver](aplicativo-motorista) pelo seu [Smartphone](smartphone). 
 * O [Motorista](motorista) informa no próprio [aplicativo](aplicativo-motorista) suas informações para cadastro.
 * O [Motorista](motorista) informa nome completo, cidade, número de telefone, e-mail, senha, número e tipo da CNH com EAR (Exerção de Atividade Remunerada) e Atestado de Antecedentes Criminais.
-* O [Motorista](motorista) deve cadastrar também informações do carro.
+* O [Motorista](motorista) deve cadastrar também informações do [carro]((léxico)-carro).
 
 ### Restrições: 
 * O [Motorista](motorista) deve realizar o seu cadastro para começar o trabalho.
 * O [Motorista](motorista) deve ter conexão com a internet.
 
 ### Exceções: 
-* Site está fora do Ar.
-* [Smartphone](smartphone) deixar de funcionar.
-* [Aplicativo](aplicativo-motorista) travar.
+* [Site]((léxico)-problemas-com-site) está fora do Ar.
+* [Smartphone](problemas-com-o-smartphone) deixar de funcionar.
+* [Aplicativo não Funciona](aplicativo-não-funciona) travar.
 * Falha na transmissão de informações para a central de processamento UBER.
 * [Motorista](motorista) cadastrar alguma informação incorreta.
 * [Usuário](motorista) cadastrar e-mail ou telefone incorretamente.
