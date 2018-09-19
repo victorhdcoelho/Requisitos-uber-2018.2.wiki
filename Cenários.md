@@ -26,6 +26,8 @@
 * [Cenário 016 - Adicionar uma Forma de Pagamento](adicionar-uma-forma-de-pagamento)
 * [Cenário 017 - Realizar um Pagamento](realizar-pagamento)
 * [Cenário 018 - Adicionar um Código Promocional](adicionar-código-promocional)
+* [Cenário 019 - Realizar Pagamento com Dinheiro](realizar-pagamento-com-dinheiro)
+* [Cenário 020 - Realizar Pagamento com Paypal](realizar-pagamento-com-paypal)
 * [Cenário 019 - Fazer login no Aplicativo de Passageiros](fazer-login-no-aplicativo-de-passageiros)
 * [Cenário 020 - Abrir menu do Aplicativo de Passageiros](abrir-menu-do-aplicativo-de-passageiros)
 * [Cenário 021 - Editar conta no Aplicativo de Passageiros](editar-conta-no-aplicativo-de-passageiros)
