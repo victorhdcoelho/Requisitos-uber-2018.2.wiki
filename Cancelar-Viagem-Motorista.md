@@ -25,7 +25,7 @@
 
 ### Restrições:
 * O passageiro deve ter [solicitado a viagem]((léxico)-chamar-um-uber)
-* O motorista deve ter [confirmado a viagem]((léxico)-confirmar-viagem)
+* O [motorista](motorista) deve ter [confirmado a viagem]((léxico)-confirmar-viagem)
 * O índice de viagens canceladas do motorista deve subir
 
 ### Exceções:
