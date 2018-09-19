@@ -13,3 +13,4 @@
 
 ### Sinônimos 
 * Mau funcionamento do aplicativo
+* Aplicativo trava
