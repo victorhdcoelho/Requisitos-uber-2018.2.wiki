@@ -1,30 +1,30 @@
 # Cenário 010 - Solicitar Viagem 
 
 ### Objetivo: 
-* Solicitar uma viagem no aplicativo da Uber.
+* Solicitar uma viagem((léxico)-chamar-um-uber) no [aplicativo da Uber](aplicativo).
 
 ### Contexto: 
-* Passageiro deseja fazer uma viagem
-* Passageiro está com o aplicativo aberto na tela inicial
+* Passageiro deseja fazer uma [viagem](viagem)
+* Passageiro está com o [aplicativo](aplicativo) aberto na tela inicial
 
 ### Atores: 
 * Passageiro
 
 ### Recursos: 
-* Celular,  Aplicativo, Conexão com a Internet, Localização.
+* Celular,  [Aplicativo](aplicativo), Conexão com a Internet, Localização.
 
 ### Episódios: 
-* Passageiro escolhe o destino final
-* Passageiro escolhe local de partida
+* Passageiro escolhe o [destino final]((léxico)-destino-final)
+* Passageiro escolhe [local de partida]((léxico)-local-de-partida)
 * Passageiro escolhe tipo de carro
 * Passageiro verifica valor da corrida
 * Passageiro verifica tempo estimado da corrida
 * Passageiro confirma solicitação
-* Solicitação é enviada aos motoristas próximos (pós-condição)
+* Solicitação é enviada aos [motoristas](motorista) próximos (pós-condição)
 
 ### Restrições: 
-* Deve haver motoristas próximos para que o passageiro consiga fazer a solicitação de viagem
-* O passageiro deve ter alguma forma de pagamento pré-selecionada (Episódio 4)
+* Deve haver [motoristas](motorista) próximos para que o passageiro consiga fazer a [solicitação de viagem]((léxico)-chamar-um-uber)
+* O passageiro deve ter alguma [forma de pagamento pré-selecionada]((léxico)-forma-de-pagamento-definida) (Episódio 4)
 
 
 ### Exceções: 
