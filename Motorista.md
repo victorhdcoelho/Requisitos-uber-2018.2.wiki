@@ -9,6 +9,6 @@
 * A ser solicitada uma viagem, o motorista busca o passageiro no local designado.
 * Motorista tem a opção de cancelar a viagem caso haja problemas.
 
-### Sinonimos 
+### Sinônimos 
 * UBER driver
 * driver
