@@ -29,7 +29,7 @@
 ### Restrições: 
 * O passageiro deve ter solicitado a viagem
 * O [motorista](motorista) deve ter confirmado a viagem
-* O passageiro deve estar embarcado
+* O passageiro deve estar [embarcado]((léxico)-viagem-em-andamento)
 
 ### Exceções: 
 * Celular deixa de funcionar
