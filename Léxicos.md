@@ -26,6 +26,7 @@
 * [Menu]((léxico)-menu)
 * [Motorista](motorista)
 * [Pagamento realizado]((léxico)-pagamento-realizado)
+* [Passageiro]((léxico)-passageiro)
 * [Problemas com o Smartphone](problemas-com-o-smartphone)
 * [Realizar um Pagamento]((léxico)-realizar-um-pagamento)
 * [Receber Viagem]((Léxico)-Receber-Viagem)
