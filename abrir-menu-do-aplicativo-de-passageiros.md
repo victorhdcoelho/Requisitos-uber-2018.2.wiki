@@ -1,4 +1,4 @@
-# Cenário 020 - Abrir menu do Aplicativo de Passageiros
+# Cenário 039 - Abrir menu do Aplicativo de Passageiros
 
 ### Objetivo: 
 * Descrever as etapas para abrir o menu e qual o impacto dessa ação no contexto geral
