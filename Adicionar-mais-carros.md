@@ -2,31 +2,31 @@
 
 ### Objetivo: 
 
-* Informar a opção de cadastrar um ou mais carros.
+* Informar a opção de cadastrar um ou mais [carros]((léxico)-carro)
 
 ### Contexto: 
-* Motorista cadastrar mais carro.
-* Para adição de mais veículos o usuário deve entrar no aplicativo ou site e logar em seu perfil.
+* [Motorista](motorista) cadastrar mais [carro]((léxico)-carro).
+* Para adição de mais veículos o usuário deve entrar no [Aplicativo do Motorista](aplicativo-motorista) ou [site]((léxico)-site) e logar em seu perfil.
 
 ### Atores: 
-* Carros, Motoristas
+* [Carro]((léxico)-carro), [Motorista](motorista)
 
 ### Recursos: 
-* Celular ou Computador, Aplicativo UBER driver, Conexão com a Internet
+* [Smartphone](smartphone) ou [Computador]((léxico)-site), [Aplicativo do Motorista](aplicativo-motorista), Conexão com a Internet
 
 ### Episódios: 
 
-* O Motorista pode adicionar mais de um carro via telefone ou site.
-* O Motorista informa seu e-mail ou telefone e senha.
-* O Motorista informa as principais informações do novo carro a ser cadastrado: fabricante, o modelo, o ano, a placa do veículo e sua cor exterior.
+* O [Motorista](motorista) pode adicionar mais de um [carro]((léxico)-carro) via telefone ou site.
+* O [Motorista](motorista) informa seu e-mail ou telefone e senha.
+* O [Motorista](motorista) informa as principais informações do novo [carro]((léxico)-carro) a ser cadastrado: fabricante, o modelo, o ano, a placa do veículo e sua cor exterior.
 
 ### Restrições: 
-* O Motorista deve ter um perfil para adicionar o carro.
-* O Motorista deve ter conexão com a internet.
+* O [Motorista](motorista) deve ter um perfil para adicionar o [carro]((léxico)-carro).
+* O [Motorista](motorista) deve ter conexão com a internet.
 
 ### Exceções: 
-* Site está fora do Ar.
-* Celular deixar de funcionar.
-* Aplicativo travar.
+* [Site]((léxico)-site) está fora do Ar.
+* [Celular deixar de funcionar](problemas-com-o-smartphone).
+* [Aplicativo travar](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento UBER.
-* Motorista cadastrar alguma informação incorreta.
+* [Motorista](motorista) cadastrar alguma informação incorreta.
