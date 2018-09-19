@@ -10,6 +10,6 @@
 * Ao chamar um Uber e embarcar no carro é feita a corrida até o destino final.
 
 ### Sinonimos 
+* Corrida
 * Corridas
 * Viagens
-* Viagem
