@@ -1,26 +1,26 @@
 # Cenário 004 - Adicionar Local Salvo
 
 ### Objetivo: 
-* Descrever as etapas para salvar um local no aplicativo da Uber.
+* Descrever as etapas para [salvar um local]((léxico)-local-salvo) no aplicativo da Uber.
 
 ### Contexto: 
-* Passageiro deseja salvar um local
-* Passageiro está com o aplicativo aberto na tela inicial
+* Passageiro deseja [salvar um local]((léxico)-local-salvo)
+* Passageiro está com o [aplicativo](aplicativo) aberto na tela inicial
 
 ### Atores: 
 * Passageiro
 
 ### Recursos: 
-* Celular, Aplicativo, Conexão com a Internet, Localização.
+* [Celular](smartphone), [Aplicativo](aplicativo), Conexão com a Internet, Localização.
 
 ### Episódios: 
-* Passageiro abre menu lateral
+* Passageiro abre [menu lateral]((léxico)-menu-lateral)
 * Passageiro abre menu de configurações
 * Passageiro seleciona “Adicionar Local Salvo”
-* Passageiro digita endereço do local que deseja salvar
+* Passageiro digita endereço do [local que deseja salvar]((léxico)-local-salvo)
 * Passageiro define nome que deseja dar ao local
-* Passageiro confirma local salvo
-* Local salvo aparece na tela inicial do aplicativo (pós-condição)
+* Passageiro confirma [local salvo]((léxico)-local-salvo)
+* [Local salvo]((léxico)-local-salvo) aparece na tela inicial do aplicativo (pós-condição)
 
 ### Restrições: 
 * Passageiro pode selecionar o local manualmente (Episódio 4)
@@ -28,7 +28,7 @@
 
 
 ### Exceções: 
-* Celular deixa de funcionar
-* Aplicativo trava
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Aplicativo trava](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
 * Passageiro seleciona a localização errada
