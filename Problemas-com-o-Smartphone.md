@@ -1,7 +1,7 @@
 # Problemas com o Smartphone
 
 ### Classificação
-* Objeto
+* Estado
 
 ### Noção
 * Perda do aparelho celular
@@ -13,5 +13,4 @@
 * O usuário se torna impossibilitado de realizar a avaliação devido a problemas no smartphone
 
 ### Sinonimos 
-* Problemas com o telefone
-* Problemas com o celular
+* Smartphone defeituoso
