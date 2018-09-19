@@ -1,0 +1,30 @@
+# Cenário 019 - Fazer login no Aplicativo de Passageiros
+
+### Objetivo: 
+* Mostra o processo de login no aplicativo de passageiros
+
+### Contexto: 
+* Passageiro deseja entrar no aplicativo sendo que já está cadastrado
+* Passageiro está com o aplicativo aberto na tela de login
+
+### Atores: 
+* Passageiros
+
+### Recursos: 
+* Celular, Aplicativo, Conexão com a Internet
+
+### Episódios: 
+* Passageiro escolhe se deseja logar com número de celular ou com rede social
+* Se desejar entrar com rede social, o usuário deve escolher uma conta já existente em uma das redes sociais disponíveis
+* Se desejar entrar pelo número de telefone, o usuário deve inserir seu número de telefone anteriormente cadastrado.
+
+### Restrições: 
+* O passageiro deve selecionar um número existente
+* O passageiro deve ter conexão com a internet
+
+
+### Exceções: 
+* Celular deixa de funcionar
+* Aplicativo trava
+* Falha na transmissão de informações para a central de processamento Uber
+* Passageiro seleciona uma rede social na qual ele não tem conta
