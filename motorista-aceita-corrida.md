@@ -15,7 +15,7 @@
 * Internete, aplicativo uber, celular, [carro]((léxico)-carro). 
 
 ### Episódios: 
-* [passageiro]((léxico)-passageiro) pede a [corrida]((léxico)-corrida) e notifica o [Motorista]((léxico)-motorista).
+* [passageiro]((léxico)-passageiro) [pede]((léxico)-pedir) a [corrida]((léxico)-corrida) e notifica o [Motorista]((léxico)-motorista).
 * [Motorista]((léxico)-motorista) aceita a [corrida]((léxico)-corrida) e notifica o [passageiro]((léxico)-passageiro).
 * [Motorista]((léxico)-motorista) dar carona ao [passageiro]((léxico)-passageiro).
 * [Motorista]((léxico)-motorista) recebe o dinheiro e repassa parte à uber.
