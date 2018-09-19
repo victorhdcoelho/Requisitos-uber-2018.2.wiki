@@ -1,42 +1,42 @@
 # Cenário 029 -  passageiro uber pegar carona
 
 ### Objetivo: 
-* Pegar carona via app uber para chegar ao destino. .
+* Pegar carona via app uber para chegar ao destino.
 
 ### Contexto: 
-* O passageiro  escolher local da viagem e tipo de carro.
+* O passageiro  escolher local da viagem e tipo de [carro]((léxico)-carro).
 * Uber notifica o motorista. 
-* Motorista está disposto a ir ao local de encontro.
+* [Motorista]((léxico)-motorista) está disposto a ir ao local de encontro.
 
 ### Atores: 
-* Passageiro, motorista, uber
+* Passageiro, [Motorista]((léxico)-motorista), uber
 
 ### Recursos: 
-* Internete, aplicativo uber, celular, carro. 
+* Internete, aplicativo uber, celular, [carro]((léxico)-carro). 
 
 ### Episódios: 
 * Passageiro pede o uber.
 * Passageiro escolhe forma de pagamento.
 * Uber notifica motorista.
-* Motorista aceita pedido.
-* Motorista dirige até passageiro.
+* [Motorista]((léxico)-motorista) aceita pedido.
+* [Motorista]((léxico)-motorista) dirige até passageiro.
 * Passageiro pega carona com motorista.
-* Motorista coloca a bagagem no carro.
-* Motorista leva passageiro para o destino.
-* Motorista e passageiro se avaliam.
+* [Motorista]((léxico)-motorista) coloca a bagagem no [carro]((léxico)-carro).
+* [Motorista]((léxico)-motorista) leva passageiro para o destino.
+* [Motorista]((léxico)-motorista) e passageiro se avaliam.
 * A corrida acaba. 
 
 ### Restrições: 
 * Ter internete.
 * Ter aplicativo e ser cadastrado.
-* Ter carro e saber dirgir. 
+* Ter [carro]((léxico)-carro) e saber dirgir. 
 
 ### Exceções: 
 * Acidente.
 * Assalto.
 * Sequestro.
 * Falta de internete.
-* Carro quebrar. 
+* [carro]((léxico)-carro) quebrar. 
 * Passageiro não ser bem avaliado.
-* Motorista não ser bem avaliado.
-* Motorista e nem passageiro tiverem troco.
+* [Motorista]((léxico)-motorista) não ser bem avaliado.
+* [Motorista]((léxico)-motorista) e nem passageiro tiverem troco.
