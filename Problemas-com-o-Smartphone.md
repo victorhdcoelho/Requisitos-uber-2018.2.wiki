@@ -13,5 +13,5 @@
 * O usuário se torna impossibilitado de realizar a avaliação devido a problemas no smartphone
 
 ### Sinonimos 
-* Telefone
-* Celular
+* Problemas com o telefone
+* Problemas com o celular
