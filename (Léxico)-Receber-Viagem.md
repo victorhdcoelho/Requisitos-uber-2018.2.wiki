@@ -6,3 +6,6 @@
 
 ### Impacto
 * O motorista está apto a confirmar ou não a viagem.
+
+### Sinonimos
+* Receber nova viagem
