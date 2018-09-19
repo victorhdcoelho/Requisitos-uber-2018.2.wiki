@@ -26,7 +26,7 @@
 * [Motorista]((léxico)-motorista) coloca a bagagem no [carro]((léxico)-carro).
 * [Motorista]((léxico)-motorista) leva [passageiro]((léxico)-passageiro) para o destino.
 * [Motorista]((léxico)-motorista) e [passageiro]((léxico)-passageiro) se avaliam.
-* A corrida acaba. 
+* A [corrida]((léxico)-corrida) acaba. 
 
 ### Restrições: 
 * Ter internete.
