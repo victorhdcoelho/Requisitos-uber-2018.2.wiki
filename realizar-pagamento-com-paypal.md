@@ -34,7 +34,12 @@
 * Falha na transmissão de informações para a central de processamento Uber
 * Pagamento recusado
 
-
+### Fontes:
+* Uber Blog - https://www.uber.com/pt-BR/blog/baixada-santista/pague-seu-uber-com-paypal/
+* Uber Blog - https://www.uber.com/pt-BR/blog/todas-formas-pagamento-uber/
+* Aplicativo Uber
+* Formas de Pagamento na Uber - https://www.youtube.com/watch?v=PbYaIOI2doY
+* Forma de pagamento UBER/ PAYPAL - https://www.youtube.com/watch?v=YHar55QnxV8
 
 
 
