@@ -19,7 +19,7 @@
 * [Viagem finalizada](viagem-finalizada)
 * [Passageiro](passageiro) abre o aplicativo
 * [Passageiro](passageiro) consulta viagem já realizada
-* [Passageiro](passageiro) acessa [Ajuda](ajuda)
+* [Passageiro](passageiro) acessa [Ajuda]((Léxico)-Ajuda)
 * [Passageiro](passageiro) relata o acidente 
 * Suporte da Uber entra em contato com o [Passageiro](passageiro) no aplicativo 
 
