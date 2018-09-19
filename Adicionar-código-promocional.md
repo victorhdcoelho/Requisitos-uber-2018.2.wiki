@@ -1,13 +1,13 @@
 # Cenário 018 - Adicionar Código Promocional
 
 ### Objetivo:
-* Inserir um código promocional
+* [Inserir um código promocional]((léxico)-adicionar-um-código-promocional)
 
 ### Contexto: 
 * Tela de códigos promocionais
 
 ### Atores: 
-* Passageiro
+* [Passageiro]((léxico)-passageiro)
 
 ### Recursos: 
 * Celular, Corrida, Aplicativo, Conexão com a Internet.
@@ -16,9 +16,9 @@
 * Passageiro inicia o app da Uber.
 * Passageiro abre menu lateral.
 * Passageiro seleciona Pagamento.
-* Passageiro seleciona adicionar código promocional.
+* Passageiro seleciona [adicionar código promocional]((léxico)-adicionar-um-código-promocional).
 * Passageiro aguarda verificação de código promocional.
-* Passageiro recebe resposta de validação do código promocional.
+* Passageiro recebe resposta que o [Código Promocional foi aceito]((léxico)-código-promocional-aceito).
 
 ### Restrições:
 * O passageiro deve possuir um código promocional
