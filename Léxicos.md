@@ -17,7 +17,7 @@
 * [Cancelar Viagem](cancelar-viagem)
 * [Código Promocional Aceito](código-promocional-aceito)
 * [Confirmar Viagem](léxico:confirmar-viagem)
-* [Destino Final](Léxico:Destino-Final)
+* [Destino Final]((Léxico)-Destino-Final)
 * [Forma de Pagamento definida](forma-de-pagamento-definida)
 * [Local de Partida](léxico:-local-de-partida)
 * [Motorista](motorista)
