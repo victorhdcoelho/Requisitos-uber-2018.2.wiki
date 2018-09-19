@@ -1,4 +1,4 @@
-# Cenário 041 - Selecionar o Destino da Viagem
+# Cenário 034 - Selecionar o Destino da Viagem
 
 ### Objetivo: 
 * Descrever como o [passageiro]((léxico)passageiro) pode escolher por meio do [aplicativo]((léxico)aplicativo) para onde ele quer ir utilizando o uber.
