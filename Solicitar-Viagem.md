@@ -1,7 +1,7 @@
 # Cenário 010 - Solicitar Viagem 
 
 ### Objetivo: 
-* Solicitar uma viagem((léxico)-chamar-um-uber) no [aplicativo da Uber](aplicativo).
+* [Solicitar uma viagem]((léxico)-chamar-um-uber) no [aplicativo da Uber](aplicativo).
 
 ### Contexto: 
 * Passageiro deseja fazer uma [viagem](viagem)
@@ -29,6 +29,6 @@
 
 ### Exceções: 
 * Celular deixa de funcionar
-* Aplicativo trava
+* [Aplicativo trava](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
 * Passageiro seleciona a localização errada
