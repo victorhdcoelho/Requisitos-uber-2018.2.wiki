@@ -11,7 +11,7 @@
 * [Adicionar um código promocional](adicionar-um-código-promocional)
 * [Aplicativo](aplicativo)
 * [Aplicativo do Motorista](aplicativo-motorista)
-* [Aplicativo não Funciona](aplicativo-nao-funciona)
+* [Aplicativo não Funciona](aplicativo-não-funciona)
 * [Avaliação do Motorista](avaliação-do-motorista)
 * [Avaliação do Passageiro](avaliação-do-passageiro)
 * [Cancelar Viagem](cancelar-viagem)
