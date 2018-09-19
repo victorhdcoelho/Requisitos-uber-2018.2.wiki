@@ -5,7 +5,8 @@
 |18/09/2018|1.2|Adição de cenários relacionados a carros|Davi Alves|
 |18/09/2018|1.3|Adição de cenários relacionados à avaliação|Rômulo  Souza|
 |19/09/2018|1.4|Adição de cenários relacionados a aplicativo - passageiro|João Vítor Morandi|
-|20/09/2018|1.5|Adição de cenários relacionados a passageiros|Victor Hugo|
+|19/09/2018|1.5|Adição de cenários relacionados a passageiros|Victor Hugo|
+|19/09/2018|1.6|Adição de cenários relacionados a motorista|João Lucas|
 
 ***
 
@@ -36,6 +37,7 @@
 * [Cenário 022 - Selecionar o Destino da Viagem](selecionar-destino-da-viagem)
 * [Cenário 022 - Fazer Login (Motorista)](fazer-login-motorista)
 * [Cenário 023 - Escolher o Tipo de Carro](escolher-o-tipo-de-carro)
+* [Cenário 023 - Cadastrar Carro de Motoristas](cadastrar-carro-de-motoristas)
 * [Cenário 026 - Motorista Aceita Corrida](motorista-aceita-corrida)
 * [Cenário 027 - Motorista Não Aceita Corrida](motorista-não-aceita-corrida)
 * [Cenário 028 - Passageiro SUV e Bag Pega Carona](passageiro-suv-e-bag-pega-carona)
