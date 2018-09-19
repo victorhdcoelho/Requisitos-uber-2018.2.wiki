@@ -29,7 +29,7 @@
 
 
 ### Exceções: 
-* [Celular deixa de funcionar](problemas-com-celular)
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
 * Passageiro seleciona os contatos errados
