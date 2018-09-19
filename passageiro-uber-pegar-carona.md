@@ -4,7 +4,7 @@
 * Pegar carona via app uber para chegar ao destino.
 
 ### Contexto: 
-* O [passageiro]((léxico)-passageiro)  escolher local da viagem e tipo de [carro]((léxico)-carro).
+* O [passageiro]((léxico)-passageiro)  [escolher]((léxico)-escolher) local da viagem e tipo de [carro]((léxico)-carro).
 * Uber [notifica]((léxico)-notificar) o [Motorista]((léxico)-motorista). 
 * [Motorista]((léxico)-motorista) está disposto a ir ao local de encontro.
 
@@ -16,7 +16,7 @@
 
 ### Episódios: 
 * [passageiro]((léxico)-passageiro) [pede]((léxico)-pedir) o uber.
-* [passageiro]((léxico)-passageiro) escolhe forma de pagamento.
+* [passageiro]((léxico)-passageiro) [escolher]((léxico)-escolher) forma de pagamento.
 * Uber [notifica]((léxico)-notificar) [Motorista]((léxico)-motorista).
 * [Motorista]((léxico)-motorista) aceita pedido.
 * [Motorista]((léxico)-motorista) dirige até [passageiro]((léxico)-passageiro).
