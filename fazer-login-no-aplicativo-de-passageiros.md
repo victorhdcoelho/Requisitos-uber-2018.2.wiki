@@ -1,7 +1,7 @@
 # Cenário 031 - Fazer login no Aplicativo de Passageiros
 
 ### Objetivo: 
-* Mostra o processo de login no aplicativo de passageiros
+* Mostra o processo de login no [aplicativo]((léxico)aplicativo) de [passageiros]((léxico)passageiro)
 
 ### Contexto: 
 * [Passageiro]((léxico)passageiro) deseja entrar no aplicativo sendo que já está cadastrado
@@ -11,10 +11,10 @@
 * [Passageiros]((léxico)passageiro)
 
 ### Recursos: 
-* Celular, [Aplicativo]((léxico)aplicativo), Conexão com a Internet
+* [Celular]((léxico)smartphone), [Aplicativo]((léxico)aplicativo), Conexão com a Internet
 
 ### Episódios: 
-* [Passageiro]((léxico)passageiro) escolhe se deseja logar com número de celular ou com rede social
+* [Passageiro]((léxico)passageiro) [escolhe]((léxico)escolher) se deseja logar com número de celular ou com rede social
 * Se desejar entrar com rede social, o [passageiro]((léxico)passageiro) deve escolher uma [conta]((léxico)conta) já existente em uma das redes sociais disponíveis
 * Se desejar entrar pelo número de telefone, o [passageiro]((léxico)passageiro) deve inserir seu número de telefone anteriormente cadastrado.
 * O [passageiro]((léxico)passageiro) deve digitar sua senha anteriormente cadastrada
