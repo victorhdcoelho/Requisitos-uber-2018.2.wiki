@@ -38,7 +38,5 @@
 * Falha na recepção de informações por parte do [motorista](motorista)
 * Caso o [passageiro]((léxico)-passageiro) [cancele a viagem](cancelar-viagem) por acidente, o [motorista](motorista) poderá deixá-lo no [destino final]((léxico)-destino-final) e solicitar um reajuste de valor a Uber.
 
-### Fontes:
-https://help.uber.com/h/56270015-1d1d-4c08-a460-3b94a090de23
-https://help.uber.com/h/053be67d-5404-40ba-a54e-9d5c864fe1c8
+### Fonte:
 https://help.uber.com/h/6bec690f-ee35-40ba-96ee-c38a8ae796e0
