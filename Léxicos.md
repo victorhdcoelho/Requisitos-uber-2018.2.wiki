@@ -7,6 +7,7 @@
 |19/09/2018|1.4|Adição dos léxicos de Aplicativo - Passageiro| João Vítor Morandi|
 |19/09/2018|1.5|Adição dos léxicos de Passageiros|Victor Hugo|
 |19/09/2018|1.6|Adição dos léxicos de Feedback|João Pedro|
+|19/09/2018|1.7|Adição dos léxicos de Site|João Lucas|
 
 ***
 * [Aceitar]((léxico)-aceitar)
@@ -38,11 +39,13 @@
 * [Pagamento realizado]((léxico)-pagamento-realizado)
 * [Passageiro]((léxico)-passageiro)
 * [Problemas com o Smartphone](problemas-com-o-smartphone)
+* [Problemas com Site]((léxico) problemas-com-site)
 * [Realizar um Pagamento]((léxico)-realizar-um-pagamento)
 * [Receber Viagem]((Léxico)-Receber-Viagem)
 * [Receber]((léxico)-receber)
 * [Recibo]((Léxico)-recibo)
 * [Repassar]((léxico)-repassar)
+* [Site]((léxico) site)
 * [Smartphone](smartphone)
 * [Suas Viagens]((léxico)-suas-viagens)
 * [Taxa de Cancelamento]((léxico)-taxa-de-cancelamento)
