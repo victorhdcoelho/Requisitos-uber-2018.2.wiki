@@ -46,7 +46,7 @@
 * [Receber]((léxico)-receber)
 * [Recibo]((Léxico)-recibo)
 * [Repassar]((léxico)-repassar)
-* [Revisão de valores ou taxas]((Léxico)-Revisao-de-valores-ou-taxas)
+* [Revisão de valores ou taxas]((Léxico)-Revisão-de-valores-ou-taxas)
 * [Site]((léxico)-site)
 * [Smartphone](smartphone)
 * [Suas Viagens]((léxico)-suas-viagens)
