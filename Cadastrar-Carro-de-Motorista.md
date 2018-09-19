@@ -1,11 +1,11 @@
-# Cenário 023 - Cadastrar Carro de Motoristas
+# Cenário 023 - Cadastrar Carro de Motorista
 
 ### Objetivo: 
 
 * Mostrar o processo de criação de cadastro dos carros de motoristas
 
 ### Contexto: 
-* Pessoa cadastrar um carro.
+* Motorista cadastrar um carro.
 * Para cadastro, o usuário deve entrar no aplicativo ou site e logar seu perfil.
 
 ### Atores: 
@@ -15,7 +15,6 @@
 * Celular ou Computador, Aplicativo UBER driver, Conexão com a Internet
 
 ### Episódios: 
-fabricante, o modelo, o ano e a placa do veículo, bem como sua cor exterior.
 * A Pessoa pode cadastrar o carro via telefone ou site.
 * A Pessoa informa seu login e senha.
 * O Motorista informa as principais informações do carro que são: fabricante, o modelo, o ano, a placa do veículo e sua cor exterior.
