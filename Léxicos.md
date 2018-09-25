@@ -9,6 +9,7 @@
 |19/09/2018|1.6|Adição dos léxicos de Feedback|João Pedro|
 |19/09/2018|1.7|Adição dos léxicos de Site|João Lucas|
 |19/09/2018|1.8|Adição dos léxicos de Cancelamento de Viagem|Renan Schadt|
+|25/09/2018|1.9|Adição do léxico da UBER| João Lucas|
 
 ***
 * [Aceitar]((léxico)-aceitar)
@@ -54,6 +55,7 @@
 * [Smartphone](smartphone)
 * [Suas Viagens]((léxico)-suas-viagens)
 * [Taxa de Cancelamento]((léxico)-taxa-de-cancelamento)
+* [UBER]((léxico)-uber)
 * [Viagem](viagem)
 * [Viagem em Andamento]((léxico)-viagem-em-andamento)
 * [Viagem Finalizada](viagem-finalizada)
