@@ -4,12 +4,11 @@
 * Verbo
 
 ### Noção
-* Ato realizado pelo passageiro. 
-* Ocorre quando o passageiro deseja definir um método de pagamento.
+* [Passageiro]((léxico)-passageiro) ao abrir o aplicativo deseja configurar uma opção padrão para suas futuras interações com o serviço. 
 
 ### Impacto
-* Forma de Pagamento definida.
+* Forma de pagamento definida como padrão.
 * Forma de Pagamento definida como favorita pelo sistema da uber.
 
-### Sinonimos 
-* Formas de Pagamento
+### Sinônimos 
+* Adicionar Formas de Pagamento
