@@ -1,4 +1,4 @@
-# Cenário 38 - Escolher uma Forma de Pagamento
+# Cenário 038 - Escolher uma Forma de Pagamento
 ### Objetivo: 
 * [Definir Forma de Pagamento]((léxico)-forma-de-pagamento-definida)
 ### Contexto: 
