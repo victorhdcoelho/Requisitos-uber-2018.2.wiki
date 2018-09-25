@@ -17,7 +17,7 @@
 * Passageiro é apresentado a tela de Pagamento
 * Passageiro seleciona Forma de Pagamento com crédito/débito.
 * Passageiro aguardará o processamento do pagamento pela uber.
-* Passageiro recebe retorno dos sistema uber com o [pagamento com crédito/débito realizado]((léxico)-pagamento-com-crédito/débito-realizado).
+* Passageiro recebe retorno dos sistema uber com o [pagamento com crédito/débito realizado]((léxico)-pagamento-com-crédito-débito-realizado).
 * Passageiro é transportado até seu destino final.
 
 ### Restrições: 
