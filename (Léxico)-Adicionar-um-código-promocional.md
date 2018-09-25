@@ -4,13 +4,11 @@
 * Verbo
 
 ### Noção
-* Tarefa realizada pelo passageiro
-* Ocorre quando uma passageiro deseja inserir um código promocional.
-* Sistema do Uber processa o código promocional.
+* [Passageiro]((léxico)-passageiro) possui um cupom e deseja usá-lo e o sistema uber terá que processar o cupom.
 
 ### Impacto
-* Código promocional aceito.
+* Código promocional é validado.
 * Código promocional adicionado.
-* O código já pode ser utilizado nas corridas.
 ### Sinonimos 
 * Inserir código promocional
+* Adicionar código promocional
