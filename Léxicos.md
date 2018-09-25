@@ -10,6 +10,7 @@
 |19/09/2018|1.7|Adição dos léxicos de Site|João Lucas|
 |19/09/2018|1.8|Adição dos léxicos de Cancelamento de Viagem|Renan Schadt|
 |25/09/2018|1.9|Adição do léxico da UBER| João Lucas|
+|25/09/2018|2.0|Adição dos léxicos de Formas de Pagamento| Luciano Santos|
 
 ***
 * [Aceitar]((léxico)-aceitar)
@@ -39,8 +40,10 @@
 * [Menu]((léxico)-menu)
 * [Motorista](motorista)
 * [Notificar]((léxico)-notificar)
+* [Pagamento com crédito/débito realizado]((léxico)-pagamento-com-crédito-débito-realizado)
 * [Pagamento com Dinheiro Realizado]((léxico)-pagamento-com-dinheiro-realizado)
 * [Pagamento com Paypal Realizado]((léxico)-pagamento-com-paypal-realizado)
+* [Pagamento com uber pré-pago realizado]((léxico)-pagamento-com-uber-pré-pago-realizado)
 * [Pagamento realizado]((léxico)-pagamento-realizado)
 * [Passageiro]((léxico)-passageiro)
 * [Problemas com o Smartphone](problemas-com-o-smartphone)
@@ -59,3 +62,5 @@
 * [Viagem](viagem)
 * [Viagem em Andamento]((léxico)-viagem-em-andamento)
 * [Viagem Finalizada](viagem-finalizada)
+
+
