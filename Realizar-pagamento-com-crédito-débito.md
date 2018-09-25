@@ -1,4 +1,4 @@
-# Cenário 022 - Realizar Pagamento com Crédito/Débito
+# Cenário 039 - Realizar Pagamento com Crédito/Débito
 ### Objetivo: 
 * Pagar a corrida com Crédito/Débito
 ### Contexto: 
