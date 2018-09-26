@@ -4,7 +4,7 @@
 * [Inserir um código promocional]((léxico)-adicionar-um-código-promocional)
 
 ### Contexto: 
-* Tela de códigos promocionais
+* Após adquiri um cupom promocional usuário deseja utilizar.
 
 ### Atores: 
 * [Passageiro]((léxico)-passageiro)
@@ -13,15 +13,15 @@
 * Celular, Corrida, Aplicativo, Conexão com a Internet.
 
 ### Episódios: 
-* Passageiro inicia o app da Uber.
-* Passageiro abre menu lateral.
-* Passageiro seleciona Pagamento.
-* Passageiro seleciona [adicionar código promocional]((léxico)-adicionar-um-código-promocional).
-* Passageiro aguarda verificação de código promocional.
-* Passageiro recebe resposta que o [Código Promocional foi aceito]((léxico)-código-promocional-aceito).
+* [Passageiro]((léxico)-passageiro) inicia o app da Uber.
+* [Passageiro]((léxico)-passageiro) abre menu lateral.
+* [Passageiro]((léxico)-passageiro) seleciona Pagamento.
+* [Passageiro]((léxico)-passageiro) seleciona [adicionar código promocional]((léxico)-adicionar-um-código-promocional).
+* [Passageiro]((léxico)-passageiro) aguarda verificação de código promocional.
+* [Passageiro]((léxico)-passageiro) recebe resposta que o [Código Promocional foi aceito]((léxico)-código-promocional-aceito).
 
 ### Restrições:
-* O passageiro deve possuir um código promocional
+* O [passageiro]((léxico)-passageiro) deve possuir um código promocional
 * O código deve ser válido
 
 ### Exceções:
