@@ -13,7 +13,7 @@
 * Passageiro inicia o app da Uber.
 * Passageiro define um destino.
 * Passageiro seleciona um modelo de carro: [UberX](uber-x),[Select](uber-select) e [Black](uber-black).
-* Passageiro pode [adicionar forma de pagamento]((léxico)-adicionar-forma-de-pagamento): [Crédito/Débito](Realizar-pagamento-com-crédito-débito), [Dinheiro](realizar-pagamento-com-dinheiro), [Paypal](realizar-pagamento-com-paypal) e Uber pré-pago.
+* Passageiro pode [adicionar forma de pagamento]((léxico)-adicionar-forma-de-pagamento): [Crédito/Débito](Realizar-pagamento-com-crédito-débito), [Dinheiro](realizar-pagamento-com-dinheiro), [Paypal](realizar-pagamento-com-paypal) e [Uber pré-pago](Realizar-pagamento-com-uber-pré-pago)
 * Passageiro confirma uber escolhido.
 ### Restrições: 
 * O passageiro deve estar logado no aplicativo.
