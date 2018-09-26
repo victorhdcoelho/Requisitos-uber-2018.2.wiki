@@ -10,23 +10,23 @@
 * Celular, Aplicativo, Conexão com a Internet, conta no paypal.
 
 ### Episódios:  
-* Passageiro inicia o app da Uber.
-* Passageiro solicita um uber.
-* Passageiro define sua localização
-* Passageiro define destino final
-* Passageiro é apresentado a tela de Pagamento
-* Passageiro seleciona Forma de Pagamento com paypal.
-* Passageiro será direcionado para o site do paypal.
-* Passageiro realizara login no site do paypal.
-* Passageiro escolhera sua forma de pagamento disponível no paypal.
-* Passageiro aguardará o processamento do pagamento pela uber.
-* Passageiro recebe retorno dos sistema uber com o [pagamento com paypal realizado]((léxico)-pagamento-com-paypal-realizado).
-* Passageiro é transportado até seu destino final.
+* [Passageiro]((léxico)-passageiro) inicia o app da Uber.
+* [Passageiro]((léxico)-passageiro) solicita um uber.
+* [Passageiro]((léxico)-passageiro) define sua localização
+* [Passageiro]((léxico)-passageiro) [define destino final](selecionar-destino-da-viagem)
+* [Passageiro]((léxico)-passageiro) é apresentado a tela de Pagamento
+* [Passageiro]((léxico)-passageiro) seleciona Forma de Pagamento com paypal.
+* [Passageiro]((léxico)-passageiro) será direcionado para o site do paypal.
+* [Passageiro]((léxico)-passageiro) realizara login no site do paypal.
+* [Passageiro]((léxico)-passageiro) escolhera sua forma de pagamento disponível no paypal.
+* [Passageiro]((léxico)-passageiro)o aguardará o processamento do pagamento pela uber.
+* [Passageiro]((léxico)-passageiro) recebe retorno dos sistema uber com o [pagamento com paypal realizado]((léxico)-pagamento-com-paypal-realizado).
+* [Passageiro]((léxico)-passageiro) é transportado até seu destino final.
 
 ### Restrições: 
-* O passageiro deve ter logado no aplicativo.
-* O passageiro deve ter solicitado uber.
-* O passageiro deve ter conta no paypal.
+* O [passageiro]((léxico)-passageiro) deve ter logado no aplicativo.
+* O [passageiro]((léxico)-passageiro) deve ter [solicitado uma viagem](Solicitar-Viagem).
+* O [passageiro]((léxico)-passageiro) deve ter conta no paypal.
 
 ### Exceções: 
 * Celular deixa de funcionar
