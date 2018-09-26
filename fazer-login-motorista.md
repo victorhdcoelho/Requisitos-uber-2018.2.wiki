@@ -4,7 +4,7 @@
 * Mostrar o processo de login no [Aplicativo do Motorista]((Léxico)-aplicativo-motorista)
 
 ### Contexto: 
-* Pessoa deseja trabalhar como [motorista]((Léxico)-motorista), para isso, deve ter cadastro na [UBER]((Léxico)-uber).
+* Pessoa deseja trabalhar como [motorista]((Léxico)-motorista), para isso, deve ter [cadastro](Criar-Perfil-de-Motoristas) na [UBER]((Léxico)-uber).
 * [Motorista]((Léxico)-motorista) está com o [aplicativo]((Léxico)-aplicativo-motorista) aberto na tela de login
 
 ### Atores: 
