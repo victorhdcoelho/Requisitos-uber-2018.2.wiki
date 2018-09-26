@@ -11,7 +11,7 @@
 
 ### Episódios: 
 * [Passageiro]((léxico)-passageiro) inicia o app da Uber.
-* [Passageiro]((léxico)-passageiro) define um destino.
+* [Passageiro]((léxico)-passageiro) [define um destino](selecionar-destino-da-viagem).
 * [Passageiro]((léxico)-passageiro) seleciona um modelo de carro: [UberX](uber-x),[Select](uber-select) e [Black](uber-black).
 * [Passageiro]((léxico)-passageiro) pode [adicionar forma de pagamento]((léxico)-adicionar-forma-de-pagamento): [Crédito/Débito](Realizar-pagamento-com-crédito-débito), [Dinheiro](realizar-pagamento-com-dinheiro), [Paypal](realizar-pagamento-com-paypal) e [Uber pré-pago](Realizar-pagamento-com-uber-pré-pago)
 * [Passageiro]((léxico)-passageiro) confirma uber escolhido.
