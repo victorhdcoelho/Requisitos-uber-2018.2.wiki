@@ -10,17 +10,17 @@
 * Celular, Aplicativo, Conexão com a Internet.
 
 ### Episódios: 
-* Passageiro solicita um Uber.
-* Passageiro define o local de partida.
-* Passageiro concorda com o [método de pagamento definido]((léxico)-forma-de-pagamento-definida) como favorito.
-* Passageiro pode alterar método de pagamento.
-* Passageiro realiza pagamento.
-* Passageiro aguarda retorno da operação.
-* Passageiro recebe confirmação de pagamento realizado.
+* [Passageiro]((léxico)-passageiro) solicita um Uber.
+* [Passageiro]((léxico)-passageiro) define o local de partida.
+* [Passageiro]((léxico)-passageiro) concorda com o [método de pagamento definido]((léxico)-forma-de-pagamento-definida) como favorito.
+* [Passageiro]((léxico)-passageiro) pode alterar método de pagamento.
+* [Passageiro]((léxico)-passageiro) realiza pagamento.
+* [Passageiro]((léxico)-passageiro) aguarda retorno da operação.
+* [Passageiro]((léxico)-passageiro) recebe confirmação de pagamento realizado.
 
 ### Restrições: 
-* O passageiro deve ter logado no aplicativo.
-* O passageiro deve ter solicitado um uber.
+* O [passageiro]((léxico)-passageiro) deve ter logado no aplicativo.
+* O [passageiro]((léxico)-passageiro) deve ter [solicitado uma viagem](Solicitar-Viagem).
 
 ### Exceções: 
 * Celular deixa de funcionar
