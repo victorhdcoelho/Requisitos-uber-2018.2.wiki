@@ -30,7 +30,7 @@
 ### Exceções: 
 * [Site]((léxico)-problemas-com-site) está fora do Ar.
 * [Smartphone](problemas-com-o-smartphone) deixar de funcionar.
-* [Aplicativo não Funciona](aplicativo-não-funciona) travar.
+* [Aplicativo não funciona](aplicativo-não-funciona).
 * Falha na transmissão de informações para a central de processamento [UBER]((Léxico)-uber).
 * [Motorista]((Léxico)-motorista) cadastrar alguma informação incorreta.
 * [Usuário]((Léxico)-motorista) cadastrar e-mail ou telefone incorretamente.
