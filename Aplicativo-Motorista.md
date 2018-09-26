@@ -4,21 +4,24 @@
 * Objeto
 
 ### Noção
-* Cadastra e executa login dos seus usuários.
-* Recebe as solicitações e localizações de viagem.
-* Apresenta botão de forma de pagamento por cartão crédito/débito.
-* Apresenta botão para transferir a parte da empresa UBER.
-* Apresenta ajuda e dicas aos motoristas sobre o uso em geral.
-* Faz avaliações aos últimos passageiros.
-* Recebe as avaliações dos últimos passageiros.
+* Uso exclusivo do [Motorista]((Léxico)-Motorista)
+* [Cadastra](Criar-Perfil-de-Motoristas) e executa [login](fazer-login-motorista) dos seus usuários.
+* Responsável da comunicação entre [Motorista]((Léxico)-Motorista) com [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista) com a [UBER](uber)
 
 ### Impacto
-* O Aplicativo permite ser aceito ou não a solicitação de viagem.
-* O Programa transfere a quantia pra UBER através do Motorista.
-* O Software informa ajudas e dicas para serem aplicadas nas viagens.
+* Informa as solicitações de [viagens](Viagem) do [passageiro]((Léxico)-Passageiro) ao [Motorista]((Léxico)-Motorista).
+* Informa as trajetórias das [corridas](Viagem) via GPS.
+* O Programa permite o [cadastro](Cadastrar-Carro-de-Motorista) de um ou mais [carros]((Léxico)-carro).
+* Apresenta as opções de [forma de pagamento]((Léxico)-Forma-de-pagamento-definida) por [cartão crédito/débito]((Léxico)-pagamento-com-crédito-débito-realizado).
+* Apresenta a opção de [transferência]((Léxico)-repassar) de ganhos a [UBER](uber).
+* Recebe as [avaliações](Avaliação-dos-Passageiros) dos seus [passageiros]((Léxico)-Passageiro).
+* Executa as [avaliações](Avaliação-dos-Motoristas) dos seus [passageiros]((Léxico)-Passageiro).
+* Apresenta [ajuda]((Léxico)-Ajuda) e dicas aos [motoristas]((Léxico)-Motorista) sobre o uso do aplicativo.
+
 
 ### Sinônimos 
-* App
-* Software
+* App Motorista
+* Software Motorista
 * UBER driver
-* Programa
+* Programa Motorista
+* Programa do Motorista
