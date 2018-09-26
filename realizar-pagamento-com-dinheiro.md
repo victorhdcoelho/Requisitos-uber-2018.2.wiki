@@ -10,22 +10,22 @@
 * Celular, Aplicativo, Conexão com a Internet, Dinheiro em espécie.
 
 ### Episódios:  
-* Passageiro inicia o app da Uber.
-* Passageiro solicita um uber.
-* Passageiro define sua localização
-* Passageiro define destino final
-* Passageiro é apresentado a tela de Pagamento
-* Passageiro seleciona Forma de Pagamento em dinheiro.
-* Passageiro aguarda até à chegada no destino final.
-* Passageiro aguarda retorno dos sistema uber com o valor da corrida.
-* Passageiro [realiza pagamento em dinheiro]((léxico)-pagamento-com-dinheiro-realizado).
+* [Passageiro]((léxico)-passageiro) inicia o app da Uber.
+* [Passageiro]((léxico)-passageiro) solicita um uber.
+* [Passageiro]((léxico)-passageiro) define sua localização.
+* [Passageiro]((léxico)-passageiro) [define destino final](selecionar-destino-da-viagem).
+* [Passageiro]((léxico)-passageiro) é apresentado a tela de Pagamento.
+* [Passageiro]((léxico)-passageiro) seleciona Forma de Pagamento em dinheiro.
+* [Passageiro]((léxico)-passageiro) aguarda até à chegada no destino final.
+* [Passageiro]((léxico)-passageiro) aguarda retorno dos sistema uber com o valor da corrida.
+* [Passageiro]((léxico)-passageiro) [realiza pagamento em dinheiro]((léxico)-pagamento-com-dinheiro-realizado).
 * Após o passageiro pagar ele aguarda o troco, se não tiver necessidade de troco passageiro, segue com seus afazeres.
 
 ### Restrições: 
-* O passageiro deve ter logado no aplicativo.
-* O passageiro deve ter solicitado uber.
-* O passageiro deve ter chegado ao seu destino.
-* O passageiro deve ter dinheiro em espécie no momento.
+* O [passageiro]((léxico)-passageiro) deve ter logado no aplicativo.
+* O [passageiro]((léxico)-passageiro) deve ter solicitado uber.
+* O [passageiro]((léxico)-passageiro) deve ter chegado ao seu destino.
+* O [passageiro]((léxico)-passageiro) deve ter dinheiro em espécie no momento.
 ### Exceções: 
 * Celular deixa de funcionar
 * Aplicativo trava
