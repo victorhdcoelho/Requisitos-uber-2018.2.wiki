@@ -9,5 +9,6 @@
 * O passageiro repassa o dinheiro para uber.
 * O passageiro repassa o dinheiro para o motorista.
 
-### Sinonimos
+### Sinônimos
 * Repassa. 
+* Transferência.
