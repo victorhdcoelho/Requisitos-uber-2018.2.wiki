@@ -2,7 +2,7 @@
 ### Objetivo: 
 * Pagar a corrida com dinheiro
 ### Contexto: 
-* Tela de Pagamento
+* Após [solicitar uma viagem](Solicitar-Viagem) é apresentado uma Tela de pagamento.
 ### Atores: 
 * [Passageiro]((léxico)-passageiro)
 
