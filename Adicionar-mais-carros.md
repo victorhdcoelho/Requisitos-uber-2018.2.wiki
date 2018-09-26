@@ -16,9 +16,9 @@
 
 ### Episódios: 
 
-* O [Motorista]((léxico)-motorista) pode adicionar mais de um [carro]((léxico)-carro) via telefone ou site.
+* O [Motorista]((léxico)-motorista) pode adicionar mais de um [carro]((léxico)-carro) via [Telefone](smartphone) ou [Site]((léxico)-site).
 * O [Motorista]((léxico)-motorista) informa seu e-mail ou telefone e senha.
-* O [Motorista]((léxico)-motorista) informa as principais informações do novo [carro]((léxico)-carro) a ser cadastrado: fabricante, o modelo, o ano, a placa do veículo e sua cor exterior.
+* O [Motorista]((léxico)-motorista) informa as principais informações do novo [carro]((léxico)-carro) a ser [cadastrado](cadastrar-carro-de-motorista): fabricante, o modelo, o ano, a placa do veículo e sua cor exterior.
 
 ### Restrições: 
 * O [Motorista]((léxico)-motorista) deve ter um [perfil](criar-perfil-de-motoristas) para adicionar o [carro]((léxico)-carro).
