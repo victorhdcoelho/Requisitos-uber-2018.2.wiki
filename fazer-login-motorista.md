@@ -1,31 +1,31 @@
 # Cenário 022 - Fazer Login (Motorista)
 
 ### Objetivo: 
-* Mostrar o processo de login no [Aplicativo do Motorista](aplicativo-motorista)
+* Mostrar o processo de login no [Aplicativo do Motorista]((Léxico)-aplicativo-motorista)
 
 ### Contexto: 
-* Pessoa deseja trabalhar como [motorista](motorista), para isso, deve ter cadastro na UBER.
-* [Motorista](motorista) está com o [aplicativo](aplicativo-motorista) aberto na tela de login
+* Pessoa deseja trabalhar como [motorista]((Léxico)-motorista), para isso, deve ter cadastro na [UBER]((Léxico)-uber).
+* [Motorista]((Léxico)-motorista) está com o [aplicativo]((Léxico)-aplicativo-motorista) aberto na tela de login
 
 ### Atores: 
-* [Motorista](motorista)
+* [Motorista]((Léxico)-motorista)
 
 ### Recursos: 
-* [Smartphone](smartphone), [Aplicativo UBER Driver](aplicativo-motorista), Conexão com a Internet
+* [Smartphone](smartphone), [Aplicativo UBER Driver]((Léxico)-aplicativo-motorista), Conexão com a Internet
 
 ### Episódios: 
-* O [Motorista](motorista) escolhe se deseja logar com número de celular ou com e-mail.
-* O [Usuário](motorista) deve digitar sua senha anteriormente cadastrada
+* O [Motorista]((Léxico)-motorista) escolhe se deseja logar com número de celular ou com e-mail.
+* O [Usuário]((Léxico)-motorista) deve digitar sua senha anteriormente cadastrada
 
 ### Restrições: 
-* [Motorista](motorista) digitar e-mail ou telefone corretos.
-* [Motorista](motorista) digitar senha correta.
+* [Motorista]((Léxico)-motorista) digitar e-mail ou telefone corretos.
+* [Motorista]((Léxico)-motorista) digitar senha correta.
 
 ### Exceções: 
-* Não ter realizado o cadastro do Motorista antes.
+* Não ter realizado o cadastro do [Motorista]((Léxico)-motorista) antes.
 * [Problemas com o Smartphone](problemas-com-o-smartphone)
-* [Aplicativo não Funciona](aplicativo-não-funciona)
+* [Aplicativo não funciona](aplicativo-não-funciona)
 * Assalto.
-* Falha na transmissões de informações para a central de processamento UBER.
-* [Motorista](motorista) digitar senha e-mail ou telefone incorretos.
-* [Motorista](motorista) digitar senha incorreta.
+* Falha nas transmissões de informações para a central de processamento [UBER]((Léxico)-uber).
+* [Motorista]((Léxico)-motorista) digitar senha e-mail ou telefone incorretos.
+* [Motorista]((Léxico)-motorista) digitar senha incorreta.
