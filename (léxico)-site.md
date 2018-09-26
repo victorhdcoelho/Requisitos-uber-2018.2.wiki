@@ -10,7 +10,7 @@
 ### Impacto
 * O Site informa [ajudas]((léxico)-ajuda) e dicas aos [motoristas]((léxico)-motorista) e [passageiros]((léxico)-passageiro) sobre o uso em geral.
 * A Página Web apresenta informações do [motorista]((léxico)-motorista)/[passageiro]((léxico)-passageiro) cadastrado quando logado.
-* A Página da Internet permite que seja [cadastrado](carro-do-motorista) mais [veículos]((léxico)-carro) pelo usuário que seja [motorista]((léxico)-motorista).
+* A Página da Internet permite que seja [cadastrado](cadastrar-carro-do-motorista) mais [veículos]((léxico)-carro) pelo usuário que seja [motorista]((léxico)-motorista).
 
 ### Sinônimos 
 * Web
