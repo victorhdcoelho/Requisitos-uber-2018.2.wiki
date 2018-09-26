@@ -4,11 +4,9 @@
 * Verbo
 
 ### Noção
-* Tarefa realizada pelo passageiro
-* Ocorre quando uma passageiro solicita um uber.
-* Sistema do Uber processa o pagamento.
+* Tarefa realizada pelo usuário uber.
+* Ocorre quando uma usuário uber [solicita uma viagem](Solicitar-Viagem) e passa pelas etapas de escolha de formas de pagamento.
 ### Impacto
-* Pagamento realizado. 
-* O uber solicitado já pode se deslocar até o local combinado.
+* [Passageiro]((léxico)-passageiro) recebe retorno do sistema uber com a mensagem de pagamento realizado, passageiro e levado ao seu destino.
 ### Sinonimos 
 * Pagamento Efetuado
