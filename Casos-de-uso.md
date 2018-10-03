@@ -12,3 +12,4 @@
 * [Caso de uso Login - passageiro](FazerLogin)
 * [Caso de uso Login pelo número de celular - passageiro](FazerLoginNumeroCelular)
 * [Caso de uso Motorista - Login](FazerLogin-Motorista)
+* [Caso de uso abrir menu](AbrirMenu)
