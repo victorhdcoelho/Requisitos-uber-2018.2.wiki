@@ -12,5 +12,6 @@
 * [Caso de uso avaliação](AvalicaoUC)
 * [Caso de uso Login - passageiro](FazerLogin)
 * [Caso de uso Login pelo número de celular - passageiro](FazerLoginNumeroCelular)
-* [Caso de uso Motorista - Login](FazerLogin-Motorista)
+* [Caso de uso Motorista - Fazer Login](FazerLogin-Motorista)
+* [Caso de uso Motorista - Abrir Aplicativo](Aplicativo-Motorista)
 * [Caso de uso abrir menu](AbrirMenu)
