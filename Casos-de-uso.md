@@ -7,3 +7,4 @@
 * [Caso de uso formas de pagamento](Caso_de_uso_formas_pagamento)
 * [Caso de uso cancelar viagem - passageiro](CancelamentoPassageiroUC)
 * [Caso de uso cancelar viagem - motorista](CancelamentoMotoristaUC)
+* [Caso de uso adicionar local salvo](AdicionarLocalSalvoUC)
