@@ -9,3 +9,8 @@
 * [Caso de uso cancelar viagem - motorista](CancelamentoMotoristaUC)
 * [Caso de uso adicionar local salvo](AdicionarLocalSalvoUC)
 * [Caso de uso login](Caso_de_uso_login)
+* [Caso de uso avaliação](AvalicaoUC)
+* [Caso de uso Login - passageiro](FazerLogin)
+* [Caso de uso Login pelo número de celular - passageiro](FazerLoginNumeroCelular)
+* [Caso de uso Motorista - Login](FazerLogin-Motorista)
+* [Caso de uso abrir menu](AbrirMenu)
