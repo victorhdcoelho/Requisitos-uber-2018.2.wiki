@@ -8,3 +8,4 @@
 * [Caso de uso cancelar viagem - passageiro](CancelamentoPassageiroUC)
 * [Caso de uso cancelar viagem - motorista](CancelamentoMotoristaUC)
 * [Caso de uso adicionar local salvo](AdicionarLocalSalvoUC)
+* [Caso de uso avaliação](AvalicaoUC)
