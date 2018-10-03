@@ -1,2 +1,38 @@
 # Passageiro Solicita viagem
 ![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/25-passageiro-s    olicita-viagem/docs/CasoDeUso/passageiro_solicitar_carro.png)
+
+## descrição
+Esse caso de uso relata a forma como é solicitado a viagem por parte do passageiro da uber.
+
+## Atores
+ __Passageiro__ - O passageiro é o “cliente” da Uber, ele utiliza o aplicativo para ser levado de um local inicial até um destino final.
+ __Motorista__  -  Motorista é o “funcionário” da Uber, só através dele que as viagens dos passageiros são possíveis.
+
+## Pré-condições
+1. O passageiro e o motorista tem que está cadastrado no aplicativo uber das suas respectivas áreas.
+2. O passageiro já sabe o local que irá ir.
+3. O motorista tem que aceitar a corrida para que seja seguido o fluxo.
+
+## Fluxo Básico
+1. O passageiro escolhe o destino que irá ir.
+2. O passageiro solicita o carro pelo preço e confirma.
+3. O motorista vai em direção ao passageiro para que possa dar a carona.
+4. O motorista e o passageiro são notificados pelo aplicativo da chegada do carro ao local.
+5. O passageiro é pego pelo motorista e levado ao destino.
+
+## Fluxo alternativo
+* FA001-6a - O motorista cancela a viagem durante o percurso.
+* FA002-3a - passageiro cancela a viagem durante o percurso.
+* FA003-2a - O passageiro cancela a viagem na hora de escolher o tipo de carro e o preço.
+
+## Fluxo excepção
+
+* FE001-1a - O aplicativo apresenta mal funcionamento.
+* FE002-1a - A internete está instavél e não envia a notificação.
+* FE003-2a - Cancelamento requerido mas não feito.
+
+## Pós condição
+* A viagem ser tranquila e o passageiro está satisfeito.
+* O passageiro já pode solicitar novas viagens.
+* O motorista pode atender novos pedidos.
+  
