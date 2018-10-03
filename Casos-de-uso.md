@@ -14,4 +14,5 @@
 * [Caso de uso Login pelo número de celular - passageiro](FazerLoginNumeroCelular)
 * [Caso de uso Motorista - Fazer Login](FazerLogin-Motorista)
 * [Caso de uso Motorista - Abrir Aplicativo](Aplicativo-Motorista)
+* [Caso de uso Motorista - Abrir Avaliações](Avaliacao-Motorista)
 * [Caso de uso abrir menu](AbrirMenu)
