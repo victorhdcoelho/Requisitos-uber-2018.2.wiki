@@ -1,4 +1,5 @@
 # Passageiro Solicita viagem
+<<<<<<< HEAD
 ![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/25-passageiro-s    olicita-viagem/docs/CasoDeUso/passageiro_solicitar_carro.png)
 
 ## descrição
@@ -36,3 +37,6 @@ Esse caso de uso relata a forma como é solicitado a viagem por parte do passage
 * O passageiro já pode solicitar novas viagens.
 * O motorista pode atender novos pedidos.
   
+=======
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/25-passageiro-solicita-viagem/docs/CasoDeUso/passageiro_solicitar_carro.png)
+>>>>>>> f4bffb1c32678eb8f68de849ff200f3518405f55

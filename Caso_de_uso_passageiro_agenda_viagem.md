@@ -1,4 +1,5 @@
 # Passageiro agenda viagem
+<<<<<<< HEAD
 ![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/25-passageiro-solicita-viagem/docs/CasoDeUso/passageiro_solicitar_carro.png)
 
 ## descrição
@@ -40,3 +41,6 @@ Esse caso de uso relata a forma como é agendado a viagem por parte do passageir
 * O passageiro já pode agendar e pedir novas viagens.
 * O motorista pode atender novos pedidos.
   
+=======
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/24-passageiro-agenda-viagens/docs/CasoDeUso/passageiro_agendar_viagem.png)
+>>>>>>> f4bffb1c32678eb8f68de849ff200f3518405f55
