@@ -1,5 +1,5 @@
 # Aplicativo - Passageiro
-![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/24-fazer-casos-de-uso-aplicativo-passageiro/docs/Casos_de_uso/casos_de_uso.png)
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/26_Formas_de_Pagamento_Casos_de_Uso/docs/Casos_de_uso/casos_de_uso.png)
 
 ## Descrição
 O usuário deseja fazer o login o aplicativo com uma conta já cadastrada anteriormente.
