@@ -10,3 +10,4 @@
 * [Caso de uso adicionar local salvo](AdicionarLocalSalvoUC)
 * [Caso de uso avaliação](AvalicaoUC)
 * [Caso de uso login - passageiro](FazerLogin)
+* [Caso de uso Login - Motorista](FazerLogin-Motorista)
