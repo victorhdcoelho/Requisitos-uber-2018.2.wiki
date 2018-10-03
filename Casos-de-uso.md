@@ -5,3 +5,5 @@
 * [Caso de uso passageiro solicita uber](Caso_de_uso_passageiro_solicita_viagem)
 * [Caso de uso passageiro agenda viagem](Caso_de_uso_passageiro_agenda_viagem)
 * [Caso de uso formas de pagamento](Caso_de_uso_formas_pagamento)
+* [Caso de uso cancelar viagem - passageiro](CancelamentoPassageiroUC)
+* [Caso de uso cancelar viagem - motorista](CancelamentoMotoristaUC)
