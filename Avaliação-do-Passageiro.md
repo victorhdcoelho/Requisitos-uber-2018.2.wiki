@@ -11,6 +11,7 @@
 ### Impacto
 * Passageiro recebe a avaliação
 * Recalculada a média de avaliações do passageiro
+* Passageiro reavalia sua atual conduta
 
 ### Sinonimos 
  

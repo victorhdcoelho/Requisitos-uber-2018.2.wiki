@@ -5,13 +5,14 @@
 
 ### Noção
 * Cadastra e executa login dos seus usuários.
-* Informa o que é a UBER.
-* Informa novidades.
-* Apresenta ajuda e dicas aos motoristas e passageiros sobre o uso em geral.
-* Apresenta informações do motorista/passageiro cadastrado quando logado.
+* Responsável pelas [informações]((léxico)-ajuda) e avisos aos seus usuários.
 
 ### Impacto
-* O Site informa ajudas e dicas para serem aplicadas nas viagens.
+* O Site informa [ajudas]((léxico)-ajuda) e dicas aos [motoristas]((léxico)-motorista) e [passageiros]((léxico)-passageiro) sobre o uso em geral.
+* A Página Web apresenta informações do [motorista]((léxico)-motorista)/[passageiro]((léxico)-passageiro) cadastrado quando logado.
+* A Página da Internet permite que seja [cadastrado](cadastrar-carro-de-motorista) mais [veículos]((léxico)-carro) pelo usuário que seja [motorista]((léxico)-motorista).
 
 ### Sinônimos 
 * Web
+* Página Web
+* Página da Internet

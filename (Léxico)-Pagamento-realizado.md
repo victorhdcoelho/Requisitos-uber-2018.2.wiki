@@ -5,10 +5,10 @@
 
 ### Noção
 * Pagamento autorizado pelos sistemas da Uber.
-* Ocorre quando um passageiro realiza um pagamento e o pagamento é aprovado.
+* Ocorre quando o usuário realiza todas as etapas da forma de pagamento escolhida.
 
 ### Impacto
-* Ocorre quando o Pagamento é realizado pelo passageiro e o sistema uber realiza o processamento do pagamento e é aprovado: ESTADO – Pagamento realizado.
+* Ocorre quando o Pagamento é realizado pelo [passageiro]((léxico)-passageiro) e o sistema uber realiza o processamento do pagamento e é aprovado: ESTADO – Pagamento realizado.
 
 ### Sinonimos 
 * Pagamento Efetuado

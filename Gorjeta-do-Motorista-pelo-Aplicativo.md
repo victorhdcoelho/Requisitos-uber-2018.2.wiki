@@ -24,11 +24,11 @@
 * Uber repassa a gorjeta, em sua totalidade, para o motorista (pós-condição)
 
 ### Restrições:
-* Acidente de trânsito
-* Furto
-* Problemas com o smartphone
-* Aplicativo deixa de funcionar
+* A viagem deve ter sido finalizada
+* Deve haver conexão com internet
 
 ### Exceções:
 * Acidente de trânsito
 * Assalto/furto
+* Problemas com o smartphone
+* Aplicativo deixa de funcionar
