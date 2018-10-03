@@ -16,4 +16,5 @@
 * [Caso de uso Motorista - Abrir Aplicativo](Aplicativo-Motorista)
 * [Caso de uso Motorista - Abrir Avaliações](Avaliacao-Motorista)
 * [Caso de uso abrir menu](AbrirMenu)
+* [Caso de uso abrir configurações](AbrirConfig)
 * [Caso de uso Passageiro envolvido em acidente](Diagrama-de-caso-de-uso---Passageiro-envolvido-em-acidente)
