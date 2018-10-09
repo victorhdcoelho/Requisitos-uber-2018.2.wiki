@@ -8,11 +8,11 @@ Viagem   | Mapa | US003 | Passageiro | Visualizar o mapa da minha redondeza | Me
 Viagem   | Mapa | US004 | Passageiro | Re-centralizar meu mapa | Visualizar a minha localização | ... | ... | Could | Observação
 Viagem   | Destino | US005 | Passageiro | Inserir o meu local de destino | Informar o motorista para onde quero ir | ... | ... | Must | Observação
 Viagem   | Destino | US006 | Passageiro | Visualizar meu histórico de destinos | Reduzir meu tempo para pedir uma viagem | ... | ... | Should | Observação
-Viagem   | Pré-Viagem | US007 | Passageiro | Ser informado sobre o valor da corrida | Verificar se consigo pagá-la | ... | ... | Must | Observação
-Viagem   | Pré-Viagem | US008 | Passageiro | Ser informado sobre o tempo estimado da corrida | Saber meu horário de chegada | ... | ... | Should | Observação
-Viagem   | Pré-Viagem | US009 | Passageiro | Ser informado sobre meu método de pagamento padrão | Ter a certeza que não estou utilizando o errado | ... | ... | Should | Observação
-Viagem   | Pré-Viagem | US010 | Passageiro | Receber avisos de valores de corrida diferentes do normal | Saber pelo quê estou pagando | ... | ... | Could | Observação
-Viagem   | Pós-Viagem | US011 | Passageiro | Visualizar meu histórico de viagens | Para verificar locais e valores | ... | ... | Should | Observação
+Viagem   | Pré Viagem | US007 | Passageiro | Ser informado sobre o valor da corrida | Verificar se consigo pagá-la | ... | ... | Must | Observação
+Viagem   | Pré Viagem | US008 | Passageiro | Ser informado sobre o tempo estimado da corrida | Saber meu horário de chegada | ... | ... | Should | Observação
+Viagem   | Pré Viagem | US009 | Passageiro | Ser informado sobre meu método de pagamento padrão | Ter a certeza que não estou utilizando o errado | ... | ... | Should | Observação
+Viagem   | Pré Viagem | US010 | Passageiro | Receber avisos de valores de corrida diferentes do normal | Saber pelo quê estou pagando | ... | ... | Could | Observação
+Viagem   | Pós Viagem | US011 | Passageiro | Visualizar meu histórico de viagens | Para verificar locais e valores | ... | ... | Should | Observação
 Pagamento  | ... | ... | Passageiro | ... | ... | ... | ... | ... | ...
 Avaliação  | ... | ... | Passageiro | ... | ... | ... | ... | ... | ...
 Recursos Adicionais  | Avisos | US014 | Passageiro | Receber avisos e notícias da Uber | Estar informado acerca dos eventos da empresa | ... | ... | Could | Observação
