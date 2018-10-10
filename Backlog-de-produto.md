@@ -55,7 +55,7 @@ Pagamento | Forma de Pagamento | US050 | Passageiro | Realizar pagamento com cr�
 Pagamento | Forma de Pagamento | US051 | Passageiro | Realizar pagamento com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | Must | Observação/[cenário 020](realizar-pagamento-com-paypal)
 Pagamento | Forma de Pagamento | US052 | Passageiro | Realizar pagamento com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | ... | Must | Observação/[cenário 040](Realizar-pagamento-com-uber-pré-pago)
 Pagamento | Promoções | US053 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | ... | Must | Observação/[cenário 018](Adicionar-código-promocional)
-Recursos Adicionais  | Local Salvo | US054 | Passageiro | Salvar local | Selecioná-lo facilmente ao fazer uma nova viagem | ... | ... | Could | Observação
+Recursos Adicionais  | Local Salvo | US054 | Passageiro | Salvar local | Selecioná-lo facilmente ao fazer uma nova viagem | ... | ... | Could | [Cenário 004](Adicionar-Local-Salvo)
 
   
 
