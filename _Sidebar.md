@@ -31,4 +31,4 @@
 * [Léxicos](Léxicos)
 * [Casos de uso](Casos-de-uso)
 * [Backlog de Produto](Backlog-de-produto)
-* [Critérios de Aceitação](Criterios-de-aceitacao)
+* [Critérios de Aceitação](Critérios-de-aceitação)
