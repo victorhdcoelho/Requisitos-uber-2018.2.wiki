@@ -20,3 +20,14 @@ Recursos Adicionais  | Atalhos | US015 | Passageiro | Ter um atalho para ativar 
 Recursos Adicionais  | Menu | US016 | Passageiro | Ter um menu de acesso rápido as principais funcões do aplicativo | Aumentar minha praticidade ao usar o aplicativo | ... | ... | Must | Observação
 Recursos Adicionais  | Menu | US017 | Empresa | Exibir aos passageiros propagandas de outros serviços Uber | Divulgar novos serviços se aproveitando da grande base de usuários do aplicativo | ... | ... | Could | Observação
 Recursos Adicionais  | Local Salvo | US017 | Passageiro | Salvar local | Selecioná-lo facilmente ao fazer uma nova viagem | ... | ... | Could | Observação
+Recursos Adicionais | Perfil | US018 | Motorista | Visualizar meu perfil | Obter informações, como, por exemplo, meu tempo de trabalho | ... | ... | Must | Entrevista
+Recursos Adicionais | Extras | US019 | Motorista | Interagir com o sistema de conquistas | Me incentivar a realizar tarefas para conseguir conquistas | ... | ... | Could | Entrevista
+Viagem | Pré Viagem | US020 | Motorista | Confirmar minha identidade por foto | Melhorar a segurança do aplicativo | ... | ... | Must | Entrevista
+Login/Perfil | Login | US021 | Passageiro | Realizar o login pelo número de telefone | Ter acesso às outras funcionalidades do aplicativo | ... | ... | Must | Casos de Uso
+Login/Perfil | Login | US022 | Passageiro | Realizar o login pela rede social | Ter acesso às outras funcionalidades do aplicativo | ... | ... | Must | Casos de Uso
+Recursos Adicionais | Menu | US023 | Passageiro | Abrir a guia de ajuda no menu | Receber suporte do aplicativo para algum problema que eu estou tendo | ... | ... | Should | Casos de Uso
+Recursos Adicionais | Configurações | US024 | Passageiro | Abrir o menu de configurações | Visualizar e se for necessário alterar algum de meus dados | ... | ... | Must | Casos de Uso
+Recursos Adicionais | Configurações | US025 | Passageiro | Editar minha conta | Alterar algum dado meu que eu desejar | ... | ... | Must | Casos de Uso
+Logout | Configurações | US026 | Passageiro | Realizar o logout a partir do menu de configurações | Sair da minha conta do aplicativo | ... | ... | Must | Casos de Uso
+
+
