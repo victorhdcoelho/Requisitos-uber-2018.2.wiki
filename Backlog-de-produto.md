@@ -56,9 +56,9 @@ Recursos Adicionais| Cupom de Desconto| US039| Passageiro| Adicionar cupom para 
 Pagamento | Forma de Pagamento | US048 | Passageiro | Adicionar um forma de pagameto | Realizar o pagamento de uma viagem com o meu método padrão/favorito de pagamento | ... | ... | Must | Observação/[cenário 016](adicionar-uma-forma-de-pagamento)
 Pagamento | Forma de Pagamento | US049 | Passageiro | Realizar pagamento com dinheiro | Realizar o pagamento de uma viagem em dinheiro | ... | ... | Must | Observação/[cenário 019](realizar-pagamento-com-dinheiro)
 Pagamento | Forma de Pagamento | US050 | Passageiro | Realizar pagamento com crédito/débito | Realizar o pagamento de uma viagem com crédito/débito | ... | ... | Must | Observação/[cenário 039](Realizar-pagamento-com-crédito-débito)
-Pagamento | Forma de Pagamento | US050 | Passageiro | Realizar pagamento com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | Must | Observação/[cenário 020](realizar-pagamento-com-paypal)
-Pagamento | Forma de Pagamento | US051 | Passageiro | Realizar pagamento com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | ... | Must | Observação/[cenário 040](Realizar-pagamento-com-uber-pré-pago)
-Pagamento | Promoções | US052 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | ... | Must | Observação/[cenário 018](Adicionar-código-promocional)
+Pagamento | Forma de Pagamento | US051 | Passageiro | Realizar pagamento com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | Must | Observação/[cenário 020](realizar-pagamento-com-paypal)
+Pagamento | Forma de Pagamento | US052 | Passageiro | Realizar pagamento com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | ... | Must | Observação/[cenário 040](Realizar-pagamento-com-uber-pré-pago)
+Pagamento | Promoções | US053 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | ... | Must | Observação/[cenário 018](Adicionar-código-promocional)
 
   
 
