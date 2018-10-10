@@ -46,6 +46,8 @@ Recursos Adicionais| Plano de Trabalho| US35| Motorista| O motorista tem que ser
 Recursos Adiconais| Forma de Pagamento| US36| Passageiro| Adicionar mais formas de pagamento| Para que haja mais flexibilidade na hora de pagar as corridas| ...| ...|Should| StoryTelling
 Recursos Adicionais| Cupom de Desconto| US37| Passageiro| Adicionar cupom para desconto em corridas| Para que tenha mais atrativos para os clientes que usam uber| ...|...| Could| StoryTelling
 | Viagem | Mapa | US038 | Motorista | Visualizar o local do meu Passageiro | Ter a localização ideal para buscá-lo | ... | ... | Must | Observação |
+| Viagem | Mapa | US039 | Motorista | Visualizar o melhor trajeto | Realizar os trajetos de viagem rapidamente  | ... | ... | Should | Observação |
+| Cadastro | Carro | US040 | Motorista | Cadastrar o meu veículo  | Trabalhar | ... | ... | Must | [Cenário 021](Cadastrar Carro de Motorista) |
   
 
 
