@@ -254,3 +254,8 @@ Não tem critério de aceitação.
 - [ ] O usuário deve poder inserir detalhes sobre data, local, envolvidos e detalhes adicionais
 - [ ] Deve ser exibido um campo para o usuário inserir uma foto do acidente
 
+## US056 - Solicitar revisão de valores ou taxas
+- [ ] Deve ser exibida a opção para o usuário solicitar revisão do valor da viagem
+- [ ] O usuário deve receber uma mensagem informando se houve revisão após o pedido
+
+
