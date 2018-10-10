@@ -11,7 +11,6 @@ Viagem   | Pré Viagem | US006 | Passageiro | Ser informado sobre o tempo estima
 Viagem   | Pré Viagem | US007 | Passageiro | Ser informado sobre meu método de pagamento padrão | Ter a certeza que não estou utilizando o errado | ... | ... | Should | Observação
 Viagem   | Pré Viagem | US008 | Passageiro | Receber avisos de valores de corrida diferentes do normal | Saber pelo quê estou pagando | ... | ... | Could | Observação
 Viagem   | Pós Viagem | US009 | Passageiro | Visualizar meu histórico de viagens | Para verificar locais e valores | ... | ... | Should | Observação
-Pagamento  | ... | ... | Passageiro | ... | ... | ... | ... | ... | ...
 Avaliação  | Avaliação Geral | US010 | Passageiro | Avaliar o motorista | Atribuir a ele uma nota compatível com seu comportamento | ... | ... | Should | [Cenário 006](Avaliação-dos-Passageiros)
 Avaliação  | Avaliação Geral | US011 | Motorista | Avaliar o passageiro | Atribuir a ele uma nota compatível com seu comportamento | ... | ... | Should | [Cenário 007](Avaliação-dos-Motoristas)
 Avaliação  | Avaliação Geral | US012 | Passageiro | Visualizar minha avaliação média | Verificar como os motoristas me avaliam | ... | ... | Should | [Cenário 006](Avaliação-dos-Passageiros)
