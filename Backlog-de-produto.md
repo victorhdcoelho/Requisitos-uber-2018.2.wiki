@@ -47,7 +47,7 @@ Recursos Adiconais| Forma de Pagamento| US36| Passageiro| Adicionar mais formas 
 Recursos Adicionais| Cupom de Desconto| US37| Passageiro| Adicionar cupom para desconto em corridas| Para que tenha mais atrativos para os clientes que usam uber| ...|...| Could| StoryTelling
 | Viagem | Mapa | US038 | Motorista | Visualizar o local do meu Passageiro | Ter a localização ideal para buscá-lo | ... | ... | Must | Observação |
 | Viagem | Mapa | US039 | Motorista | Visualizar o melhor trajeto | Realizar os trajetos de viagem rapidamente  | ... | ... | Should | Observação |
-| Cadastro | Carro | US040 | Motorista | Cadastrar o meu veículo  | Trabalhar | ... | ... | Must | [Cenário 021](Cadastrar Carro de Motorista) |
+| Cadastro | Carro | US040 | Motorista | Cadastrar o meu veículo  | Trabalhar | ... | ... | Must | [Cenário 021](Cadastrar-Carro-de-Motorista) |
   
 
 
