@@ -243,3 +243,9 @@ Não tem critério de aceitação.
 - [ ] O usuário deve clicar em adicionar.
 - [ ] O sistema deve validar o código promocional.
 - [ ] O sistema deve retornar mensagem do status da operação ao usuário.
+
+## US054 - Me cadastrar com meu número de celular
+- [ ] O usuário deve inserir um número de celular
+- [ ] Deve ser enviada uma mensagem de confirmação ao número de celular informado
+- [ ] Usuário deve inserir email válido
+- [ ] Usuário deve inserir nome
