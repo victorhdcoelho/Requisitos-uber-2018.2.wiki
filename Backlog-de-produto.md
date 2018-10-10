@@ -2,39 +2,39 @@
 
 Tema | Épico | ID | Eu, como | Desejo | Para que eu possa| Sprint | Pontos | Prioridade | Rastreio |
 :---------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------:
-Viagem   | Mapa | US001 | Passageiro | Visualizar o mapa da minha redondeza | Me localizar | ... | ... | Must | Observação
-Viagem   | Mapa | US002 | Passageiro | Re-centralizar meu mapa | Visualizar a minha localização | ... | ... | Could | Observação
-Viagem   | Destino | US003 | Passageiro | Inserir o meu local de destino | Informar o motorista para onde quero ir | ... | ... | Must | Observação
-Viagem   | Destino | US004 | Passageiro | Visualizar meu histórico de destinos | Reduzir meu tempo para pedir uma viagem | ... | ... | Should | Observação
-Viagem   | Pré Viagem | US005 | Passageiro | Ser informado sobre o valor da corrida | Verificar se consigo pagá-la | ... | ... | Must | Observação
-Viagem   | Pré Viagem | US006 | Passageiro | Ser informado sobre o tempo estimado da corrida | Saber meu horário de chegada | ... | ... | Should | Observação
-Viagem   | Pré Viagem | US007 | Passageiro | Ser informado sobre meu método de pagamento padrão | Ter a certeza que não estou utilizando o errado | ... | ... | Should | Observação
-Viagem   | Pré Viagem | US008 | Passageiro | Receber avisos de valores de corrida diferentes do normal | Saber pelo quê estou pagando | ... | ... | Could | Observação
-Viagem   | Pós Viagem | US009 | Passageiro | Visualizar meu histórico de viagens | Para verificar locais e valores | ... | ... | Should | Observação
-Avaliação  | Avaliação Geral | US010 | Passageiro | Avaliar o motorista | Atribuir a ele uma nota compatível com seu comportamento | ... | ... | Should | [Cenário 006](Avaliação-dos-Passageiros)
-Avaliação  | Avaliação Geral | US011 | Motorista | Avaliar o passageiro | Atribuir a ele uma nota compatível com seu comportamento | ... | ... | Should | [Cenário 007](Avaliação-dos-Motoristas)
-Avaliação  | Avaliação Geral | US012 | Passageiro | Visualizar minha avaliação média | Verificar como os motoristas me avaliam | ... | ... | Should | [Cenário 006](Avaliação-dos-Passageiros)
-Avaliação  | Avaliação Geral | US013 | Motorista | Visualizar minha avaliação média | Verificar como os passageiros me avaliam | ... | ... | Should | [Cenário 007](Avaliação-dos-Motoristas)
-Recursos Adicionais  | Avisos | US014 | Passageiro | Receber avisos e notícias da Uber | Estar informado acerca dos eventos da empresa | ... | ... | Could | Observação
-Recursos Adicionais  | Atalhos | US015 | Passageiro | Ter um atalho para ativar o serviço de localização do celular no aplicativo da Uber | Não sair do aplicativo para ativá-la | ... | ... | Should | Observação
-Recursos Adicionais  | Menu | US016 | Passageiro | Ter um menu de acesso rápido as principais funcões do aplicativo | Aumentar minha praticidade ao usar o aplicativo | ... | ... | Must | Observação
-Recursos Adicionais  | Menu | US017 | Empresa | Exibir aos passageiros propagandas de outros serviços Uber | Divulgar novos serviços se aproveitando da grande base de usuários do aplicativo | ... | ... | Could | Observação
-Recursos Adicionais | Perfil | US018 | Motorista | Visualizar meu perfil | Obter informações, como, por exemplo, meu tempo de trabalho | ... | ... | Must | Entrevista
-Recursos Adicionais | Extras | US019 | Motorista | Interagir com o sistema de conquistas | Me incentivar a realizar tarefas para conseguir conquistas | ... | ... | Could | Entrevista
-Viagem | Pré Viagem | US020 | Motorista | Confirmar minha identidade por foto | Melhorar a segurança do aplicativo | ... | ... | Must | Entrevista|
-Login/Perfil | Login | US021 | Passageiro | Realizar o login pelo número de telefone | Ter acesso às outras funcionalidades do aplicativo | ... | ... | Must | Casos de Uso
-Login/Perfil | Login | US022 | Passageiro | Realizar o login pela rede social | Ter acesso às outras funcionalidades do aplicativo | ... | ... | Must | Casos de Uso
-Recursos Adicionais | Menu | US023 | Passageiro | Abrir a guia de ajuda no menu | Receber suporte do aplicativo para algum problema que eu estou tendo | ... | ... | Should | Casos de Uso
-Recursos Adicionais | Configurações | US024 | Passageiro | Abrir o menu de configurações | Visualizar e se for necessário alterar algum de meus dados | ... | ... | Must | Casos de Uso
-Recursos Adicionais | Configurações | US025 | Passageiro | Editar minha conta | Alterar algum dado meu que eu desejar | ... | ... | Must | Casos de Uso|
-Logout | Configurações | US026 | Passageiro | Realizar o logout a partir do menu de configurações | Sair da minha conta do aplicativo | ... | ... | Must | Casos de Uso
-Portabilidade| Desenvolvimento|US027| Desenvolvedor | Portabilizar o app para android e IOS | Fazer Download do app em qualquer plataforma|...|...|Must |StoryTelling
-Viagem| Pré viagem | US028 | Empresa | Validar se as informações dos endereços realmente existem | Possa continuar a corrida para um lugar adequado| ...| ...| Must| StoryTelling
-Viagem| Pré viagem| US029 | Empresa | Deve ser possível mostrar endereços e pontos de paradas próximos ao local escolhido| Para que o usuário possa ter mais opções de escolher para onde vai| ...| ... | Should |StoryTelling
-Viagem| Pré viagem| US030 | Passageiro| Solicitar um uber e fazer a viagem| Para que possa chegar ao local desejado| ...| ...| Must| StoryTelling
-Viagem| Pré viagem| US031 | Motorista| Cancelar viagem solicitada | Para que possa ficar mais na área que deseja e não pegue viagens inseguras| ...| ...| Must| StoryTelling
-Viagem| Pré viagem| US032 | Empresa| Notificar motorista da forma de pagamento escolhida pelo passageiro| Para que ele consiga troco no caso de dinheiro|...|...| Must| StoryTelling
-Viagem| Pré viagem| US033 | Passageiro| Ver informações do motorista que aceitou a viagem| Para que consiga ver a avaliação e com isso cancelar ou não a viagem|...|...|Must| StoryTelling
+Viagem   | Mapa | US001 | Passageiro | Visualizar o mapa da minha redondeza | Me localizar | ... | 8 | Must | Observação
+Viagem   | Mapa | US002 | Passageiro | Re-centralizar meu mapa | Visualizar a minha localização | ... | 8 | Could | Observação
+Viagem   | Destino | US003 | Passageiro | Inserir o meu local de destino | Informar o motorista para onde quero ir | ... | 3 | Must | Observação
+Viagem   | Destino | US004 | Passageiro | Visualizar meu histórico de destinos | Reduzir meu tempo para pedir uma viagem | ... | 3 | Should | Observação
+Viagem   | Pré Viagem | US005 | Passageiro | Ser informado sobre o valor da corrida | Verificar se consigo pagá-la | ... | 13 | Must | Observação
+Viagem   | Pré Viagem | US006 | Passageiro | Ser informado sobre o tempo estimado da corrida | Saber meu horário de chegada | ... | 13 | Should | Observação
+Viagem   | Pré Viagem | US007 | Passageiro | Ser informado sobre meu método de pagamento padrão | Ter a certeza que não estou utilizando o errado | ... | 1 | Should | Observação
+Viagem   | Pré Viagem | US008 | Passageiro | Receber avisos de valores de corrida diferentes do normal | Saber pelo quê estou pagando | ... | 5 | Could | Observação
+Viagem   | Pós Viagem | US009 | Passageiro | Visualizar meu histórico de viagens | Para verificar locais e valores | ... | 5 | Should | Observação
+Avaliação  | Avaliação Geral | US010 | Passageiro | Avaliar o motorista | Atribuir a ele uma nota compatível com seu comportamento | ... | 5 | Should | [Cenário 006](Avaliação-dos-Passageiros)
+Avaliação  | Avaliação Geral | US011 | Motorista | Avaliar o passageiro | Atribuir a ele uma nota compatível com seu comportamento | ... | 5 | Should | [Cenário 007](Avaliação-dos-Motoristas)
+Avaliação  | Avaliação Geral | US012 | Passageiro | Visualizar minha avaliação média | Verificar como os motoristas me avaliam | ... | 5 | Should | [Cenário 006](Avaliação-dos-Passageiros)
+Avaliação  | Avaliação Geral | US013 | Motorista | Visualizar minha avaliação média | Verificar como os passageiros me avaliam | ... | 5 | Should | [Cenário 007](Avaliação-dos-Motoristas)
+Recursos Adicionais  | Avisos | US014 | Passageiro | Receber avisos e notícias da Uber | Estar informado acerca dos eventos da empresa | ... | 3 | Could | Observação
+Recursos Adicionais  | Atalhos | US015 | Passageiro | Ter um atalho para ativar o serviço de localização do celular no aplicativo da Uber | Não sair do aplicativo para ativá-la | ... | 5 | Should | Observação
+Recursos Adicionais  | Menu | US016 | Passageiro | Ter um menu de acesso rápido as principais funcões do aplicativo | Aumentar minha praticidade ao usar o aplicativo | ... | 5 | Must | Observação
+Recursos Adicionais  | Menu | US017 | Empresa | Exibir aos passageiros propagandas de outros serviços Uber | Divulgar novos serviços se aproveitando da grande base de usuários do aplicativo | ... | 3 | Could | Observação
+Recursos Adicionais | Perfil | US018 | Motorista | Visualizar meu perfil | Obter informações, como, por exemplo, meu tempo de trabalho | ... | 3 | Must | Entrevista
+Recursos Adicionais | Extras | US019 | Motorista | Interagir com o sistema de conquistas | Me incentivar a realizar tarefas para conseguir conquistas | ... | 13 | Could | Entrevista
+Viagem | Pré Viagem | US020 | Motorista | Confirmar minha identidade por foto | Melhorar a segurança do aplicativo | ... | 8 | Must | Entrevista|
+Login/Perfil | Login | US021 | Passageiro | Realizar o login pelo número de telefone | Ter acesso às outras funcionalidades do aplicativo | ... | 3 | Must | Casos de Uso
+Login/Perfil | Login | US022 | Passageiro | Realizar o login pela rede social | Ter acesso às outras funcionalidades do aplicativo | ... | 3 | Must | Casos de Uso
+Recursos Adicionais | Menu | US023 | Passageiro | Receber ajuda da Uber | Receber suporte do aplicativo para algum problema que eu estou tendo | ... | 3 | Should | Casos de Uso
+Recursos Adicionais | Configurações | US024 | Passageiro | Alterar minhas configurações de privacidade | Garantir a segurança das minhas informações | ... | 13 | Must | Casos de Uso
+Recursos Adicionais | Configurações | US025 | Passageiro | Editar minha conta | Alterar algum dado meu que eu desejar | ... | 3 | Must | Casos de Uso|
+Logout | Configurações | US026 | Passageiro | Realizar o logout | Sair da minha conta do aplicativo | ... | 1 | Must | Casos de Uso
+Portabilidade| Desenvolvimento | US027 | Desenvolvedor | Portabilizar o app para android e IOS | Fazer Download do app em qualquer plataforma|...| 13 |Must |StoryTelling
+Viagem| Pré viagem | US028 | Empresa | Validar se as informações dos endereços realmente existem | Possa continuar a corrida para um lugar adequado| ...| 5| Must| StoryTelling
+Viagem| Pré viagem| US029 | Empresa | Deve ser possível mostrar endereços e pontos de paradas próximos ao local escolhido| Para que o usuário possa ter mais opções de escolher para onde vai| ...| 5 | Should |StoryTelling
+Viagem| Pré viagem| US030 | Passageiro| Solicitar um uber e fazer a viagem| Para que possa chegar ao local desejado| ...| 8 | Must| StoryTelling
+Viagem| Pré viagem| US031 | Motorista| Cancelar viagem solicitada | Para que possa ficar mais na área que deseja e não pegue viagens inseguras| ...| 13 | Must| StoryTelling
+Viagem| Pré viagem| US032 | Empresa| Notificar motorista da forma de pagamento escolhida pelo passageiro| Para que ele consiga troco no caso de dinheiro|...|2| Must| StoryTelling
+Viagem| Pré viagem| US033 | Passageiro| Ver informações do motorista que aceitou a viagem| Para que consiga ver a avaliação e com isso cancelar ou não a viagem|...|2|Must| StoryTelling
 Viagem| Pós Viagem| US034| Passageiro| Avaliar após a viagem o motorista| Para que possa ter um feedback de como aquele mostorista é em relação aos passageiros assim ajudando a uber a filtrar os motoristas bons dos ruins| ...| ...| Must| StoryTelling
 Viagem| Pós Viagem| US035| Motorista| Avaliar o passageiro após uma viagem| Para que possa notificar a uber e aos demais motoristas os passageiros bons dos passageiros ruins| ...| ...| Must| StoryTelling
 Viagem| Pré viagem/ Pós viagem| US036| Passageiro| Justificar motivo do cancelamento via app| Para que possa ou não ter o dinheiro devolvido| ...|...|Must| StoryTelling
