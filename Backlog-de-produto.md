@@ -22,12 +22,26 @@ Recursos Adicionais  | Menu | US017 | Empresa | Exibir aos passageiros propagand
 Recursos Adicionais  | Local Salvo | US017 | Passageiro | Salvar local | Selecioná-lo facilmente ao fazer uma nova viagem | ... | ... | Could | Observação
 Recursos Adicionais | Perfil | US018 | Motorista | Visualizar meu perfil | Obter informações, como, por exemplo, meu tempo de trabalho | ... | ... | Must | Entrevista
 Recursos Adicionais | Extras | US019 | Motorista | Interagir com o sistema de conquistas | Me incentivar a realizar tarefas para conseguir conquistas | ... | ... | Could | Entrevista
-Viagem | Pré Viagem | US020 | Motorista | Confirmar minha identidade por foto | Melhorar a segurança do aplicativo | ... | ... | Must | Entrevista
+Viagem | Pré Viagem | US020 | Motorista | Confirmar minha identidade por foto | Melhorar a segurança do aplicativo | ... | ... | Must | Entrevista|
 Login/Perfil | Login | US021 | Passageiro | Realizar o login pelo número de telefone | Ter acesso às outras funcionalidades do aplicativo | ... | ... | Must | Casos de Uso
 Login/Perfil | Login | US022 | Passageiro | Realizar o login pela rede social | Ter acesso às outras funcionalidades do aplicativo | ... | ... | Must | Casos de Uso
 Recursos Adicionais | Menu | US023 | Passageiro | Abrir a guia de ajuda no menu | Receber suporte do aplicativo para algum problema que eu estou tendo | ... | ... | Should | Casos de Uso
 Recursos Adicionais | Configurações | US024 | Passageiro | Abrir o menu de configurações | Visualizar e se for necessário alterar algum de meus dados | ... | ... | Must | Casos de Uso
-Recursos Adicionais | Configurações | US025 | Passageiro | Editar minha conta | Alterar algum dado meu que eu desejar | ... | ... | Must | Casos de Uso
+Recursos Adicionais | Configurações | US025 | Passageiro | Editar minha conta | Alterar algum dado meu que eu desejar | ... | ... | Must | Casos de Uso|
 Logout | Configurações | US026 | Passageiro | Realizar o logout a partir do menu de configurações | Sair da minha conta do aplicativo | ... | ... | Must | Casos de Uso
+Portabilidade| Desenvolvimento|US027| Desenvolvedor | Portabilizar o app para android e IOS | Fazer Download do app em qualquer plataforma|...|...|Must |StoryTelling
+Viagem| Pré viagem | US028 | Empresa | Validar se as informações dos endereços realmente existem | Possa continuar a corrida para um lugar adequado| ...| ...| Must| StoryTelling
+Viagem| Pré viagem| US029 | Empresa | Deve ser possível mostrar endereços e pontos de paradas próximos ao local escolhido| Para que o usuário possa ter mais opções de escolher para onde vai| ...| ... | Should |StoryTelling
+Viagem| Pré viagem| US30 | Passageiro| Solicitar um uber e fazer a viagem| Para que possa chegar ao local desejado| ...| ...| Must| StoryTelling
+Viagem| Pré viagem| US31 | Motorista| Cancelar viagem solicitada | Para que possa ficar mais na área que deseja e não pegue viagens inseguras| ...| ...| Must| StoryTelling
+Viagem| Pré viagem| US32 | Empresa| Notificar motorista da forma de pagamento escolhida pelo passageiro| Para que ele consiga troco no caso de dinheiro|...|...| Must| StoryTelling
+Viagem| Pré viagem| US33 | Passageiro| Ver informações do motorista que aceitou a viagem| Para que consiga ver a avaliação e com isso cancelar ou não a viagem|...|...|Must| StoryTelling
+Viagem| Pós Viagem| US34| Passageiro| Avaliar após a viagem o motorista| Para que possa ter um feedback de como aquele mostorista é em relação aos passageiros assim ajudando a uber a filtrar os motoristas bons dos ruins| ...| ...| Must| StoryTelling
+Viagem| Pós Viagem| US35| Motorista| Avaliar o passageiro após uma viagem| Para que possa notificar a uber e aos demais motoristas os passageiros bons dos passageiros ruins| ...| ...| Must| StoryTelling
+Viagem| Pré viagem/ Pós viagem| US34| Passageiro| Justificar motivo do cancelamento via app| Para que possa ou não ter o dinheiro devolvido| ...|...|Must| StoryTelling
+Recursos Adicionais| Plano de Trabalho| US35| Motorista| O motorista tem que ser capaz de colocar seu plano de trabalho no aplicativo e assim o aplicativo fazer os calculos em cima de todas as corridas que ele fez| Para que ele possa ter controle melhor sobre aquilo que tem que fazer na uber para alcançar seus objetivos| ...|...|Should| StoryTelling
+Recursos Adiconais| Forma de Pagamento| US36| Passageiro| Adicionar mais formas de pagamento| Para que haja mais flexibilidade na hora de pagar as corridas| ...| ...|Should| StoryTelling
+Recursos Adicionais| Cupom de Desconto| US37| Passageiro| Adicionar cupom para desconto em corridas| Para que tenha mais atrativos para os clientes que usam uber| ...|...| Could| StoryTelling
+  
 
 
