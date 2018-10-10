@@ -55,7 +55,7 @@ Pagamento | Forma de Pagamento | US048 | Passageiro | Pagar com crédito/débito
 Pagamento | Forma de Pagamento | US049 | Passageiro | Pagar com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | Must | Observação
 Pagamento | Forma de Pagamento | US050 | Passageiro | Pagar com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | Must | Observação
 Pagamento | Forma de Pagamento | US051 | Passageiro | Pagar com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | ... | Must | Observação
-Pagamento | Promoções | US052 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | ... | Must | Observação/[cenário 016](adicionar-uma-forma-de-pagamento)
+Pagamento | Promoções | US052 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | ... | Must | Observação/[cenário 018](Adicionar-código-promocional)
 
   
 
