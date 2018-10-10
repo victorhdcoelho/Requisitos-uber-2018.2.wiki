@@ -64,11 +64,9 @@
 - [ ] A avaliação média deve ser escrita no formato (9,99)
 
 ## US013 - Visualizar minha avaliação média (Motorista)
-- [ ] A avaliação deve ser feita em estrelas (1 a 5)
-- [ ] A avaliação só pode ser feita depois do término da viagem
-- [ ] Quando há corridas não avaliadas, um pop-up de avaliação deve aparecer na tela inicial do aplicativo
-- [ ] Uma corrida pode não conter uma avaliação, mas uma avaliação necessariamente contém uma corrida
-- [ ] Só está disponível no aplicativo do motorista
+- [ ] A avaliação média pode ser visualizada no topo do menu
+- [ ] A avaliação média deve conter duas casas decimais de precisão
+- [ ] A avaliação média deve ser escrita no formato (9,99)
 
 ## US018 – Visualizar Perfil / Motorista
 
