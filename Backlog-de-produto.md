@@ -35,7 +35,7 @@ Logout | Configurações | US026 | Passageiro | Realizar o logout a partir do me
 Portabilidade| Desenvolvimento|US027| Desenvolvedor | Portabilizar o app para android e IOS | Fazer Download do app em qualquer plataforma|...|...|Must |StoryTelling
 Viagem| Pré viagem | US028 | Empresa | Validar se as informações dos endereços realmente existem | Possa continuar a corrida para um lugar adequado| ...| ...| Must| StoryTelling
 Viagem| Pré viagem| US029 | Empresa | Deve ser possível mostrar endereços e pontos de paradas próximos ao local escolhido| Para que o usuário possa ter mais opções de escolher para onde vai| ...| ... | Should |StoryTelling
-Viagem| Pré viagem| US30 | Passageiro| Solicitar um uber e fazer a viagem| Para que possa chegar ao local desejado| ...| ...| Must| StoryTelling
+Viagem| Pré viagem| US030 | Passageiro| Solicitar um uber e fazer a viagem| Para que possa chegar ao local desejado| ...| ...| Must| StoryTelling
 Viagem| Pré viagem| US031 | Motorista| Cancelar viagem solicitada | Para que possa ficar mais na área que deseja e não pegue viagens inseguras| ...| ...| Must| StoryTelling
 Viagem| Pré viagem| US032 | Empresa| Notificar motorista da forma de pagamento escolhida pelo passageiro| Para que ele consiga troco no caso de dinheiro|...|...| Must| StoryTelling
 Viagem| Pré viagem| US033 | Passageiro| Ver informações do motorista que aceitou a viagem| Para que consiga ver a avaliação e com isso cancelar ou não a viagem|...|...|Must| StoryTelling
