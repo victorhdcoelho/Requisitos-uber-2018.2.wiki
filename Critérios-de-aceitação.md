@@ -249,3 +249,8 @@ Não tem critério de aceitação.
 - [ ] Deve ser enviada uma mensagem de confirmação ao número de celular informado
 - [ ] Usuário deve inserir email válido
 - [ ] Usuário deve inserir nome
+
+## US055 - Relatar um acidente
+- [ ] O usuário deve poder inserir detalhes sobre data, local, envolvidos e detalhes adicionais
+- [ ] Deve ser exibido um campo para o usuário inserir uma foto do acidente
+
