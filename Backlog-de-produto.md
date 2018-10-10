@@ -42,23 +42,23 @@ Viagem| Pré viagem| US33 | Passageiro| Ver informações do motorista que aceit
 Viagem| Pós Viagem| US34| Passageiro| Avaliar após a viagem o motorista| Para que possa ter um feedback de como aquele mostorista é em relação aos passageiros assim ajudando a uber a filtrar os motoristas bons dos ruins| ...| ...| Must| StoryTelling
 Viagem| Pós Viagem| US35| Motorista| Avaliar o passageiro após uma viagem| Para que possa notificar a uber e aos demais motoristas os passageiros bons dos passageiros ruins| ...| ...| Must| StoryTelling
 Viagem| Pré viagem/ Pós viagem| US34| Passageiro| Justificar motivo do cancelamento via app| Para que possa ou não ter o dinheiro devolvido| ...|...|Must| StoryTelling
-Recursos Adicionais| Plano de Trabalho| US35| Motorista| O motorista tem que ser capaz de colocar seu plano de trabalho no aplicativo e assim o aplicativo fazer os calculos em cima de todas as corridas que ele fez| Para que ele possa ter controle melhor sobre aquilo que tem que fazer na uber para alcançar seus objetivos| ...|...|Should| StoryTelling
-Recursos Adiconais| Forma de Pagamento| US36| Passageiro| Adicionar mais formas de pagamento| Para que haja mais flexibilidade na hora de pagar as corridas| ...| ...|Should| StoryTelling
-Recursos Adicionais| Cupom de Desconto| US37| Passageiro| Adicionar cupom para desconto em corridas| Para que tenha mais atrativos para os clientes que usam uber| ...|...| Could| StoryTelling
-| Viagem | Mapa | US038 | Motorista | Visualizar o local do meu Passageiro | Ter a localização ideal para buscá-lo | ... | ... | Must | Questionário |
-| Viagem | Mapa | US039 | Motorista | Visualizar o melhor trajeto | Realizar os trajetos de viagem rapidamente  | ... | ... | Should | Questionário |
-| Cadastro | Carro | US040 | Motorista | Cadastrar o meu veículo  | Trabalhar | ... | ... | Must | [Cenário 023](Cadastrar-Carro-de-Motorista) |
-| Cadastro | Carro | US041 | Motorista | Cadastrar mais veículos  | Ter várias opções de carros para trabalho  | ... | ... | Could | [Cenário 024](Adicionar-mais-carros)|
-| Recursos Adicionais | Atalho | US042 | Motorista | Visualizar o número de viagens semanais | Ter um destaque para futuras viagens | ... | ... | Could | Brainstorming |
-| Recursos Adicionais | Extras | US043 | Motorista | Visualizar os destaques dos melhores motoristas | saber se a UBER irá recompensa-los pelo bom serviço | ... | ... | Could | Brainstorming |
-| Cadastro | Perfil | US044 | Motorista | Cadastrar um conta da UBER como Motorista | Realizar uma conta para começar a trabalhar como Motorista UBER | ... | ... | Must | [Cenário 021](Criar-Perfil-de-Motoristas) |
-| Login | Perfil | US045 | Motorista | Fazer login a uma conta da UBER como Motorista | Logar com a conta para começar a trabalhar como Motorista UBER | ... | ... | Must |  [Caso de Uso - Fazer Login Motorista](FazerLogin-Motorista)/[Cenário 022](fazer-login-motorista)  |
-Pagamento | Forma de Pagamento | US046 | Passageiro | Adicionar um forma de pagameto | Realizar o pagamento de uma viagem com o meu método padrão/favorito de pagamento | ... | ... | Must | Observação/[cenário 016](adicionar-uma-forma-de-pagamento)
-Pagamento | Forma de Pagamento | US047 | Passageiro | Pagar com dinheiro | Realizar o pagamento de uma viagem em dinheiro | ... | ... | Must | Observação/[cenário 019](realizar-pagamento-com-dinheiro)
-Pagamento | Forma de Pagamento | US048 | Passageiro | Pagar com crédito/débito | Realizar o pagamento de uma viagem com crédito/débito | ... | ... | Must | Observação/[cenário 039](Realizar-pagamento-com-crédito-débito)
-Pagamento | Forma de Pagamento | US049 | Passageiro | Pagar com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | Must | Observação/[cenário 020](realizar-pagamento-com-paypal)
-Pagamento | Forma de Pagamento | US050 | Passageiro | Pagar com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | ... | Must | Observação/[cenário 040](Realizar-pagamento-com-uber-pré-pago)
-Pagamento | Promoções | US051 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | ... | Must | Observação/[cenário 018](Adicionar-código-promocional)
+Recursos Adicionais| Plano de Trabalho| US36| Motorista| O motorista tem que ser capaz de colocar seu plano de trabalho no aplicativo e assim o aplicativo fazer os calculos em cima de todas as corridas que ele fez| Para que ele possa ter controle melhor sobre aquilo que tem que fazer na uber para alcançar seus objetivos| ...|...|Should| StoryTelling
+Recursos Adiconais| Forma de Pagamento| US37| Passageiro| Adicionar mais formas de pagamento| Para que haja mais flexibilidade na hora de pagar as corridas| ...| ...|Should| StoryTelling
+Recursos Adicionais| Cupom de Desconto| US38| Passageiro| Adicionar cupom para desconto em corridas| Para que tenha mais atrativos para os clientes que usam uber| ...|...| Could| StoryTelling
+| Viagem | Mapa | US039 | Motorista | Visualizar o local do meu Passageiro | Ter a localização ideal para buscá-lo | ... | ... | Must | Questionário |
+| Viagem | Mapa | US040 | Motorista | Visualizar o melhor trajeto | Realizar os trajetos de viagem rapidamente  | ... | ... | Should | Questionário |
+| Cadastro | Carro | US041 | Motorista | Cadastrar o meu veículo  | Trabalhar | ... | ... | Must | [Cenário 023](Cadastrar-Carro-de-Motorista) |
+| Cadastro | Carro | US042 | Motorista | Cadastrar mais veículos  | Ter várias opções de carros para trabalho  | ... | ... | Could | [Cenário 024](Adicionar-mais-carros)|
+| Recursos Adicionais | Atalho | US043 | Motorista | Visualizar o número de viagens semanais | Ter um destaque para futuras viagens | ... | ... | Could | Brainstorming |
+| Recursos Adicionais | Extras | US044 | Motorista | Visualizar os destaques dos melhores motoristas | saber se a UBER irá recompensa-los pelo bom serviço | ... | ... | Could | Brainstorming |
+| Cadastro | Perfil | US045 | Motorista | Cadastrar um conta da UBER como Motorista | Realizar uma conta para começar a trabalhar como Motorista UBER | ... | ... | Must | [Cenário 021](Criar-Perfil-de-Motoristas) |
+| Login | Perfil | US046 | Motorista | Fazer login a uma conta da UBER como Motorista | Logar com a conta para começar a trabalhar como Motorista UBER | ... | ... | Must |  [Caso de Uso - Fazer Login Motorista](FazerLogin-Motorista)/[Cenário 022](fazer-login-motorista)  |
+Pagamento | Forma de Pagamento | US047 | Passageiro | Adicionar um forma de pagameto | Realizar o pagamento de uma viagem com o meu método padrão/favorito de pagamento | ... | ... | Must | Observação/[cenário 016](adicionar-uma-forma-de-pagamento)
+Pagamento | Forma de Pagamento | US048 | Passageiro | Pagar com dinheiro | Realizar o pagamento de uma viagem em dinheiro | ... | ... | Must | Observação/[cenário 019](realizar-pagamento-com-dinheiro)
+Pagamento | Forma de Pagamento | US049 | Passageiro | Pagar com crédito/débito | Realizar o pagamento de uma viagem com crédito/débito | ... | ... | Must | Observação/[cenário 039](Realizar-pagamento-com-crédito-débito)
+Pagamento | Forma de Pagamento | US050 | Passageiro | Pagar com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | Must | Observação/[cenário 020](realizar-pagamento-com-paypal)
+Pagamento | Forma de Pagamento | US051 | Passageiro | Pagar com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | ... | Must | Observação/[cenário 040](Realizar-pagamento-com-uber-pré-pago)
+Pagamento | Promoções | US052 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | ... | Must | Observação/[cenário 018](Adicionar-código-promocional)
 
   
 
