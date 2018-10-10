@@ -49,12 +49,12 @@ Recursos Adicionais| Cupom de Desconto| US039| Passageiro| Adicionar cupom para 
 | Recursos Adicionais | Extras | US045 | Motorista | Visualizar os destaques dos melhores motoristas | saber se a UBER irá recompensa-los pelo bom serviço | ... | ... | Could | Brainstorming |
 | Cadastro | Perfil | US046 | Motorista | Cadastrar um conta da UBER como Motorista | Realizar uma conta para começar a trabalhar como Motorista UBER | ... | ... | Must | [Cenário 021](Criar-Perfil-de-Motoristas) |
 | Login | Perfil | US047 | Motorista | Fazer login a uma conta da UBER como Motorista | Logar com a conta para começar a trabalhar como Motorista UBER | ... | ... | Must |  [Caso de Uso - Fazer Login Motorista](FazerLogin-Motorista)/[Cenário 022](fazer-login-motorista)  |
-Pagamento | Forma de Pagamento | US048 | Passageiro | Adicionar um forma de pagameto | Realizar o pagamento de uma viagem com o meu método padrão/favorito de pagamento | ... | ... | Must | Observação/[cenário 016](adicionar-uma-forma-de-pagamento)
-Pagamento | Forma de Pagamento | US049 | Passageiro | Realizar pagamento com dinheiro | Realizar o pagamento de uma viagem em dinheiro | ... | ... | Must | Observação/[cenário 019](realizar-pagamento-com-dinheiro)
-Pagamento | Forma de Pagamento | US050 | Passageiro | Realizar pagamento com crédito/débito | Realizar o pagamento de uma viagem com crédito/débito | ... | ... | Must | Observação/[cenário 039](Realizar-pagamento-com-crédito-débito)
-Pagamento | Forma de Pagamento | US051 | Passageiro | Realizar pagamento com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | Must | Observação/[cenário 020](realizar-pagamento-com-paypal)
-Pagamento | Forma de Pagamento | US052 | Passageiro | Realizar pagamento com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | ... | Must | Observação/[cenário 040](Realizar-pagamento-com-uber-pré-pago)
-Pagamento | Promoções | US053 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | ... | Must | Observação/[cenário 018](Adicionar-código-promocional)
+Pagamento | Forma de Pagamento | US048 | Passageiro | Adicionar um forma de pagameto | Realizar o pagamento de uma viagem com o meu método padrão/favorito de pagamento | ... | ... | Must |[Cenário 016](adicionar-uma-forma-de-pagamento)
+Pagamento | Forma de Pagamento | US049 | Passageiro | Realizar pagamento com dinheiro | Realizar o pagamento de uma viagem em dinheiro | ... | ... | Must | [Cenário 019](realizar-pagamento-com-dinheiro)
+Pagamento | Forma de Pagamento | US050 | Passageiro | Realizar pagamento com crédito/débito | Realizar o pagamento de uma viagem com crédito/débito | ... | ... | Must | [Cenário 039](Realizar-pagamento-com-crédito-débito)
+Pagamento | Forma de Pagamento | US051 | Passageiro | Realizar pagamento com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | Must | [Cenário 020](realizar-pagamento-com-paypal)
+Pagamento | Forma de Pagamento | US052 | Passageiro | Realizar pagamento com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | ... | Must | [Cenário 040](Realizar-pagamento-com-uber-pré-pago)
+Pagamento | Promoções | US053 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | ... | Must | [Cenário 018](Adicionar-código-promocional)
 Recursos Adicionais  | Local Salvo | US054 | Passageiro | Salvar local | Selecioná-lo facilmente ao fazer uma nova viagem | ... | ... | Could | [Cenário 004](Adicionar-Local-Salvo)
 
   
