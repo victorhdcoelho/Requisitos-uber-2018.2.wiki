@@ -14,7 +14,10 @@ Viagem   | Pré Viagem | US009 | Passageiro | Ser informado sobre meu método de
 Viagem   | Pré Viagem | US010 | Passageiro | Receber avisos de valores de corrida diferentes do normal | Saber pelo quê estou pagando | ... | ... | Could | Observação
 Viagem   | Pós Viagem | US011 | Passageiro | Visualizar meu histórico de viagens | Para verificar locais e valores | ... | ... | Should | Observação
 Pagamento  | ... | ... | Passageiro | ... | ... | ... | ... | ... | ...
-Avaliação  | ... | ... | Passageiro | ... | ... | ... | ... | ... | ...
+Avaliação  | Avaliação Geral | US012 | Passageiro | Avaliar o motorista | Atribuir a ele uma nota compatível com seu comportamento | ... | ... | Should | (Cenário 006)[Avaliação-dos-Passageiros]
+Avaliação  | Avaliação Geral | US013 | Motorista | Avaliar o passageiro | Atribuir a ele uma nota compatível com seu comportamento | ... | ... | Should | (Cenário 007)[Avaliação-dos-Motoristas]
+Avaliação  | Avaliação Geral | US014 | Passageiro | Visualizar minha avaliação média | Verificar como os motoristas me avaliam | ... | ... | Should | (Cenário 006)[Avaliação-dos-Passageiros]
+Avaliação  | Avaliação Geral | US019 | Motorista | Visualizar minha avaliação média | Verificar como os passageiros me avaliam | ... | ... | Should | (Cenário 007)[Avaliação-dos-Motoristas]
 Recursos Adicionais  | Avisos | US014 | Passageiro | Receber avisos e notícias da Uber | Estar informado acerca dos eventos da empresa | ... | ... | Could | Observação
 Recursos Adicionais  | Atalhos | US015 | Passageiro | Ter um atalho para ativar o serviço de localização do celular no aplicativo da Uber | Não sair do aplicativo para ativá-la | ... | ... | Should | Observação
 Recursos Adicionais  | Menu | US016 | Passageiro | Ter um menu de acesso rápido as principais funcões do aplicativo | Aumentar minha praticidade ao usar o aplicativo | ... | ... | Must | Observação
