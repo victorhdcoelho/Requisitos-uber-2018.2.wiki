@@ -49,13 +49,13 @@ Recursos Adicionais| Cupom de Desconto| US37| Passageiro| Adicionar cupom para d
 | Viagem | Mapa | US039 | Motorista | Visualizar o melhor trajeto | Realizar os trajetos de viagem rapidamente  | ... | ... | Should | Questionário |
 | Cadastro | Carro | US040 | Motorista | Cadastrar o meu veículo  | Trabalhar | ... | ... | Must | [Cenário 023](Cadastrar-Carro-de-Motorista) |
 | Cadastro | Carro | US041 | Motorista | Cadastrar mais veículos  | Ter várias opções de carros para trabalho  | ... | ... | Could | [Cenário 024](Adicionar-mais-carros)|
-Pagamento | Forma de Pagamento | US46 | Passageiro | Adicionar um forma de pagameto | Realizar o pagmento de uma viagem com o meu método favorito de pagamento | ... | ... | MUST | Observação
-Pagamento | Forma de Pagamento | US47 | Passageiro | Pagar com dinheiro | Realizar o pagamento de uma viagem em dinheiro | ... | ... | MUST | Observação
-Pagamento | Forma de Pagamento | US48 | Passageiro | Pagar com crédito/débito | Realizar o pagamento de uma viagem com crédito/débito | ... | ... | MUST | Observação
-Pagamento | Forma de Pagamento | US49 | Passageiro | Pagar com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | MUST | Observação
-Pagamento | Forma de Pagamento | US50 | Passageiro | Pagar com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | MUST | Observação
-Pagamento | Forma de Pagamento | US51 | Passageiro | Pagar com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | ... | MUST | Observação
-Pagamento | Promoções | US52 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | ... | Must | Observação
+Pagamento | Forma de Pagamento | US046 | Passageiro | Adicionar um forma de pagameto | Realizar o pagmento de uma viagem com o meu método favorito de pagamento | ... | ... | MUST | Observação
+Pagamento | Forma de Pagamento | US047 | Passageiro | Pagar com dinheiro | Realizar o pagamento de uma viagem em dinheiro | ... | ... | MUST | Observação
+Pagamento | Forma de Pagamento | US048 | Passageiro | Pagar com crédito/débito | Realizar o pagamento de uma viagem com crédito/débito | ... | ... | MUST | Observação
+Pagamento | Forma de Pagamento | US049 | Passageiro | Pagar com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | MUST | Observação
+Pagamento | Forma de Pagamento | US050 | Passageiro | Pagar com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | ... | MUST | Observação
+Pagamento | Forma de Pagamento | US051 | Passageiro | Pagar com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | ... | MUST | Observação
+Pagamento | Promoções | US052 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | ... | Must | Observação
 
   
 
