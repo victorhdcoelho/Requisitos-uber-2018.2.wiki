@@ -6,4 +6,4 @@
 [17/10/2018|4.0|Adição dos Softgoal referente a Pagamentos | Luciano Santos |
 ***
 
-* []
+![nrf01](https://image.ibb.co/fVpdY0/nrf-pagamentos-1.png)
