@@ -29,7 +29,7 @@
 
 ## Passageiro
 
-![NFR05](https://image.ibb.co/j152t0/Uber-NFR-Diagram-JV.jpg)
+![NFR05](https://image.ibb.co/bRcAFf/snow.jpg)
 
 ## Motorista
 
