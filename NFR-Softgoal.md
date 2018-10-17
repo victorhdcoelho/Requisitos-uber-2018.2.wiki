@@ -39,5 +39,9 @@
 
 ![NFR08](https://i.imgur.com/40URquB.png)
 
+## Facilidade de uso
+
+![NFR09](https://ibb.co/h27hAf)
+
 
 
