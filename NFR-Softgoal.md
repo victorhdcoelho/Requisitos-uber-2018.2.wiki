@@ -4,7 +4,7 @@
 |17/10/2018|2.0|Adição dos Softgoal referente a Usuário | João Vítor |
 |17/10/2018|3.0|Adição dos Softgoal referente a Motorista | João Lucas |
 |17/10/2018|4.0|Adição dos Softgoal referente a Pagamentos | Luciano Santos |
-|17/10/2018|4.0|Adição dos Softgoal referente a Usabilidade | Rômulo Souza |
+|17/10/2018|5.0|Adição dos Softgoal referente a Usabilidade | Rômulo Souza |
 
 ***
 ## Pagamento
