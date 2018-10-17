@@ -41,7 +41,7 @@
 
 ## Facilidade de uso
 
-![NFR09](https://ibb.co/h27hAf)
+![NFR09](https://image.ibb.co/kj9vVf/RNF2.png)
 
 
 
