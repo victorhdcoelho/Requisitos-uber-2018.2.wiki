@@ -1,15 +1,19 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |17/10/2018|1.0|Adição dos Softgoal referente a Cancelamento | Renan Schadt |
-|17/10/2018|2.0|Adição dos Softgoal referente a Usuário | João Vítor |
-|17/10/2018|3.0|Adição dos Softgoal referente a Motorista | João Lucas |
-|17/10/2018|4.0|Adição dos Softgoal referente a Pagamentos | Luciano Santos |
-|17/10/2018|4.0|Adição dos Softgoal referente a Usabilidade | Rômulo Souza |
+|17/10/2018|1.1|Adição dos Softgoal referente a Usuário | João Vítor |
+|17/10/2018|1.2|Adição dos Softgoal referente a Motorista | João Lucas |
+|17/10/2018|1.3|Adição dos Softgoal referente a Pagamentos | Luciano Santos |
+|17/10/2018|1.4|Adição dos Softgoal referente a Usabilidade | Rômulo Souza |
 
 ***
 ## Pagamento
 
 ![NFR01](https://image.ibb.co/fVpdY0/nrf-pagamentos-1.png)
+
+## Usabilidade
+
+![NFR08](https://i.imgur.com/40URquB.png)
 
 ## Cancelamento de Viagem
 
@@ -34,10 +38,6 @@
 ## Suporte
 
 ![NFR07](https://image.ibb.co/jmh46L/NFRDOSATANAS.jpg)
-
-## Usabilidade
-
-![NFR08](https://i.imgur.com/40URquB.png)
 
 ## Facilidade de uso
 
