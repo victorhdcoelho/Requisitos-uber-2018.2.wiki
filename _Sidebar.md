@@ -32,4 +32,4 @@
 * [Casos de uso](Casos-de-uso)
 * [Backlog de Produto](Backlog-de-produto)
 * [Critérios de Aceitação](Critérios-de-aceitação)
-* [NFR Softgoal]
+* [NFR Softgoal]()
