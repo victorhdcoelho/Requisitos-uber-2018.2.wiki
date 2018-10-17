@@ -11,6 +11,10 @@
 
 ![NFR01](https://image.ibb.co/fVpdY0/nrf-pagamentos-1.png)
 
+## Usabilidade
+
+![NFR08](https://i.imgur.com/40URquB.png)
+
 ## Cancelamento de Viagem
 
 ![NFR02](https://image.ibb.co/jAGxRL/Requisitos-Nao-Funcionais.jpg)
@@ -34,10 +38,6 @@
 ## Suporte
 
 ![NFR07](https://image.ibb.co/jmh46L/NFRDOSATANAS.jpg)
-
-## Usabilidade
-
-![NFR08](https://i.imgur.com/40URquB.png)
 
 ## Facilidade de uso
 
