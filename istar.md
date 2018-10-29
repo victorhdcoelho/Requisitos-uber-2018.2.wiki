@@ -11,7 +11,10 @@
 ## Passageiro faz reclamação
 ![](https://image.ibb.co/cvvq6V/SD-suporte-corrigido.png)
 
-## Cancelamento de Viagem
+## SD - Cancelamento de Viagem
 ![](http://i63.tinypic.com/512gpy.png)
+
+## SR - Avaliação do Passageiro
+![](http://i68.tinypic.com/2yl6ya8.png)
 
 
