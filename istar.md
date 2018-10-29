@@ -11,4 +11,7 @@
 ## Passageiro faz reclamação
 ![](https://image.ibb.co/cvvq6V/SD-suporte-corrigido.png)
 
+## Cancelamento de Viagem
+![](http://i63.tinypic.com/512gpy.png)
+
 
