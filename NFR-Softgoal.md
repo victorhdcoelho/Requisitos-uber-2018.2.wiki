@@ -6,6 +6,7 @@
 |17/10/2018|1.3|Adição dos Softgoal referente a Pagamentos | Luciano Santos |
 |17/10/2018|1.4|Adição dos Softgoal referente a Usabilidade | Rômulo Souza |
 |29/10/2018|1.5|Adição dos Softgoal referente a Pagamentos versão 2 | Luciano Santos |
+|29/10/2018|1.6|Adição dos Softgoal referente a Manutenção dos Aplicativos | João Lucas |
 
 ***
 ## Pagamento versão 1.0
@@ -48,5 +49,7 @@
 
 ![NFR09](https://image.ibb.co/kj9vVf/RNF2.png)
 
+## Manutenção
+![NFR10](https://image.ibb.co/c38rwV/Manuten-o-V-3-0.png)
 
 
