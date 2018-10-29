@@ -8,6 +8,7 @@
 |29/10/2018| 0.4| I* SR de cancelamento| Rômulo Souza|
 |29/10/2018| 0.5| I* SD de Motorista| João Lucas|
 |29/10/2018| 0.6| I* SR de Motorista| João Vitor|
+|29/10/2018| 0.7| I* SR de Pagamento| Luciano Santos|
 
 ## Uber é pedido pelo passageiro
 ![](https://preview.ibb.co/b0UzYA/i.png)
@@ -32,3 +33,9 @@
 
 ## SR - Motorista
 ![](https://image.ibb.co/nesFqq/sr-uber.png)
+
+## SD - Realizar Pagamento
+![](https://image.ibb.co/bQnvOA/pagamento-SD-V1.png)
+
+## SR - Realizar pagamento
+![](https://image.ibb.co/mTB5OA/pagamento-SR-V2.png)
