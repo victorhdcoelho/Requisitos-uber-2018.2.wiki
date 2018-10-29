@@ -4,6 +4,8 @@
 |--- | ---   | ---      |---   |
 |29/10/2018| 0.1| I* da parte do passageiro pedir uber| Victor Hugo|
 |29/10/2018| 0.2| I* do passageiro fazendo reclamação| João Pedro|
+|29/10/2018| 0.3| I* SD de cancelamento e SR avaliação| Renan Schadt|
+|29/10/2018| 0.4| I* SR de cancelamento| Rômulo Souza|
 
 ## Uber é pedido pelo passageiro
 ![](https://preview.ibb.co/b0UzYA/i.png)
@@ -13,6 +15,9 @@
 
 ## SD - Cancelamento de Viagem
 ![](http://i63.tinypic.com/512gpy.png)
+
+## SR - Cancelamento de Viagem - Passageiro
+![](https://i.imgur.com/2RgcPwC.png)
 
 ## SR - Avaliação do Passageiro
 ![](http://i68.tinypic.com/2yl6ya8.png)
