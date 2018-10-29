@@ -6,6 +6,8 @@
 |29/10/2018| 0.2| I* do passageiro fazendo reclamação| João Pedro|
 |29/10/2018| 0.3| I* SD de cancelamento e SR avaliação| Renan Schadt|
 |29/10/2018| 0.4| I* SR de cancelamento| Rômulo Souza|
+|29/10/2018| 0.5| I* SD de Motorista| João Lucas|
+|29/10/2018| 0.6| I* SR de Motorista| João Vitor|
 
 ## Uber é pedido pelo passageiro
 ![](https://preview.ibb.co/b0UzYA/i.png)
@@ -24,3 +26,9 @@
 
 ## Uber é pedido pelo passageiro
 ![](https://image.ibb.co/e3RpiA/Carros-Uber.png)
+
+## SD - Motorista 
+![](https://image.ibb.co/dBEvqq/SD.png)
+
+## SR - Motorista
+![](https://image.ibb.co/nesFqq/sr-uber.png)
