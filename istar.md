@@ -20,7 +20,7 @@
 ![](http://i63.tinypic.com/512gpy.png)
 
 ## SR - Cancelamento de Viagem - Passageiro
-![](https://i.imgur.com/2RgcPwC.png)
+![](https://i.imgur.com/YCTYX6j.png)
 
 ## SR - Avaliação do Passageiro
 ![](http://i68.tinypic.com/2yl6ya8.png)
