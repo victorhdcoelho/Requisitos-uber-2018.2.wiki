@@ -5,11 +5,16 @@
 |17/10/2018|1.2|Adição dos Softgoal referente a Motorista | João Lucas |
 |17/10/2018|1.3|Adição dos Softgoal referente a Pagamentos | Luciano Santos |
 |17/10/2018|1.4|Adição dos Softgoal referente a Usabilidade | Rômulo Souza |
+|29/10/2018|1.5|Adição dos Softgoal referente a Pagamentos versão 2 | Luciano Santos |
 
 ***
-## Pagamento
+## Pagamento versão 1.0
 
 ![NFR01](https://image.ibb.co/fVpdY0/nrf-pagamentos-1.png)
+
+## Pagamento versão 2.0
+
+![NFR10](https://preview.ibb.co/hkqEYA/NFR-Framework-pagamento-Seguro-v2-1.png)
 
 ## Usabilidade
 
