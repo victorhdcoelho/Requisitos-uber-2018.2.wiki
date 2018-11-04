@@ -18,7 +18,7 @@
 * Conexão com a Internet
 
 ### Episódios: 
-* A [Pessoa]((Léxico)-motorista) pode cadastrar via [telefone](smartphone) ou [site]((léxico)-site).
+* A [Pessoa]((Léxico)-motorista) se cadastra via [telefone](smartphone) ou [site]((léxico)-site).
 * A [Pessoa]((Léxico)-motorista) informa suas informações para cadastro pelo [site]((léxico)-site).
 * A [Pessoa]((Léxico)-motorista) baixa o [aplicativo UBER Driver]((Léxico)-aplicativo-motorista) pelo seu [Smartphone](smartphone). 
 * O [Motorista]((Léxico)-motorista) informa no próprio [aplicativo]((Léxico)-aplicativo-motorista) suas informações para cadastro.
