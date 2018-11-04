@@ -2,6 +2,7 @@
 |----|------|---------|-----|
 |18/09/2018|1.0|Criação e Adição de conteudos|Davi Alves|
 |04/11/2018|1.1|Adição de RichPictures sobre Avaliação|Rômulo Souza|
+|04/11/2018|1.2|Adição de RichPictures sobre Formas de Pagamento|Luciano Santos|
 
 ## Versão 1.2
 
