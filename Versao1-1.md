@@ -2,6 +2,7 @@
 |----|------|---------|-----|
 |18/09/2018|1.0|Criação e Adição de conteudos|Davi Alves|
 |04/11/2018|1.1|Adição de versão 1.1 de Formas de Pagamento|Luciano Santos|
+|04/11/2018|1.2|Adição de versão 1.1 de Motorista e Aplicativo Motorista|João Lucas|
 
 
 
@@ -15,3 +16,5 @@
 ### Formas de Pagamento
 ![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/8-fazer-rich-picture-argumentacao-pagamento/docs/RichPicture/versao1.1/pagamentos_richpicture_1.1.png?raw=true)
 
+### Motorista
+![](https://image.ibb.co/dqhYsf/Richpicture-Motorista-V-0-2.jpg)
