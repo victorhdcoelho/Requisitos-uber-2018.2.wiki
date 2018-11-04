@@ -16,7 +16,6 @@
 * [Smartphone](smartphone), [aplicativo](aplicativo) da Uber, conexão com internet
 
 ### Episódios: 
-* [Viagem finalizada](viagem-finalizada)
 * [Passageiro](passageiro) abre o aplicativo
 * [Passageiro](passageiro) consulta viagem já realizada
 * [Passageiro](passageiro) acessa [Ajuda]((Léxico)-Ajuda)
