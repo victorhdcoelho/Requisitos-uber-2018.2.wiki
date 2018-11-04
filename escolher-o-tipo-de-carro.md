@@ -4,7 +4,7 @@
 * Descrever as etapas para escolher o tipo de carro que deseja
 
 ### Contexto: 
-* O [Passageiro]((léxico)-passageiro) já escolheu seu destino, agora quer escolher a opção de carro
+* [Passageiro]((léxico)-passageiro) já escolheu seu destino, agora quer escolher a opção de carro
 * [Passageiro]((léxico)-passageiro) está com o aplicativo aberto na tela de opção de escolha de carro
 
 ### Atores: 
