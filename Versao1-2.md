@@ -21,4 +21,6 @@
 ![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1.2/PassageiroX_1.png)
 ### 6-Passageiro - Aplicativo
 ![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/5-fazer-rich-picture-argumentacao-aplicativo/docs/RichPicture/versao1.1/RichPicture_aplicativo_passageiro.jpg)
+### 7-Formas de Pagamento
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/7-fazer-rich-picture-argumentacao-pagamento/docs/RichPicture/versao1.2/pagamentos_richpicture_1.2.png?raw=true)
       
