@@ -29,7 +29,7 @@
 * A [corrida]((léxico)-corrida) acaba. 
 
 ### Restrições: 
-* Ter internete.
+
 * Ter aplicativo e ser cadastrado.
 * Ter [carro]((léxico)-carro) e saber dirgir. 
 
