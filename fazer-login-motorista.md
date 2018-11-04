@@ -15,7 +15,7 @@
 
 ### Episódios: 
 * O [Motorista]((Léxico)-motorista) escolhe se deseja logar com número de celular ou com e-mail.
-* O [Usuário]((Léxico)-motorista) deve digitar sua senha anteriormente cadastrada
+* O [Usuário]((Léxico)-motorista) digita sua senha anteriormente cadastrada
 
 ### Restrições: 
 * [Motorista]((Léxico)-motorista) digitar e-mail ou telefone corretos.
