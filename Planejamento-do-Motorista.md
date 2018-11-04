@@ -23,5 +23,4 @@
 * [Motorista]((Léxico)-motorista) não há uma restrição definida, ele mesmo monta sua grade horária, escolhendo os dias e horas em que trabalha.
 
 ### Exceções: 
-* Se o [celular](aplicativo-não-funciona) deixar de funcionar ele não pode trabalhar no horário planejado
-* Se o [celular](aplicativo-não-funciona) travar ele não pode trabalhar no horário planejado
+* O [celular](aplicativo-não-funciona) deixa de funcionar
