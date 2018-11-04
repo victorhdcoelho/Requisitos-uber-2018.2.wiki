@@ -19,3 +19,6 @@
 ![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1.2/PassageiroPool_1.png)
 ### Passageiro X
 ![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1.2/PassageiroX_1.png)
+### Passageiro - Aplicativo
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/5-fazer-rich-picture-argumentacao-aplicativo/docs/RichPicture/versao1.1/RichPicture_aplicativo_passageiro.jpg)
+      
