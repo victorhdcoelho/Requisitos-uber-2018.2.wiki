@@ -34,7 +34,7 @@
 * Acidente.
 * Assalto.
 * Sequestro.
-* Falta de internete.
+* Falta de internet.
 * [carro]((léxico)-carro) quebrar. 
 * [passageiro]((léxico)-passageiro) não ser bem avaliado.
 * [Motorista]((léxico)-motorista) não ser bem avaliado.
