@@ -12,10 +12,10 @@
 * [passageiro]((léxico)-passageiro), [Motorista]((léxico)-motorista), uber
 
 ### Recursos: 
-* Internete, aplicativo uber, celular, [carro]((léxico)-carro). 
+* Internet, aplicativo uber, celular, [carro]((léxico)-carro). 
 
 ### Episódios: 
-* [passageiro]((léxico)-passageiro) [pede]((léxico)-pedir) a [corrida]((léxico)-corrida) e a uber [notifica]((léxico)-notificar) o [Motorista]((léxico)-motorista).
+* [Passageiro]((léxico)-passageiro) [pede]((léxico)-pedir) a [corrida]((léxico)-corrida) e a uber [notifica]((léxico)-notificar) o [Motorista]((léxico)-motorista).
 * [Motorista]((léxico)-motorista) não aceita a [corrida]((léxico)-corrida) e a uber [notifica]((léxico)-notificar) o [passageiro]((léxico)-passageiro).
 * Uber aumenta a porcetagem de viagens não aceitas e [notifica]((léxico)-notificar) ao [Motorista]((léxico)-motorista).
 
