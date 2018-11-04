@@ -9,7 +9,7 @@
 * Carro possui 4 lugares no maximo
 
 ### Atores: 
-* [Passageiro](Passageiro) e Motorista
+* [Passageiro](Passageiro) e [Motorista](Motorista)
 
 ### Recursos: 
 * Carro com 4 lugares, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet.
