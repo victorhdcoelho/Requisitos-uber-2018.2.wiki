@@ -3,6 +3,7 @@
 |18/09/2018|1.0|Criação e Adição de conteudos|Davi Alves|
 |04/11/2018|1.1|Adição de versão 1.1 de Formas de Pagamento|Luciano Santos|
 |04/11/2018|1.2|Adição de versão 1.1 de Motorista e Aplicativo Motorista|João Lucas|
+|04/11/2018|1.3|Adição de versão 1.1 de Formas de Avaliação da Uber|Rômulo Souza|
 
 
 
@@ -21,3 +22,6 @@
 
 ### Aplicativo Motorista
 ![](https://image.ibb.co/kZ8HJL/Richpicture-Aplicativo-Motorista-V-0-2.jpg)
+
+### Formas de Avaliação da Uber
+![](https://i.imgur.com/NdBxg5h.png)
