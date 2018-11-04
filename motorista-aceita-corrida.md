@@ -23,7 +23,7 @@
 * [passageiro]((léxico)-passageiro) uber pega carona com [Motorista]((léxico)-motorista) da uber que aceita a [corrida]((léxico)-corrida). 
 
 ### Restrições: 
-* Ter internete.
+* Ter internet.
 * Ter aplicativo e ser cadastrado.
 * Ter [carro]((léxico)-carro) e saber [dirigir]((léxico)-dirigir). 
 
