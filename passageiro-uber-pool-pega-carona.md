@@ -14,7 +14,7 @@
 * [passageiro]((léxico)-passageiro) 1, [passageiro]((léxico)-passageiro) 2, [Motorista]((léxico)-motorista), uber
 
 ### Recursos: 
-* Internete, aplicativo uber, celular, [carro]((léxico)-carro). 
+* Internet, aplicativo uber, celular, [carro]((léxico)-carro). 
 
 ### Episódios: 
 * [passageiro]((léxico)-passageiro) [pede]((léxico)-pedir) o uber.
@@ -30,7 +30,6 @@
 * A [corrida]((léxico)-corrida) ACABA. 
 
 ### Restrições: 
-* Ter internete.
 * Ter aplicativo e ser cadastrado.
 * Ter [carro]((léxico)-carro) e saber dirgir. 
 
@@ -38,7 +37,7 @@
 * Acidente.
 * Assalto.
 * Sequestro.
-* Falta de internete.
+* Falta de internet.
 * [carro]((léxico)-carro) quebrar. 
 * [passageiro]((léxico)-passageiro) não ser bem avaliado.
 * [Motorista]((léxico)-motorista) não ser bem avaliado.
