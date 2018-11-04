@@ -10,19 +10,19 @@
 * Celular, Aplicativo, Conexão com a Internet, cartão de Crédito/Débito.
 
 ### Episódios:  
-* Passageiro inicia o app da Uber.
-* Passageiro solicita um uber.
-* Passageiro define sua localização
-* Passageiro define destino final
-* Passageiro é apresentado a tela de Pagamento
-* Passageiro seleciona Forma de Pagamento com crédito/débito.
-* Passageiro aguardará o processamento do pagamento pela uber.
-* Passageiro recebe retorno dos sistema uber com o [pagamento com crédito/débito realizado]((léxico)-pagamento-com-crédito-débito-realizado).
-* Passageiro é transportado até seu destino final.
+* [Passageiro]((léxico)-passageiro) inicia o app da Uber.
+* [Passageiro]((léxico)-passageiro) solicita um uber.
+* [Passageiro]((léxico)-passageiro) define sua localização
+* [Passageiro]((léxico)-passageiro) define destino final
+* [Passageiro]((léxico)-passageiro) é apresentado a tela de Pagamento
+* [Passageiro]((léxico)-passageiro) seleciona Forma de Pagamento com crédito/débito.
+* [Passageiro]((léxico)-passageiro) aguardará o processamento do pagamento pela uber.
+* [Passageiro]((léxico)-passageiro) recebe retorno dos sistema uber com o [pagamento com crédito/débito realizado]((léxico)-pagamento-com-crédito-débito-realizado).
+* [Passageiro]((léxico)-passageiro) é transportado até seu destino final.
 
 ### Restrições: 
-* O passageiro deve ter logado no aplicativo.
-* O passageiro deve ter solicitado uber.
+* O [passageiro]((léxico)-passageiro) deve ter logado no aplicativo.
+* O [passageiro]((léxico)-passageiro) deve ter solicitado uber.
 
 ### Exceções: 
 * Celular deixa de funcionar
