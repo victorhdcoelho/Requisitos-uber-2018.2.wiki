@@ -14,7 +14,7 @@
 * [passageiro]((léxico)-passageiro), [Motorista]((léxico)-motorista), uber
 
 ### Recursos: 
-* Internete, aplicativo uber, celular, [carro]((léxico)-carro). 
+* Internet, aplicativo uber, celular, [carro]((léxico)-carro). 
 
 ### Episódios: 
 * [passageiro]((léxico)-passageiro) vê sua quantidade de bagagem
