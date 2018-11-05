@@ -42,3 +42,5 @@
 
 * [Verificação - Inspeção NFR](Inspeção-NFR)
 * [Verificação - Inspeção i*](Inspeção-i*)
+* [Verificação - Inspeção RichPicture](Inspeção-RichPicture)
+* [Verificação - Inspeção Cenários e Léxicos](Inspeção-Cenários-e-Léxicos)
