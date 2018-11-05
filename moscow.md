@@ -9,16 +9,16 @@
 |RF007|A aplicação tem que efetuar o cadastro pelo google+.|could|Story Telling
 |RF008|A aplicação tem que efetuar o login pelo facebook.|could|Story Telling
 |RF009|A aplicação tem que efetuar o login pelo google+.|could|Story Telling
-|RF010|A	aplicação tem que solicitar que o usuário permita ela pegar as informações pessoais do facebook.|should|Story Telling
-|RF011|A aplicação tem que solicitar que o usuário permita ela pegar as informações pessoais do google+.|should|Story Telling
+|RF010|A	aplicação tem que solicitar que o usuário permita ela pegar as informações pessoais do facebook.|Should|Story Telling
+|RF011|A aplicação tem que solicitar que o usuário permita ela pegar as informações pessoais do google+.|Should|Story Telling
 |RF012|A aplicação tem que validar as informações do facebook.|Must|Story Telling
 |RF013|A aplicação tem que validar as informações do google+|Must|Story Telling
 |RF014|O usuário tem que conseguir verificar o trajeto para o destino desejado.|Must|Story Telling
 |RF015|A aplicação tem que solicitar ao usuário que ele digite o trajeto do destino.|Must|Story Telling
 |RF016|A aplicação tem que solicitar ao usuário um ponto de partida da corrida.|Must|Story Telling
 |RF017|A aplicação tem que validar se o endereço do usuário existe|Must|Story Telling
-|RF018|A aplicação tem que avaliar endereços com o nome ou posição próximos ao que ele digitou e mostrar ao usuário.|should|Story Telling
-|RF019|O usuário tem que receber dicas de lugares para que ele possa ir caso tenha digitado metade do endereço ou o endereço errado.|would|Story Telling
+|RF018|A aplicação tem que avaliar endereços com o nome ou posição próximos ao que ele digitou e mostrar ao usuário.|Should|Story Telling
+|RF019|O usuário tem que receber dicas de lugares para que ele possa ir caso tenha digitado metade do endereço ou o endereço errado.|Would|Story Telling
 |RF020|A aplicação tem que solicitar ao usuário que ele possa pedir a viagem ou não.|Must|Story Telling
 |RF021|O usuário tem que ser capaz antes de confirmar a viagem ver o preço por tipo de carro.|Must|Story Telling
 |RF022|A aplicação tem que calcular a trajetória do usuário para cada tipo de carro disponível. E mostrar o preço ao usuário.|Must|Story Telling
@@ -151,7 +151,7 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF121|Poderia informar para o motorista qual a forma de pagamento do usuário antes da corrida|Should|Instrospecção|
 
 |**ID**| **Requisito**| **Prioridade**| **Rastro**|
-|---|---|---|---|
+|---|---|---|
 |RF122|Deve haver um sistema de posição global|Must|Instrospecção|
 |RF123|Deve ser possível navegar pelo GPS|Must|Instrospecção|
 |RF124|Deve ser possível ver minha localização atual no GPS do aplicativo|Must|Instrospecção|
