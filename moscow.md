@@ -1,0 +1,120 @@
+|ID	|	Requisito	|	Preferência|	Rastro|
+|--- |--- |--- |--- |
+|RF001|Empacotar a aplicação e disponibilizar em repositórios confiáveis como AppleStore e PlayStore.|Must|Story Telling
+|RF002|O usuário tem que fazer um cadastro para entrar no App.|Must|Story Telling
+|RF003|A aplicação tem que permitir o usuário entrar nela apenas se efetuar o login.|Must|Story Telling
+|RF004|A aplicação tem que permitir o usuário entrar nela apenas se efetuar o cadastro.|Must|Story Telling
+|RF005|A aplicação tem que guardar as informações do cadastro e login do usuário.|Must|Story Telling
+|RF006|A aplicação tem que efetuar o cadastro pelo facebook.|could|Story Telling
+|RF007|A aplicação tem que efetuar o cadastro pelo google+.|could|Story Telling
+|RF008|A aplicação tem que efetuar o login pelo facebook.|could|Story Telling
+|RF009|A aplicação tem que efetuar o login pelo google+.|could|Story Telling
+|RF010|A	aplicação tem que solicitar que o usuário permita ela pegar as informações pessoais do facebook.|should|Story Telling
+|RF011|A aplicação tem que solicitar que o usuário permita ela pegar as informações pessoais do google+.|should|Story Telling
+|RF012|A aplicação tem que validar as informações do facebook.|Must|Story Telling
+|RF013|A aplicação tem que validar as informações do google+|Must|Story Telling
+|RF014|O usuário tem que conseguir verificar o trajeto para o destino desejado.|Must|Story Telling
+|RF015|A aplicação tem que solicitar ao usuário que ele digite o trajeto do destino.|Must|Story Telling
+|RF016|A aplicação tem que solicitar ao usuário um ponto de partida da corrida.|Must|Story Telling
+|RF017|A aplicação tem que validar se o endereço do usuário existe|Must|Story Telling
+|RF018|A aplicação tem que avaliar endereços com o nome ou posição próximos ao que ele digitou e mostrar ao usuário.|should|Story Telling
+|RF019|O usuário tem que receber dicas de lugares para que ele possa ir caso tenha digitado metade do endereço ou o endereço errado.|would|Story Telling
+|RF020|A aplicação tem que solicitar ao usuário que ele possa pedir a viagem ou não.|Must|Story Telling
+|RF021|O usuário tem que ser capaz antes de confirmar a viagem ver o preço por tipo de carro.|Must|Story Telling
+|RF022|A aplicação tem que calcular a trajetória do usuário para cada tipo de carro disponível. E mostrar o preço ao usuário.|Must|Story Telling
+|RF023|A aplicação tem que calcular a trajetória do usuário para cada tipo de carro disponível. E mostrar o tempo ao usuário.|Must|Story Telling
+|RF024|O usuário tem que ser capaz de solicitar o carro desejado apertando na opção que lhe agradar.|Must|Story Telling
+|RF025|A aplicação tem que solicitar a forma de pagamento antes da confirmação da viagem.|Must|Story Telling
+|RF026|A aplicação tem que mostra as formas de pagamento para o usuário.|Must|Story Telling
+|RF027|O usuário tem que escolher a forma de pagamento que mais lhe agrada.|Must|Story Telling
+|RF028|A aplicação tem que solicitar dados do cartão caso a opção seja de cartão de crédito ou débito.|Must|Story Telling
+|RF029|A aplicação tem que solicitar as informações necessárias da conta PayPal caso seja escolhida.|Must|Story Telling
+|RF030|A aplicação tem que redirecionar para a página de aguardo de carros para caso o usuário escolha a opção dinheiro.|Must|Story Telling
+|RF031|Caso a opção seja dinheiro o motorista será notificado e terá que ficar com conta dele a questão do troco.|Must|Story Telling
+|RF032|A aplicação tem que validar os dados de cartão de crédito .|Must|Story Telling
+|RF033|A aplicação tem que validar os dados da conta PayPal .|Must|Story Telling
+|RF034|A aplicação tem que notificar o motorista caso a opção seja dinheiro.|Must|Story Telling
+|RF035|A aplicação tem que notificar o motorista caso a opção seja cartão ou conta PayPal.|Must|Story Telling
+|RF036|A aplicação tem que solicitar o motorista para a corrida especificada.|Must|Story Telling
+|RF037|A aplicação tem que notificar os motoristas próximos da corrida solicitada.|Must|Story Telling
+|RF038|A aplicação tem que solicitar para os motoristas que confirmem a corrida ou não.|Must|Story Telling
+|RF039|A aplicação tem que pegar as informações do motorista que está aceitou a corrida e mostrar ao usuário.|Should|Story Telling
+|RF040|O usuário tem que se capaz de solicitar o cancelamento da corrida.|Must|Story Telling
+|RF041|O motorista tem que se capaz de solicitar o cancelamento da corrida.|Must|Story Telling
+|RF042|A aplicação tem que processar o cancelamento e passar ao usuário ou ao motorista.|Must|Story Telling
+|RF041|O usuário tem que ser capaz de dar justificativa para que o dinheiro da corrida seja devolvido.|Must|Story Telling
+|RF042|A aplicação tem que solicitar ao usuário que ele dê uma justificativa para o cancelamento|Could|Story Telling
+|RF043|A aplicação tem que validar se o motivo do cancelamento é valido ou não para devolver ou não o dinheiro|Should|Story Telling
+|RF044|A aplicação ao final do trajeto traçado tem que perguntar a avaliação de 0 a 5 estrelas ao usuário sobre a viagem.|Must|Story Telling
+|RF045|A aplicação ao final do trajeto traçado tem que perguntar a avaliação de 0 a 5 estrelas ao motorista sobre o passageiro.|Must|Story Telling
+|RF046|O usuário tem que ser capaz de avaliar o motorista.|Must|Story Telling
+|RF047|O motorista tem que ser capaz de avaliar o usuário.|Must|Story Telling
+|RF048|A aplicação tem que fazer a média das avaliações gerais e salvar no perfil do usuário.|Must|Story Telling
+|RF049|A aplicação tem que fazer a média das avaliações gerais e salvar no perfil do motorista.|Must|Story Telling
+|RF050|O usuário tem que solicitar mudanças no perfil dele.|Should|Story Telling
+|RF051|O motorista tem que ser capaz de mudar suas configurações de perfil.|Should|Story Telling
+|RF052|O motorista e o usuário tem que conseguir fazer as solicitações de mudanças de configurações gerais do app.|Must|Story Telling
+|RF053|O usuário e o motorista tem que solicitar histórico de viagens.|Must|Story Telling
+|RF054|A aplicação tem que conseguir guardar o histórico de viagens.|Must|Story Telling
+|RF056|O motorista tem ser capaz de colocar seu plano de carreira dentro do app.|Should|Story Telling
+|RF057|A aplicação tem que ser capaz de calcular o plano de carreira do motorista a cada corrida.|Should|Story Telling
+|RF058|O usuário tem que se capaz de adicionar mais formas de pagamento.|Must|Story Telling
+|RF059|A aplicação tem que solicitar ao usuário caso queira para se tornar um motorista uber.|Must|Story Telling
+|RF060|A aplicação tem que dar ao usuário a opção de resgatar cupom de desconto para outras corridas .|Should|Story Telling
+|RF061|A aplicação tem que ser capaz de ver se o cupom está válido e se pode utilizá-lo para corridas.|Must|Story Telling
+|RF062|A aplicação tem que fazer a solicitação dos dados do motorista para cadastro na uber.|Must|Story Telling
+|RF063|A aplicação tem que validar as informações do motorista para ver se ele tá apto ou não a participar da empresa.|Must|Story Telling
+|RF064|O futuro motorista ou não tem que saber o feedback da sua requisição para motorista.|Should|Story Telling
+
+**Requisitos retirado da reunião gravada.**
+
+**Disponível em :
+Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
+ **Senha:**requisitos
+
+|**Código**|**Requisitos Gerais**|**Prioridade**|**Rastro (min:seg)**
+|------------ ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ ---------------- ----------------------
+|RF065|É necessário que a localização do smartphone esteja ligada para fazer uso da funcionalidade principal do aplicativo.|Must|00:05
+|RF066|Ao abrir o aplicativo, a tela inicial deve ser o mapa mostrando onde o cliente está localizado e os carros da Uber disponíveis ao seu redor.|Should|00:05
+|RF067|O aplicativo deve manter um histórico de destinos, para sugerir diretamente destinos que o cliente costuma ir.|Must|00:07
+|RF068|Na tela inicial, deve haver um campo para escrever o destino para qual o cliente deseja se deslocar.|Should|00:07
+|RF069|Ao selecionar um destino deve ser mostrado ao cliente os tipos de carros disponíveis, o valor da corrida para o carro padrão e o método de pagamento que o cliente está utilizando, além do botão de confirmar viagem.|Should|01:38
+|RF070|Os diferentes carros disponíveis devem ser UberX, UberSelect, UberBlack e UberBag.|Should|02:12
+|RF071|O aplicativo deve mostrar mensagens exibindo a flutuação dos preços, conforme o horário e o número de carros disponíveis ao redor.|Could|01:42
+|RF072|Ao selecionar um tipo de carro deve ser exibido uma breve descrição de qual seu diferencial.|Could|02:00
+|RF073|Ao selecionar um tipo de carro deve ser exibido o valor da viagem e o tempo para chegar ao destino.|Must|01:40
+|RF074|Ao selecionar um tipo de carro deve ser verificada a disponibilidade deste nas redondezas, caso nenhum seja encontrado, não é possível confirmar a viagem.|Must|01:53
+|RF075|Ao realizar um swipe para cima na tela inicial o cliente deverá ser levado a uma tela de mensagens, contendo avisos e dicas da Uber.|Should|00:17
+|RF076|O menu “Viagens com desconto” deve conter o código promocional do usuário para que ele compartilhe com novos clientes, gerando desconto para ambos.|Could|01:17
+
+|**Código**|**Requisitos Menu Lateral**|**Prioridade**|**Rastro**
+|------------ ---------------------------------------------------------------------------------------------------------------------- ---------------- ------------
+|RF077|Ao clicar nas três barras na parte de cima do mapa, o menu lateral deve abrir.|Must|00:28
+|RF078|O menu lateral deve conter, o nome do cliente, sua média de avaliações e versão do aplicativo|Should|00:31
+|RF079|O menu lateral deve conter os botões “Suas viagens”, “Ajuda”, “Pagamento”, “Viagens com desconto” e “Configurações”.|Should|00:31
+|RF080|O menu lateral deve conter propagandas de outros serviços Uber, como o UberEats e o UberDriver|Could|00:31
+
+|**Código**|**Requisitos Menu “Suas Viagens”**|**Prioridade**|**Rastro**
+|------------ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ---------------- ------------
+|RF081|A aba “Suas viagens” deve conter um histórico de viagens feitas, exibindo o trajeto, o horário da realização da viagem, o carro usado e o valor pago.|Should|00:40
+|RF082|Ao clicar em uma viagem feita o usuário deve ser deslocado a uma aba de detalhes da viagem, exibindo o exibindo o trajeto, o horário da realização da viagem, o carro usado, valor pago, nome do motorista, a avaliação que o cliente deu a ele e o endereço completo do local inicial e destino.|Should|00:44
+|RF083|“Detalhes da viagem” deve conter uma aba de “Ajuda” e outra de “Recibo”.|Must|00:44
+|RF084|A aba de ajuda contida em “Detalhes da viagem” deve apresentar as seguintes opções, “Eu me envolvi em um acidente”, “Revisão de valores ou taxas”, “Itens perdidos”, “Opiniões sobre o motorista”, “Opiniões sobre o veículo” e “Tive outro problema”.|Should|00:46
+|RF085|A aba Recibo contida em “Detalhes da Viagem” deve apresentar as seguintes informações, “Preço da viagem”, “Subtotal”, “Regulação Distrital”, “Pedágios, cobranças extras e taxas”, “Total” e qual foi o método de pagamento utilizado.|Should|00:48
+
+|**Código**|**Requisitos Menu “Pagamentos”**|**Prioridade**|**Rastro**
+|------------ ----------------------------------------------------------------------------------------------------------------------- ---------------- ------------
+|RF086|O menu “Pagamento” deve conter as formas de pagamento armazenadas e uma opção para adicionar nova forma de pagamento.|Must|01:00
+|RF087|O menu “Pagamento” deve conter perfis de usuário e a opção de adicionar um novo perfil de usuário.|Could|01:01
+|RF088|O menu “Pagamento” deve conter uma opção de recompensas dando dicas de promoções da Uber com parceiras.|Could|01:05
+|RF089|O menu “Pagamento” deve conter uma opção para que o usuário insira um código promocional.|Should|01:10
+
+|**Código**|**Requisitos Menu “Configurações”**|**Prioridade**|**Rastro**
+|------------ ------------------------------------------------------------------------------------------------- ---------------- ------------
+|RF090|O menu “Configurações” deve conter as seguintes informações: Nome do usuário, celular e e-mail.|Could|01:27
+|RF091|O menu “Configurações” deve conter uma opção para gerenciar contatos de confiança.|Should|01:27
+|RF092|O menu “Configurações” deve conter uma opção para configurar perfil familiar.|Could|01:27
+|RF093|O menu “Configurações” deve conter uma opção para gerenciar privacidade.|Could|01:27
+|RF094|O menu “Configurações” deve conter um botão para se deslogar do aplicativo.|Must|01:27
+
+
