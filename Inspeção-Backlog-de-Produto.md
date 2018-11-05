@@ -3,10 +3,10 @@
 |Data| Versão| Descrição| Autor |
 |--- | ---   | ---      | ---   |
 | 05/11/2018 | 1.0 | Criado o documento de Inspeção de Backlog de Produto | João Lucas e João Pedro |
+| 05/11/2018 | 1.1 | Correção Ortográfica | João Lucas e João Pedro |
 
 ## 1. Introdução
 Este documento tem a finalidade de fazer a verificação das histórias de usuário feitos pelo grupo, utilizando a técnica de inspeção, que é uma das técnicas utilizadas na verificação de requisitos.
-
 
 ## 2. Objetivos
 Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefatos produzidos pelo grupo e priorizar quais artefatos refatorar com base nos resultados obtidos.
@@ -23,23 +23,23 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 **2** - A história está em um único padrão de escrita?
 
-**3** - A história apresenta épicos?
+**3** - A história apresenta épico?
 
 **4** - A história apresenta features?
 
-**5** - A história possui um ID de especificações enumerada em ordem crescente?
+**5** - A história possui um ID de especificação enumerada em ordem crescente?
 
 **6** - A história é pontuada de acordo com a sequência de Fibonacci?
 
 **7** - A história é priorizada pelo modelo MoSCoW?
 
-**8** - A descrição dos temas e épicos da história são coerentes? 
+**8** - A descrição do tema e épico da história são coerentes? 
 
 **9** - A Sprint dessa história está pontuado?
 
 **10** - A história especifica ao menos 1 critério de aceitação?
 
-**11** - A histórias identifica o usuário principal?
+**11** - A história identifica o usuário principal?
 
 **12** - A história apresenta um ou mais links dos seus respectivos rastreamentos?
 
