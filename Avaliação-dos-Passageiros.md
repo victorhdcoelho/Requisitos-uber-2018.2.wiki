@@ -1,7 +1,7 @@
 # Cenário 006 - Avaliação dos Passageiros
 
 ### Objetivo:
-* [Avaliar](Léxico-Avaliar) o motorista
+* [Avaliar]((léxico)-Avaliar) o motorista
 
 ### Contexto: 
 
