@@ -18,9 +18,11 @@
 
 **5** - As labels de cumprimento dos NFR Softgoal e Operationalizing Softgoal foram feitas?
 
-**6** - O modelo contém Claim Softgoal ?
+**6** - O modelo contém Claim Softgoal?
 
 **7** - Há separação no uso de contribuições OR e AND  e contruibuições make, help, hurt e break?
+
+## Tabela de Avaliação
 
 | NFRs | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | ---- | - | - | - | - | - | - | - |
