@@ -70,13 +70,13 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 |RF035|A aplicação tem que notificar o motorista caso a opção seja cartão ou conta PayPal.| &#10003;| 
 |RF036|A aplicação tem que solicitar o motorista para a corrida especificada.| &#10003; | 
 |RF037|A aplicação tem que notificar os motoristas próximos da corrida solicitada.| &#10003; | 
-|RF038|A aplicação tem que solicitar para os motoristas que confirmem a corrida ou não.| &#10003; | 
+|RF038|A aplicação tem que solicitar para os motoristas que confirmem a corrida ou não.| &#10003; | |&#10003;| &#10003; |
 |RF039|A aplicação tem que pegar as informações do motorista que está aceitou a corrida e mostrar ao usuário.|  | 
-|RF040|O usuário tem que se capaz de solicitar o cancelamento da corrida.| &#10003;| 
-|RF041|O motorista tem que se capaz de solicitar o cancelamento da corrida.| &#10003;| 
-|RF042|A aplicação tem que processar o cancelamento e passar ao usuário ou ao motorista.| &#10003;| 
-|RF041|O usuário tem que ser capaz de dar justificativa para que o dinheiro da corrida seja devolvido.| &#10003;| 
-|RF042|A aplicação tem que solicitar ao usuário que ele dê uma justificativa para o cancelamento| &#10003;| 
+|RF040|O usuário tem que se capaz de solicitar o cancelamento da corrida.| &#10003;| |&#10003;| &#10003; |
+|RF041|O motorista tem que se capaz de solicitar o cancelamento da corrida.| &#10003;| |&#10003;| &#10003; |
+|RF042|A aplicação tem que processar o cancelamento e passar ao usuário ou ao motorista.| &#10003;| |&#10003;| &#10003; |
+|RF041|O usuário tem que ser capaz de dar justificativa para que o dinheiro da corrida seja devolvido.| &#10003;| |&#10003;| &#10003; |
+|RF042|A aplicação tem que solicitar ao usuário que ele dê uma justificativa para o cancelamento| &#10003;| |&#10003;| &#10003; |
 |RF043|A aplicação tem que validar se o motivo do cancelamento é valido ou não para devolver ou não o dinheiro| &#10003; | 
 |RF044|A aplicação ao final do trajeto traçado tem que perguntar a avaliação de 0 a 5 estrelas ao usuário sobre a viagem.| &#10003;| 
 |RF045|A aplicação ao final do trajeto traçado tem que perguntar a avaliação de 0 a 5 estrelas ao motorista sobre o passageiro.| &#10003;| 
@@ -87,27 +87,27 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 |RF050|O usuário tem que solicitar mudanças no perfil dele.| &#10003; | 
 |RF051|O motorista tem que ser capaz de mudar suas configurações de perfil.| &#10003; | 
 |RF052|O motorista e o usuário tem que conseguir fazer as solicitações de mudanças de configurações gerais do app.| &#10003; | 
-|RF053|O usuário e o motorista tem que solicitar histórico de viagens.| | 
-|RF054|A aplicação tem que conseguir guardar o histórico de viagens.| | 
-|RF056|O motorista tem ser capaz de colocar seu plano de carreira dentro do app.|  | 
-|RF057|A aplicação tem que ser capaz de calcular o plano de carreira do motorista a cada corrida.|  | 
-|RF058|O usuário tem que se capaz de adicionar mais formas de pagamento.| | 
-|RF059|A aplicação tem que solicitar ao usuário caso queira para se tornar um motorista uber.| | 
-|RF060|A aplicação tem que dar ao usuário a opção de resgatar cupom de desconto para outras corridas .|  | 
-|RF061|A aplicação tem que ser capaz de ver se o cupom está válido e se pode utilizá-lo para corridas.| | 
-|RF062|A aplicação tem que fazer a solicitação dos dados do motorista para cadastro na uber.| | 
-|RF063|A aplicação tem que validar as informações do motorista para ver se ele tá apto ou não a participar da empresa.| | 
-|RF064|O futuro motorista ou não tem que saber o feedback da sua requisição para motorista.|  | 
-|RF065|É necessário que a localização do smartphone esteja ligada para fazer uso da funcionalidade principal do aplicativo.| |&#10003;
+|RF053|O usuário e o motorista tem que solicitar histórico de viagens.| | |&#10003;| &#10003; |
+|RF054|A aplicação tem que conseguir guardar o histórico de viagens.| | |&#10003;| &#10003; |
+|RF056|O motorista tem ser capaz de colocar seu plano de carreira dentro do app.|  | |&#10003;| &#10003; |
+|RF057|A aplicação tem que ser capaz de calcular o plano de carreira do motorista a cada corrida.|  | |&#10003;| &#10003; |
+|RF058|O usuário tem que se capaz de adicionar mais formas de pagamento.| &#10003; | |&#10003;| &#10003; |
+|RF059|A aplicação tem que solicitar ao usuário caso queira para se tornar um motorista uber.| &#10003; | 
+|RF060|A aplicação tem que dar ao usuário a opção de resgatar cupom de desconto para outras corridas .| &#10003; | 
+|RF061|A aplicação tem que ser capaz de ver se o cupom está válido e se pode utilizá-lo para corridas.| &#10003; | 
+|RF062|A aplicação tem que fazer a solicitação dos dados do motorista para cadastro na uber.| &#10003; | 
+|RF063|A aplicação tem que validar as informações do motorista para ver se ele tá apto ou não a participar da empresa.| &#10003; | 
+|RF064|O futuro motorista ou não tem que saber o feedback da sua requisição para motorista.| &#10003; | 
+|RF065|É necessário que a localização do smartphone esteja ligada para fazer uso da funcionalidade principal do aplicativo.| &#10003; |
 |RF066|Ao abrir o aplicativo, a tela inicial deve ser o mapa mostrando onde o cliente está localizado e os carros da Uber disponíveis ao seu redor.|  |&#10003;
-|RF067|O aplicativo deve manter um histórico de destinos, para sugerir diretamente destinos que o cliente costuma ir.| |
-|RF068|Na tela inicial, deve haver um campo para escrever o destino para qual o cliente deseja se deslocar.|  |
-|RF069|Ao selecionar um destino deve ser mostrado ao cliente os tipos de carros disponíveis, o valor da corrida para o carro padrão e o método de pagamento que o cliente está utilizando, além do botão de confirmar viagem.|  |
-|RF070|Os diferentes carros disponíveis devem ser UberX, UberSelect, UberBlack e UberBag.|  |
-|RF071|O aplicativo deve mostrar mensagens exibindo a flutuação dos preços, conforme o horário e o número de carros disponíveis ao redor.| |
-|RF072|Ao selecionar um tipo de carro deve ser exibido uma breve descrição de qual seu diferencial.| |
-|RF073|Ao selecionar um tipo de carro deve ser exibido o valor da viagem e o tempo para chegar ao destino.| |
-|RF074|Ao selecionar um tipo de carro deve ser verificada a disponibilidade deste nas redondezas, caso nenhum seja encontrado, não é possível confirmar a viagem.| |
+|RF067|O aplicativo deve manter um histórico de destinos, para sugerir diretamente destinos que o cliente costuma ir.| ||&#10003;| &#10003; |
+|RF068|Na tela inicial, deve haver um campo para escrever o destino para qual o cliente deseja se deslocar.|  ||&#10003;| &#10003; |
+|RF069|Ao selecionar um destino deve ser mostrado ao cliente os tipos de carros disponíveis, o valor da corrida para o carro padrão e o método de pagamento que o cliente está utilizando, além do botão de confirmar viagem.|  ||&#10003;| &#10003; |
+|RF070|Os diferentes carros disponíveis devem ser UberX, UberSelect, UberBlack e UberBag.|  | |&#10003;| &#10003; |
+|RF071|O aplicativo deve mostrar mensagens exibindo a flutuação dos preços, conforme o horário e o número de carros disponíveis ao redor.| ||&#10003;| &#10003; |
+|RF072|Ao selecionar um tipo de carro deve ser exibido uma breve descrição de qual seu diferencial.| ||&#10003;| &#10003; |
+|RF073|Ao selecionar um tipo de carro deve ser exibido o valor da viagem e o tempo para chegar ao destino.| ||&#10003;| &#10003; |
+|RF074|Ao selecionar um tipo de carro deve ser verificada a disponibilidade deste nas redondezas, caso nenhum seja encontrado, não é possível confirmar a viagem.| ||&#10003;| &#10003; |
 |RF075|Ao realizar um swipe para cima na tela inicial o cliente deverá ser levado a uma tela de mensagens, contendo avisos e dicas da Uber.| &#10003; |
 |RF076|O menu “Viagens com desconto” deve conter o código promocional do usuário para que ele compartilhe com novos clientes, gerando desconto para ambos.| &#10003; |
 |RF077|Ao clicar nas três barras na parte de cima do mapa, o menu lateral deve abrir.| &#10003; |
@@ -174,8 +174,8 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 |RF138|Deve ser possível fazer um elogio ao motorista| |&#10003;|
 |RF139|Deve ser possível dar uma gorjeta ao motorista| |&#10003;|
 |RF140|Deve haver um menu lateral com as demais informações do aplicativo| |&#10003;|
-|RF141|Deve ser possível ver a média das avaliações no menu lateral| |&#10003;|
-|RF142|Deve aparecer a foto de perfil no menu lateral| |&#10003;|
+|RF141|Deve ser possível ver a média das avaliações no menu lateral| &#10003;| | &#10003; |
+|RF142|Deve aparecer a foto de perfil no menu lateral|&#10003;|| &#10003; |
 |RF143|Deve haver uma mensagem incentivando o cliente a se tornar um motorista de uber| |&#10003;|
 |RF144|Deve haver titulos direcionando para o historico de viagens, para o guia de ajuda, para a configuração das formas de pagamento, para o guia de viagens com desconto e para as configurações em geral| |&#10003;|
 |RF145|Deve haver um título direcionando para uma propaganda do uber eats| |&#10003;|
@@ -195,8 +195,8 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 |RF159|Deve ser possível compartilhar o código promocional do usuário diretamente com o what’s app| |&#10003;|
 |RF160|Deve ser possível editar o perfil de usuário| |&#10003;|
 |RF161|Deve ser possível salvar localizações específicas para facilitar seu acesso|  |&#10003;|
-|RF162|Deve ser possível adicionar contatos de segurança, para que estes acompanhem suas viagens com a Uber|  |&#10003;|
-|RF163|Deve ser possível configurar o perfil familiar| |&#10003;|
+|RF162|Deve ser possível adicionar contatos de segurança, para que estes acompanhem suas viagens com a Uber| &#10003;|| &#10003; |
+|RF163|Deve ser possível configurar o perfil familiar|&#10003;|
 |RF164|Deve ser possível configurar a privacidade das informações compartilhadas com a Uber|  |&#10003;|
 |RF165|Deve ser possível realizar o logout da aplicação| |&#10003;|
 |RF166|Deve ser possível permitir ou não o compartilhamento da localização com a Uber|  |&#10003;|
@@ -238,7 +238,6 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 * **US10:**
 
 * Não apresenta features
-* 
 
 ### 7.3 Qualidade Alta
 
