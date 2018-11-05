@@ -103,6 +103,6 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 
 ## 8. Conclusões
-<p>Os resultados obtidos com a inspeção foram de que 6 modelos tem qualidade baixa, 1 tem qualidade média e 2 tem qualidade alta.</p> 
-<p>O maior defeito geral nos modelos foi a falta de Claim Softgoal. Os modelos com qualidade baixa estão em completo desacordo com a notação ou estão demasiadamente simplificados. A refatoração destes começará em breve.</p>
+<p>Os resultados obtidos com a inspeção foram de que 3 modelos tem qualidade baixa, 3 tem qualidade média e 4 tem qualidade alta.</p> 
+<p>O maior defeito geral dos SRs foi a falta de dependência externa. Os modelos com qualidade baixa estão confusos e em desacordo com a notação. A refatoração destes começará em breve.</p>
 <p>A inspeção se mostrou extremamente útil apontando as inconsistências dos modelos feitos pelo grupo, ajudando a encontrar defeitos não tão visíveis e a priorizar quais modelos devem ser refatorados.</p>
