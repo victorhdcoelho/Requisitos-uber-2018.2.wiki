@@ -7,7 +7,7 @@
 
 * Após concluída a viagem
 * Em qualquer localização
-* Motorista está apto a [avaliar o passageiro](Avaliação-do-Motorista)
+* Motorista está apto a [avaliar o passageiro](Avaliação-do-Passageiro)
 
 ### Atores: 
 * [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
@@ -16,10 +16,10 @@
 * Smartphone, aplicativo da Uber, conexão com internet
 
 ### Episódios: 
-* Passageiro chega ao seu destino
+* [Passageiro]((Léxico)-Passageiro) chega ao seu destino
 * Viagem finalizada
-* Passageiro abre o aplicativo
-* Passageiro avalia o motorista
+* [Passageiro]((Léxico)-Passageiro) abre o aplicativo
+* [Passageiro]((Léxico)-Passageiro) [avalia o motorista](Avaliação-do-Motorista)
 * Média das avaliações do motorista é recalculada (pós-condição)
 
 ### Restrições:
