@@ -1,7 +1,7 @@
 # Itens perdidos
 
 ### Classificação
-* Estado
+* Objeto
 
 ### Noção
 * Objetos deixados no carro pelo passageiro durante uma viagem
