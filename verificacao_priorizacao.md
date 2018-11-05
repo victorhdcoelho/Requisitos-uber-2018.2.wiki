@@ -242,6 +242,7 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 * Passou em todos os critérios e foi utilizado como base para a parte de modelagem de requisitos;
 
 ## 8. Conclusões
-<p>Os resultados obtidos com a inspeção foram de que 6 modelos tem qualidade baixa, 1 tem qualidade média e 2 tem qualidade alta.</p> 
-<p>O maior defeito geral nos modelos foi a falta de Claim Softgoal. Os modelos com qualidade baixa estão em completo desacordo com a notação ou estão demasiadamente simplificados. A refatoração destes começará em breve.</p>
-<p>A inspeção se mostrou extremamente útil apontando as inconsistências dos modelos feitos pelo grupo, ajudando a encontrar defeitos não tão visíveis e a priorizar quais modelos devem ser refatorados.</p>
+	A maioria dos requisitos tem a rastreabilidade e estão bem escritos. Porém ainda tem que melhorar as justificativas do por que daquele requisito.
+	Outra verificação que foi vista é a parte de alguns requisitos que tem que ser reavaliados e agrupados em um único requisito.
+	Os requisitos com baixa qualidade foram feitos com o Brain Storm. E isso se dá graças a abstração das ideias levantadas que por não apresentarem um prioridade alta não foram bem descritas e explicadas nessa parte.
+		 	 
