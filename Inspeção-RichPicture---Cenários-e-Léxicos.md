@@ -5,9 +5,9 @@
 | 05/11/2018 | 1.0 | Adicionando metodologia | João Vítor e Luciano |
 
 ## 1. Planejamento
-O grupo se organizou e planejou realizar a análise dos artefatos já produzidos da seguinte forma:
-a- separação do grupo em duplas;
-b- cada dupla fica responsável por 2 tipos de artefatos, escolhendo a forma que desejar de análise.
+O grupo se organizou e planejou realizar a análise dos artefatos já produzidos da seguinte forma:<br>
+**a** -  separação do grupo em duplas;<br>
+**b** -  cada dupla fica responsável por 2 tipos de artefatos, escolhendo a forma que desejar de análise.
 
 ## 2. Visão Geral
 Foram feitas as divisões por tema e os resultados foram os seguintes:
