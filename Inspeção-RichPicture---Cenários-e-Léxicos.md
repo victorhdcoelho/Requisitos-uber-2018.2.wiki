@@ -115,7 +115,7 @@ HORAN, Pat.Using Rich Pictures in Information System Teaching. Disponível em: <
 * Motivo: Todos estão classificados com seus devidos tipos.
 
 **2** - Os léxicos possuem títulos de acordo com seu tipo ?
-* Não atende: L08, L17, L18, L19, L23, L42
+* Não atende: L23, L42
 * Motivo: Seu título não corresponde ao seu tipo.
 
 **3** - Cada léxico possui uma noção e um impacto ?
