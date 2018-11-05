@@ -138,15 +138,16 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 
 |ID| Requisito| Prioridade| Rastro|
 |-----|---| ---| ---|
-|RF110|O aplicativo tem que apresentar o sistema de GPS e Mapa para sua localização e a do usuário quando solicitado|Must|Instrospecção|
-|RF111|O aplicativo tem que apresentar várias formas de pagamento de modo que seja de fácil execução e desempenho rápido|Must|Instrospecção|
-|RF112|Os requisitos minímos do carro do Motorista UBER padrão deve ter 5 assentos, 4 portas e ar condicionado|Must|Instrospecção|
-|RF113|O aplicativo deve ter um bom chat de conversas rápidas entre o passageiro e o motorista apenas para se comunicarem caso tenha algum problema|Must|Instrospecção|
-|RF114|O aplicativo deve oferecer um sistema de auxílio ao motorista e tutorias a utilização do programa|Should|Instrospecção|
-|RF115|O aplicativo poderia aceitar outras formas de pagamento além de dinheiro e cartões de débito/crédito|Should|Instrospecção|
-|RF116|A empresa UBER poderia compensar os motoristas dedicados e exemplares com premiações e assim incentivar outros motoristas|Should|Instrospecção|
-|RF117|O aplicativo poderia apresentar o histórico de transações do Motorista a empresa UBER em meses e anos|Want|Instrospecção|
-|RF118|Os métodos para avaliação da Premiação seria pelo Ranking de corridas, avalição e tempo trabalhado (anos)|Want|Instrospecção|
-|RF119|A UBER poderia trabalhar com outras formas de transporte rápido como ônibus e motos|Want|Instrospecção|
-|RF120|Poderia informar para o motorista qual a forma de pagamento do usuário antes da corrida|Should|Instrospecção|
+|RF111|O aplicativo tem que apresentar o sistema de GPS e Mapa para sua localização e a do usuário quando solicitado|Must|Instrospecção|
+|RF112|O aplicativo tem que apresentar várias formas de pagamento de modo que seja de fácil execução e desempenho rápido|Must|Instrospecção|
+|RF113|Os requisitos minímos do carro do Motorista UBER padrão deve ter 5 assentos, 4 portas e ar condicionado|Must|Instrospecção|
+|RF114|O aplicativo deve ter um bom chat de conversas rápidas entre o passageiro e o motorista apenas para se comunicarem caso tenha algum problema|Must|Instrospecção|
+|RF115|O aplicativo deve oferecer um sistema de auxílio ao motorista e tutorias a utilização do programa|Should|Instrospecção|
+|RF116|O aplicativo poderia aceitar outras formas de pagamento além de dinheiro e cartões de débito/crédito|Should|Instrospecção|
+|RF117|A empresa UBER poderia compensar os motoristas dedicados e exemplares com premiações e assim incentivar outros motoristas|Should|Instrospecção|
+|RF118|O aplicativo poderia apresentar o histórico de transações do Motorista a empresa UBER em meses e anos|Want|Instrospecção|
+|RF119|Os métodos para avaliação da Premiação seria pelo Ranking de corridas, avalição e tempo trabalhado (anos)|Want|Instrospecção|
+|RF120|A UBER poderia trabalhar com outras formas de transporte rápido como ônibus e motos|Want|Instrospecção|
+|RF121|Poderia informar para o motorista qual a forma de pagamento do usuário antes da corrida|Should|Instrospecção|
+
 
