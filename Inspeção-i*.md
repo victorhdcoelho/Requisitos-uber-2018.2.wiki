@@ -12,7 +12,7 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 <p>Os membros Renan Schadt e Rômulo Souza responderam as 9 perguntas para os 10 i* feitos pelo grupo, após cada um responder as perguntas individualmente, os dois compararam suas respostas, geraram uma única tabela e uma análise escrita com o que há de errado em cada um dos i*.</p>
 <p>Com base na tabela e no número de critérios não cumpridos, os i* foram divididos em qualidades alta, média e baixa, sendo que os i* de qualidade baixa são os que precisam de refatoração urgente.</p>
 
-## Perguntas
+## 4. Perguntas
 
 **1** - O centro do modelo é uma meta?
 
@@ -40,8 +40,79 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 | SD-Cancelamento de Viagem | &#10003; |  &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | - | &#10003; |
 | SR-Cancelamento de Viagem | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; |  | - |
 | SR-Avaliação do Passageiro | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; |  | - |
-| SR-Escolher Carro | &#10003; | &#10003; | &#10003; |  | &#10003; | &#10003; | &#10003; | &#10003; | - |
+| SR-Escolher Carro | &#10003; | &#10003; | &#10003; |  | &#10003; | &#10003; |  | &#10003; | - |
 | SD-Motorista |  | &#10003; |  |  | &#10003; | &#10003; | &#10003; | - |  |
 | SR-Motorista | &#10003; |  | &#10003; |  | &#10003; |  |  |  | - |
 | SD-Realizar Pagamento |  | &#10003; | &#10003; | &#10003; |  |  | &#10003; | - | &#10003; |
-| SR-Realizar Pagamento | &#10003; | &#10003; | &#10003; |  |  | &#10003; | &#10003; |  | - |
+| SR-Realizar Pagamento | &#10003; | &#10003; | &#10003; |  | &#10003; | &#10003; | &#10003; |  | - |
+
+## 6. Qualidade do Modelo
+
+### 6.1 Critérios de qualidade: 
+
+* Reprovação em no máximo um critério - **Qualidade Alta**
+* Reprovação em 2 ou 3 critérios - **Qualidade Média**
+* Reprovação em mais de 3 critérios - **Qualidade Baixa**
+
+## 7. Análise dos Modelos
+
+### 7.1 Qualidade Baixa
+
+* **SR-Solicitar Viagem:**
+   * O modelo está confuso
+   * As setas não estão direcionadas corretamente
+   * Metas não descritas na maneira apropriada
+   * Existem poucos recursos
+
+* **SD-Passageiro faz Reclamação:**
+   * Não foi detectado nenhum defeito de modelagem, com base no questionário aplicado
+
+* **SD-Cancelamento de Viagem:**
+   * Não foi detectado nenhum defeito de modelagem, com base no questionário aplicado
+
+* **SR-Cancelamento de Viagem:**
+   * Não possui dependência externa
+
+* **SR-Avaliação do Passageiro:**
+   * Não possui dependência externa
+
+* **SR-Escolha de Carro:**
+   * Uso incorreto de ANDs
+
+* **SD-Motorista:**
+   * Tarefas não estão descritas na maneira correta
+
+* **SR-Motorista:**
+   * Não possui dependência externa
+   * Há metas utilizadas de forma incorreta
+   * As setas não estão direcionadas corretamente
+   * Existem poucos recursos
+
+* **SD-Realizar Pagamento:**
+   * Não possui metas
+
+* **SR-Realizar Pagamento:**
+   * Não possui recursos
+   * Não possui dependência externa
+
+* **
+
+### 7.2 Qualidade Média
+
+* **Facilidade de Uso:**
+
+   * As labels de cumprimento abrangem apenas funcionalidades
+   * Não são descritos os impactos para todas as contribuições
+
+### 7.3 Qualidade Alta
+
+* **Usabilidade:**
+   * Não faz uso de Claim Softgoal
+
+* **Privacidade:**
+   * Não faz uso de Claim Softgoal
+
+## 8. Conclusões
+<p>Os resultados obtidos com a inspeção foram de que 6 modelos tem qualidade baixa, 1 tem qualidade média e 2 tem qualidade alta.</p> 
+<p>O maior defeito geral nos modelos foi a falta de Claim Softgoal. Os modelos com qualidade baixa estão em completo desacordo com a notação ou estão demasiadamente simplificados. A refatoração destes começará em breve.</p>
+<p>A inspeção se mostrou extremamente útil apontando as inconsistências dos modelos feitos pelo grupo, ajudando a encontrar defeitos não tão visíveis e a priorizar quais modelos devem ser refatorados.</p>
