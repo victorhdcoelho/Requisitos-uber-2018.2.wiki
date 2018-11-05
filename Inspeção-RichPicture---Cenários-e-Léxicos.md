@@ -130,10 +130,12 @@ Referências bibliográficas do checklist
 As questões de cenários e léxicos foram adaptadas dos slides apresentados pelos professores em sala de aula, de forma que todos os artefatos devem ter as características que os definem.
 
 ## 6. Correção
+#### Luciano:
 * Correção cenário 006 - Adição de links.
 * Correção cenário 007 - Adição de links.
 * Correção cenário 008 - Adição de links.
 * Correção cenário 009 - Adição de links.
+#### João Vitor:
 * Correção cenário 021 - Alteração do termo “pode cadastrar” por “se cadastra” no primeiro episódio
 * Correção cenário 022 - Episódio 2 fora do padrão
 * Correção cenário 025 - Exceções fora do padrão
