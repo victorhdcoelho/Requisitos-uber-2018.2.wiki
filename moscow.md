@@ -102,15 +102,15 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF084|A aba de ajuda contida em “Detalhes da viagem” deve apresentar as seguintes opções, “Eu me envolvi em um acidente”, “Revisão de valores ou taxas”, “Itens perdidos”, “Opiniões sobre o motorista”, “Opiniões sobre o veículo” e “Tive outro problema”.|Should|00:46
 |RF085|A aba Recibo contida em “Detalhes da Viagem” deve apresentar as seguintes informações, “Preço da viagem”, “Subtotal”, “Regulação Distrital”, “Pedágios, cobranças extras e taxas”, “Total” e qual foi o método de pagamento utilizado.|Should|00:48
 
-|**Código**|**Requisitos Menu “Pagamentos”**|**Prioridade**|**Rastro**
-|------------ ----------------------------------------------------------------------------------------------------------------------- ---------------- ------------
+|**Código**|**Requisitos Menu “Pagamentos”**|**Prioridade**|**Rastro**|
+|------------|-----------------------------------------------------------------------------------------------------------------------|----------------|------------|
 |RF086|O menu “Pagamento” deve conter as formas de pagamento armazenadas e uma opção para adicionar nova forma de pagamento.|Must|01:00
 |RF087|O menu “Pagamento” deve conter perfis de usuário e a opção de adicionar um novo perfil de usuário.|Could|01:01
 |RF088|O menu “Pagamento” deve conter uma opção de recompensas dando dicas de promoções da Uber com parceiras.|Could|01:05
 |RF089|O menu “Pagamento” deve conter uma opção para que o usuário insira um código promocional.|Should|01:10
 
-|**Código**|**Requisitos Menu “Configurações”**|**Prioridade**|**Rastro**
-|------------ ------------------------------------------------------------------------------------------------- ---------------- ------------
+|**Código**|**Requisitos Menu “Configurações”**|**Prioridade**|**Rastro**|
+|------------|-------------------------------------------------------------------------------------------------|----------------|------------|
 |RF090|O menu “Configurações” deve conter as seguintes informações: Nome do usuário, celular e e-mail.|Could|01:27
 |RF091|O menu “Configurações” deve conter uma opção para gerenciar contatos de confiança.|Should|01:27
 |RF092|O menu “Configurações” deve conter uma opção para configurar perfil familiar.|Could|01:27
