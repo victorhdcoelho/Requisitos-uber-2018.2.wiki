@@ -4,6 +4,8 @@
 |--- | ---   | ---      | ---   |
 | 04/11/2018 | 1.0 | Adicionando perguntas | Renan Schadt e Rômulo Souza |
 | 04/11/2018 | 1.1 | Adicionando tabelas com respostas | Renan Schadt e Rômulo Souza |
+| 04/11/2018 | 1.2 | Adicionando tópico de metodologia | Renan Schadt e Rômulo Souza |
+| 04/11/2018 | 1.3 | Adicionando análise final | Renan Schadt e Rômulo Souza |
 
 
 ## 1. Introdução
