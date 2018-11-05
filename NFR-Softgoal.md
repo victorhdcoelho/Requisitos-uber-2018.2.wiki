@@ -1,12 +1,13 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|17/10/2018|1.0|Adição dos Softgoal referente a Cancelamento | Renan Schadt |
-|17/10/2018|1.1|Adição dos Softgoal referente a Usuário | João Vítor |
-|17/10/2018|1.2|Adição dos Softgoal referente a Motorista | João Lucas |
+|17/10/2018|1.0|Adição dos Softgoal referente ao Cancelamento | Renan Schadt |
+|17/10/2018|1.1|Adição dos Softgoal referente ao Usuário | João Vítor |
+|17/10/2018|1.2|Adição dos Softgoal referente ao Motorista | João Lucas |
 |17/10/2018|1.3|Adição dos Softgoal referente a Pagamentos | Luciano Santos |
-|17/10/2018|1.4|Adição dos Softgoal referente a Usabilidade | Rômulo Souza |
+|17/10/2018|1.4|Adição dos Softgoal referente à Usabilidade | Rômulo Souza |
 |29/10/2018|1.5|Adição dos Softgoal referente a Pagamentos versão 2 | Luciano Santos |
-|29/10/2018|1.6|Adição dos Softgoal referente a Manutenção dos Aplicativos | João Lucas |
+|29/10/2018|1.6|Adição dos Softgoal referente à Manutenção dos Aplicativos | João Lucas |
+|04/11/2018|1.7|Correção do Softgoal referente à Usabilidade | Rômulo Souza |
 
 ***
 ## Pagamento versão 1.0
@@ -19,7 +20,11 @@
 
 ## Usabilidade
 
-![Imgur](https://i.imgur.com/9uDLLU4.png)
+![NFR02](https://i.imgur.com/uRJn4Vz.png)
+
+---
+
+![NFR02](https://i.imgur.com/nuL3Jr9.png)
 
 ## Cancelamento de Viagem
 
