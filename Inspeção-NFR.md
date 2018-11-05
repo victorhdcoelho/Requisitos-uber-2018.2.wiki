@@ -6,6 +6,15 @@
 | 04/11/2018 | 1.1 | Adicionando tabelas com respostas | Renan Schadt e Rômulo Souza |
 
 
+## Introdução
+Este documento tem a finalidade de fazer a verificação dos NFRs feitos pelo grupo, utilizando a técnica de inspeção, que é uma das técnicas utilizadas na verificação de requisitos.
+
+
+## Objetivos
+
+Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefatos produzidos pelo grupo e priorizar quais artefatos refatorar com base nos resultados obtidos.
+
+
 ## Perguntas
 
 **1** - O foco do modelo é demonstrar como um NFR Softgoal é cumprido?
