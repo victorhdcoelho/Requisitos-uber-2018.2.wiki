@@ -11,10 +11,10 @@ b- cada dupla fica responsável por 2 tipos de artefatos, escolhendo a forma que
 
 ## 2. Visão Geral
 Foram feitas as divisões por tema e os resultados foram os seguintes:
-RichPictures/Cenários e Léxicos - João Vítor e Luciano 
-Elicitações e histórias de usuários - João Lucas e João Pedro
-NRF Softgoal e I* - Renan e Rômulo
-Priorização - Davi e Victor Hugo
+- RichPictures/Cenários e Léxicos - João Vítor e Luciano 
+- Elicitações e histórias de usuários - João Lucas e João Pedro
+- NRF Softgoal e I* - Renan e Rômulo
+- Priorização - Davi e Victor Hugo
 
 ## 3. Preparação
 Como cada dupla realizou uma preparação diferente, está documentado aqui somente a parte relativa a dupla João Vítor e Luciano. Foram feitos 3 checklists: um para cada tema (richpictures, cenários, léxicos), de forma que eles seriam analisados segundo suas próprias características. 
