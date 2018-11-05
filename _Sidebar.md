@@ -41,3 +41,4 @@
 ### Análise
 
 * [Verificação - Inspeção NFR](Inspeção-NFR)
+* [Verificação - Inspeção i*](Inspeção-i*)
