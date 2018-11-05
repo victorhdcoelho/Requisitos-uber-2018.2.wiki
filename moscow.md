@@ -151,7 +151,7 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF121|Poderia informar para o motorista qual a forma de pagamento do usuário antes da corrida|Should|Instrospecção|
 
 |**ID**| **Requisito**| **Prioridade**| **Rastro**|
-|---|---|---|
+|---|---|---|---|
 |RF122|Deve haver um sistema de posição global|Must|Instrospecção|
 |RF123|Deve ser possível navegar pelo GPS|Must|Instrospecção|
 |RF124|Deve ser possível ver minha localização atual no GPS do aplicativo|Must|Instrospecção|
