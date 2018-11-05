@@ -6,7 +6,7 @@
 
 ### Impacto
 * O carro é dirigido pelo motorista.
-* O motorista dirigi até o lugar de encontro. 
+* O motorista dirige até o lugar de encontro. 
 
 ### Sinonimos 
 * Conduzir
