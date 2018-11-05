@@ -69,7 +69,7 @@
 **Requisitos retirado da reunião gravada.**
 
 **Disponível em :
-Vídeo:**[*https://vimeo.com/290390538*]**(https://vimeo.com/290390538)   
+Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)   
  **Senha:** requisitos
 
 |**ID**|**Requisitos Gerais**|**Prioridade**|**Rastro (min:seg)**|
