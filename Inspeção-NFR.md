@@ -45,7 +45,9 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 **3** - "NFR Softgoal – Característica abstrata, a qual se deseja considerar na análise, visando saber se a mesma será cumprida ou não cumprida, ou seja, escolhida ou não escolhida para ser implementada. Aqui, no fundo, são requisitos não funcionais, vistos como critérios/atributos de qualidade." (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
 
-**4** - Critério arbitrário definido pelo grupo
+**4** - Critério arbitrário definido pelo grupo para garantir que o modelo tenha um alto nível de detalhamento e mostre como os Softgoals são cumpridos.
+
+**5** - As labels de cumprimento são Satisficed (Softgoal pode ser cumprido segundo a análise, portanto, escolhido para ser implementado), Weakly Satisficed (Existem indicadores positivos para o cumprimento do softgoal), Undecided (Realização do softgoal nem pode ser confirmada nem negada), Weakly Denied (Existem indicadores contras para o pleno cumprimento do softgoal), Denied (Softgoal não pode ser cumprido segundo a análise, portanto, não escolhido para ser implementado) e Conflict (Existem  conflitos de interesse para o cumprimento do softgoal, alguns indicadores positivos outros negativos).
 
 ## 5. Tabela de Avaliação
 
