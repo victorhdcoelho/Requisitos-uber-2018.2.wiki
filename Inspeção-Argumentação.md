@@ -13,8 +13,8 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 ## 3. Metodologia
 <p>O modelo de verificação escolhido foi o de inspeção, é um modelo eficaz que verifica se os artefatos estão de acordo com a notação esperada. Para a aplicação do modelo foi seguido o processo de Fagan.</p>
-<p>Foram elaboradas X perguntas baseadas no material disponibilizado pelos professores, as respostas das perguntas devem ser "sim" ou "não", onde "sim" resulta em um impacto positivo e o "não" resulta em um impacto negativo. Foi dado um "contexto" a cada uma das perguntas, como uma forma de justificá-la.</p>
-<p>Os membros João Lucas e João Pedro responderam as X perguntas para 3 argumentações produzidas pelo grupo, após cada um responder as perguntas individualmente, os dois compararam suas respostas, geraram uma única tabela e uma análise escrita com o que há de errado em cada uma delas.</p>
+<p>Foram elaboradas 11 perguntas baseadas no material disponibilizado pelos professores, as respostas das perguntas devem ser "sim" ou "não", onde "sim" resulta em um impacto positivo e o "não" resulta em um impacto negativo. Foi dado um "contexto" a cada uma das perguntas, como uma forma de justificá-la.</p>
+<p>Os membros João Lucas e João Pedro responderam as 11 perguntas para 2 argumentações produzidas pelo grupo, após cada um responder as perguntas individualmente, os dois compararam suas respostas, geraram uma única tabela e uma análise escrita com o que há de errado em cada uma delas.</p>
 <p>Com base na tabela e no número de critérios não cumpridos, as argumentações foram divididas em qualidades alta, média e baixa, onde as argumentações de qualidade baixa são as que precisam de refatoração urgente.</p>
 
 ## 4. Perguntas
