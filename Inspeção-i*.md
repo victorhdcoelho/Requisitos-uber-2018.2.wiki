@@ -18,18 +18,18 @@
 
 **8** - Existe dependência externa ao SR?
 
-**9** - As dependências no SD estão devidamente representadas?
+**9** - As dependências no SD estão devidamente representadas (graficamente e semanticamente)?
 
 ## Tabela
 | NFRs | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | ---- | - | - | - | - | - | - | - | - | - |
-| SR-Solicitar Viagem | &#10003; |  | &#10003; |  | &#10003; |  |
-| SD-Passageiro faz reclamação | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; |
-| SD-Cancelamento de Viagem | &#10003; |  &#10003; | &#10003; | &#10003; | &#10003; | &#10003; |
-| SR-Cancelamento de Viagem | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; |
-| SR-Avaliação do Passageiro | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; |
-| SR-Escolher Carro | &#10003; | &#10003; | &#10003; |  | &#10003; | &#10003; |
-| SD-Motorista |  | &#10003; |  |  | &#10003; | &#10003; |
-| SR-Motorista | &#10003; |  | &#10003; |  | &#10003; |  |
-| SD-Realizar Pagamento |  | &#10003; | &#10003; | &#10003; |  |  |
-| SR-Realizar Pagamento | &#10003; | &#10003; | &#10003; |  |  | &#10003; |
+| SR-Solicitar Viagem | &#10003; |  | &#10003; |  | &#10003; |  |  | &#10003; | - |
+| SD-Passageiro faz reclamação | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | - | &#10003; |
+| SD-Cancelamento de Viagem | &#10003; |  &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | - | &#10003; |
+| SR-Cancelamento de Viagem | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; |  | - |
+| SR-Avaliação do Passageiro | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; |  | - |
+| SR-Escolher Carro | &#10003; | &#10003; | &#10003; |  | &#10003; | &#10003; | &#10003; | &#10003; | - |
+| SD-Motorista |  | &#10003; |  |  | &#10003; | &#10003; | &#10003; | - |  |
+| SR-Motorista | &#10003; |  | &#10003; |  | &#10003; |  |  |  | - |
+| SD-Realizar Pagamento |  | &#10003; | &#10003; | &#10003; |  |  | &#10003; | - | &#10003; |
+| SR-Realizar Pagamento | &#10003; | &#10003; | &#10003; |  |  | &#10003; | &#10003; |  | - |
