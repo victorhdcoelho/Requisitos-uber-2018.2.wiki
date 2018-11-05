@@ -120,3 +120,7 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 * **Privacidade:**
    * Não faz uso de Claim Softgoal
+
+## 6. Conclusões
+<p>Os resultados obtidos com a inspeção foram de que 6 modelos tem qualidade baixa, 1 modelo tem qualidade média e 2 modelos tem qualidade alta.</p> 
+<p>O maior defeito geral nos modelos foi a falta de Claim Softgoal. Os modelos com qualidade baixa estão em completo desacordo com a notação ou estão demasiadamente simplificados. A refatoração destes modelos começará em breve.</p>
