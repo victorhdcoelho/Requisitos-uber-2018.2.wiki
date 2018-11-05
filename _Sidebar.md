@@ -42,4 +42,4 @@
 
 * [Verificação - Inspeção NFR](Inspeção-NFR)
 * [Verificação - Inspeção i*](Inspeção-i*)
-* [Verificação - Inspeção RichPicture/Cenários e Léxicos](Inspeção-RichPicture---Cenarios-e-Lexicos)
+* [Verificação - Inspeção RichPicture/Cenários e Léxicos](Inspeção-RichPicture---Cenários-e-Léxicos)
