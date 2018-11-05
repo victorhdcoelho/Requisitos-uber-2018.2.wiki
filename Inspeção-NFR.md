@@ -6,16 +6,17 @@
 | 04/11/2018 | 1.1 | Adicionando tabelas com respostas | Renan Schadt e Rômulo Souza |
 
 
-## Introdução
+## 1. Introdução
 Este documento tem a finalidade de fazer a verificação dos NFRs feitos pelo grupo, utilizando a técnica de inspeção, que é uma das técnicas utilizadas na verificação de requisitos.
 
 
-## Objetivos
+## 2. Objetivos
 
 Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefatos produzidos pelo grupo e priorizar quais artefatos refatorar com base nos resultados obtidos.
 
+## 3. Metodologia
 
-## Perguntas
+## 4. Perguntas
 
 **1** - O foco do modelo é demonstrar como um NFR Softgoal é cumprido?
 
@@ -31,13 +32,13 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 **7** - Há separação no uso de contribuições OR e AND  e contruibuições make, help, hurt e break?
 
-### Contexto Perguntas
+### 4.1 Contexto Perguntas
 
 **1** - "O NFR Framework trata-se de um framework conceitual para condução da Engenharia de Requisitos orientada aos requisitos não funcionais, com uma extensão que apoia suposições para avaliação de satisfação das metas-flexíveis." (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
 
 **2** - "Operationalizing Softgoal– forma concreta de viabilizar ou não as características abstratas. Aqui, no fundo, são funcionalidades!" (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
 
-## Tabela de Avaliação
+## 5. Tabela de Avaliação
 
 | NFRs | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | ---- | - | - | - | - | - | - | - |
@@ -51,17 +52,17 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 | Manutenção | &#10003; | &#10003; |  |  | &#10003; |  |  |
 | Privacidade | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; |  | &#10003; |
 
-## Qualidade do Modelo
+## 6. Qualidade do Modelo
 
-### Critérios de qualidade: 
+### 6.1 Critérios de qualidade: 
 
 * Reprovação em no máximo um critério - **Qualidade Alta**
 * Reprovação em 2 ou 3 critérios - **Qualidade Média**
 * Reprovação em mais de 3 critérios - **Qualidade Baixa**
 
-## Análise dos Modelos
+## 7. Análise dos Modelos
 
-### Qualidade Baixa
+### 7.1 Qualidade Baixa
 
 * **Pagamento:**
    * O modelo confunde funcionalidades com critérios de qualidade
@@ -99,14 +100,14 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
    * Não faz uso do Claim Softgoal
    * Uso incorreto de critérios de qualidade
 
-### Qualidade Média
+### 7.2 Qualidade Média
 
 * **Facilidade de Uso:**
 
    * As labels de cumprimento abrangem apenas funcionalidades
    * Não são descritos os impactos para todas as contribuições
 
-### Qualidade Alta
+### 7.3 Qualidade Alta
 
 * **Usabilidade:**
    * Não faz uso de Claim Softgoal
