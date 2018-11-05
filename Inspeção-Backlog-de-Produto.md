@@ -74,20 +74,60 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 ### 7.2 Qualidade Média
 
-* **US10:**
+* **US010:**
 
 * Não apresenta features
-* 
+* A sprint dessa história não está pontuada
+
+
+* **US022:**
+
+* Não apresenta features
+* A sprint dessa história não está pontuada
+* A história não apresenta um link de rastreamento
+
+* **US025:**
+
+* Não apresenta features
+* A sprint dessa história não está pontuada
+* A história não apresenta um link de rastreamento
+
+* **US030:**
+
+* Não apresenta features
+* A sprint dessa história não está pontuada
+* A história não apresenta um link de rastreamento
+
+* **US031:**
+
+* Não apresenta features
+* A sprint dessa história não está pontuada
+* A história não apresenta um link de rastreamento
+
+* **US033:**
+
+* Não apresenta features
+* A sprint dessa história não está pontuada
+* A história não apresenta um link de rastreamento
+
+* **US041:**
+
+* Não apresenta features
+* A sprint dessa história não está pontuada
+* A história não apresenta um link de rastreamento
+
+* **US042:**
+
+* Não apresenta features
+* A sprint dessa história não está pontuada
 
 ### 7.3 Qualidade Alta
 
-* **Usabilidade:**
-   * Não faz uso de Claim Softgoal
+* **US001:**
 
-* **Privacidade:**
-   * Não faz uso de Claim Softgoal
+* Não apresenta features
 
 ## 8. Conclusões
-<p>Os resultados obtidos com a inspeção foram de que 6 modelos tem qualidade baixa, 1 tem qualidade média e 2 tem qualidade alta.</p> 
-<p>O maior defeito geral nos modelos foi a falta de Claim Softgoal. Os modelos com qualidade baixa estão em completo desacordo com a notação ou estão demasiadamente simplificados. A refatoração destes começará em breve.</p>
-<p>A inspeção se mostrou extremamente útil apontando as inconsistências dos modelos feitos pelo grupo, ajudando a encontrar defeitos não tão visíveis e a priorizar quais modelos devem ser refatorados.</p>
+<p>Os resultados obtidos com a inspeção foram de que as tem histórias tem nenhuma qualidade baixa, 8 tem qualidade média e 1 tem qualidade alta.</p> 
+<p>O real defeito é que não foi feito features para as histórias, o que é um ponto relevante de importância para o planejamento do software.
+<p>A inspeção se mostrou extremamente útil apontando as inconsistências as  histórias feitos pelo grupo, apesar de apresentarem um bom conteúdo e os ajudando a encontrar defeitos não tão visíveis nas histórias e refatoradas.</p>
