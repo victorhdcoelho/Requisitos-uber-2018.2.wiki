@@ -225,27 +225,23 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 ### 6.1 Critérios de qualidade: 
 
 * Reprovação em APENAS 1 critérios - **Qualidade Alta**
-* Reprovação dentre 2 a 5 critérios - **Qualidade Média**
-* Reprovação em mais de 5 critérios - **Qualidade Baixa**
+* Reprovação dentre 2 e 3 critérios - **Qualidade Média**
+* Reprovação em mais de 4 critérios - **Qualidade Baixa**
 
 ## 7. Análise dos Modelos
 
 ### 7.1 Qualidade Baixa
-* Não houve mais de 6 reprovações em nenhuma das US. 
+* Não houve mais que 3 reprovações por critérios. 
 
 ### 7.2 Qualidade Média
 
 * **US10:**
 
-* Não apresenta features
+* Não possui rastreabilidade.
 
 ### 7.3 Qualidade Alta
 
-* **Usabilidade:**
-   * Não faz uso de Claim Softgoal
-
-* **Privacidade:**
-   * Não faz uso de Claim Softgoal
+* Passou em todos os critérios e foi utilizado como base para a parte de modelagem de requisitos;
 
 ## 8. Conclusões
 <p>Os resultados obtidos com a inspeção foram de que 6 modelos tem qualidade baixa, 1 tem qualidade média e 2 tem qualidade alta.</p> 
