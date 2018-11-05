@@ -73,7 +73,7 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
  **Senha:**requisitos
 
 |**Código**|**Requisitos Gerais**|**Prioridade**|**Rastro (min:seg)**
-|------------ ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ ---------------- ----------------------
+|------------| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------| ----------------| ----------------------|
 |RF065|É necessário que a localização do smartphone esteja ligada para fazer uso da funcionalidade principal do aplicativo.|Must|00:05
 |RF066|Ao abrir o aplicativo, a tela inicial deve ser o mapa mostrando onde o cliente está localizado e os carros da Uber disponíveis ao seu redor.|Should|00:05
 |RF067|O aplicativo deve manter um histórico de destinos, para sugerir diretamente destinos que o cliente costuma ir.|Must|00:07
@@ -88,14 +88,14 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF076|O menu “Viagens com desconto” deve conter o código promocional do usuário para que ele compartilhe com novos clientes, gerando desconto para ambos.|Could|01:17
 
 |**Código**|**Requisitos Menu Lateral**|**Prioridade**|**Rastro**
-|------------ ---------------------------------------------------------------------------------------------------------------------- ---------------- ------------
+|------------|----------------------------------------------------------------------------------------------------------------------|----------------|------------|
 |RF077|Ao clicar nas três barras na parte de cima do mapa, o menu lateral deve abrir.|Must|00:28
 |RF078|O menu lateral deve conter, o nome do cliente, sua média de avaliações e versão do aplicativo|Should|00:31
 |RF079|O menu lateral deve conter os botões “Suas viagens”, “Ajuda”, “Pagamento”, “Viagens com desconto” e “Configurações”.|Should|00:31
 |RF080|O menu lateral deve conter propagandas de outros serviços Uber, como o UberEats e o UberDriver|Could|00:31
 
-|**Código**|**Requisitos Menu “Suas Viagens”**|**Prioridade**|**Rastro**
-|------------ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ---------------- ------------
+|**Código**|**Requisitos Menu “Suas Viagens”**|**Prioridade**|**Rastro**|
+|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------|------------|
 |RF081|A aba “Suas viagens” deve conter um histórico de viagens feitas, exibindo o trajeto, o horário da realização da viagem, o carro usado e o valor pago.|Should|00:40
 |RF082|Ao clicar em uma viagem feita o usuário deve ser deslocado a uma aba de detalhes da viagem, exibindo o exibindo o trajeto, o horário da realização da viagem, o carro usado, valor pago, nome do motorista, a avaliação que o cliente deu a ele e o endereço completo do local inicial e destino.|Should|00:44
 |RF083|“Detalhes da viagem” deve conter uma aba de “Ajuda” e outra de “Recibo”.|Must|00:44
