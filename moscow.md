@@ -1,5 +1,5 @@
 |**ID**	| **Requisito**	| **Prioridade**| **Rastro** |
-|--- |--- |--- |--- |
+|--- |--- |--- |--- |   
 |RF001|Empacotar a aplicação e disponibilizar em repositórios confiáveis como AppleStore e PlayStore.|Must|Story Telling
 |RF002|O usuário tem que fazer um cadastro para entrar no App.|Must|Story Telling
 |RF003|A aplicação tem que permitir o usuário entrar nela apenas se efetuar o login.|Must|Story Telling
@@ -202,3 +202,27 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF169|Deve ser possível alterar as preferências das notificações|Could|Instrospecção|
 |RF170|Deve ser possível sincronizar o calendário do celular com o aplicativo (não existe mais)|Won’t|Instrospecção|
 |RF171|Deve ser possível exluir a conta do usuário|Should|Instrospecção|
+
+**Pela entrevista:**
+   
+|**ID**|**Requisito**|**Prioridade**|**Rastro**|   
+|---|---|---|---|
+|RF172|Mostrar informações do motorista no perfil dele, como, por exemplo, tempo de trabalho, número de viagens, sua avaliação, elogios.|Must|Entrevista|
+|RF173|Sistema de conquistas para motoristas.|Could|Entrevista|
+|RF174|Opção de compartilhar histórias.|Won’t|Entrevista|
+|RF175|Confirmação de identidade por foto antes de iniciar o trabalho.|Must|Entrevista|
+|RF176|Melhorar a opção de voz do GPS do aplicativo.|Should|Entrevista|
+|RF177|Melhorar o sistema de navegação.|Must|Entrevista|
+|RF178|Resolver o problema com passageiros demorados, que tomam o tempo dos motoristas.|Could|Entrevista|
+
+**Pelo Brainstorming:**
+   
+|**ID**|**Requisito**|**Prioridade**|**Rastro**|   
+|---|---|---|---| 
+|RF179|Criar uma I.A. para o aplicativo da Uber.|Could|Brainstorm|
+|RF180|Melhorar mais a precisão do mapa.|Must|Brainstorm|
+|RF181|Tornar o app mais prático, precisando de menos interações com o usuário.|Must|Brainstorm|
+|RF182|Mostrar destinos mais populares.|Should|Brainstorm|
+|RF183|Acessibilidade para deficientes.|Must|Brainstorm|
+|RF184|Integração com eventos.|Could|Brainstorm|
+|RF185|Parceria com eventos.|Could|Brainstorm|
