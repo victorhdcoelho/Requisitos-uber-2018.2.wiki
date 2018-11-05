@@ -52,4 +52,5 @@
 ## Manutenção
 ![NFR10](https://image.ibb.co/c38rwV/Manuten-o-V-3-0.png)
 
-
+## Privacidade
+![NFR11](http://i68.tinypic.com/2hmh91j.jpg)
