@@ -1,7 +1,9 @@
 # Verificação - Inspeção
 
-|Data| versão| Descrição| Autor|
-|--- | ---   | ---      |---   |
+|Data| Versão| Descrição| Autor |
+|--- | ---   | ---      | ---   |
+| 04/11/2018 | 1.0 | Adicionando perguntas | Renan Schadt e Rômulo Souza |
+| 04/11/2018 | 1.1 | Adicionando tabelas com respostas | Renan Schadt e Rômulo Souza |
 
 
 ## Perguntas
@@ -31,3 +33,66 @@
 | Facilidade de Uso | &#10003; |  | &#10003; | &#10003; |  | &#10003; |  |
 | Manutenção | &#10003; | &#10003; |  |  | &#10003; |  |  |
 | Privacidade | &#10003; | &#10003; | &#10003; | &#10003; | &#10003; |  | &#10003; |
+
+## Qualidade do Modelo
+
+### Critérios de qualidade: 
+
+* Reprovação em no máximo um quesito - **Qualidade Alta**
+* Reprovação em 2 ou 3 critérios - **Qualidade Média**
+* Reprovação em mais de 3 critérios - **Qualidade Baixa**
+
+## Análise dos Modelos
+
+### Qualidade Baixa
+
+* **Pagamento:**
+   * O modelo confunde funcionalidades com critérios de qualidade
+   * Não faz uso de Claim Softgoal
+   * As labels de cumprimento abrangem apenas funcionalidades
+
+* **Cancelamento de Viagem:**
+   * Modelo confuso
+   * Não faz uso do Claim Softgoal
+   * As labels de cumprimento abrangem apenas funcionalidades
+   * Possui poucos níveis de detalhamento
+
+* **Passageiro:**
+   * Não possui contruibuições OR e AND
+   * Modelo não é objetivo, seu foco não está claro
+   * Não faz uso do Claim Softgoal
+   * Funcionalidades não são descritas com verbo
+
+* **Motorista:**
+   * Modelo não é objetivo, seu foco não está claro
+   * Não faz uso do Claim Softgoal
+   * Modelo confunde contribuições AND e OR com contribuições make, help, hurt e break
+   * Uso incorreto de critérios de qualidade
+   * Funcionalidades não são descritas com verbo
+
+* **Suporte:**
+   * Uso incorreto de critérios de qualidade
+   * Possui poucos níveis de detalhamento
+   * Não faz uso do Claim Softgoal
+   * Modelo não contém labels de cumprimento
+
+* **Manutenção:**
+   * Modelo confunde contribuições AND e OR com contribuições make, help, hurt e break
+   * Possui poucos níveis de detalhamento
+   * Não faz uso do Claim Softgoal
+   * Uso incorreto de critérios de qualidade
+
+### Qualidade Média
+
+* **Facilidade de Uso:**
+
+   * As labels de cumprimento abrangem apenas funcionalidades
+   * Não são descritos os impactos para todas as contribuições
+
+### Qualidade Alta
+
+* **Usabilidade:**
+   * Não faz uso de Claim Softgoal
+
+* **Privacidade:**
+   * Não faz uso de Claim Softgoal
