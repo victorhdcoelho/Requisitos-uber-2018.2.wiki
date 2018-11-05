@@ -35,7 +35,7 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 **6** - O modelo contém Claim Softgoal?
 
-**7** - Há separação no uso de contribuições OR e AND  e contruibuições make, help, hurt e break?
+**7** - Há separação no uso de contribuições OR e AND e contruibuições make, help, hurt e break?
 
 ### 4.1 Contexto Perguntas
 
@@ -47,7 +47,15 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 **4** - Critério arbitrário definido pelo grupo para garantir que o modelo tenha um alto nível de detalhamento e mostre como os Softgoals são cumpridos.
 
-**5** - As labels de cumprimento são Satisficed (Softgoal pode ser cumprido segundo a análise, portanto, escolhido para ser implementado), Weakly Satisficed (Existem indicadores positivos para o cumprimento do softgoal), Undecided (Realização do softgoal nem pode ser confirmada nem negada), Weakly Denied (Existem indicadores contras para o pleno cumprimento do softgoal), Denied (Softgoal não pode ser cumprido segundo a análise, portanto, não escolhido para ser implementado) e Conflict (Existem  conflitos de interesse para o cumprimento do softgoal, alguns indicadores positivos outros negativos).
+**5** - "As labels de cumprimento são Satisficed (Softgoal pode ser cumprido segundo a análise, portanto, escolhido para ser implementado), Weakly Satisficed (Existem indicadores positivos para o cumprimento do softgoal), Undecided (Realização do softgoal nem pode ser confirmada nem negada), Weakly Denied (Existem indicadores contras para o pleno cumprimento do softgoal), Denied (Softgoal não pode ser cumprido segundo a análise, portanto, não escolhido para ser implementado) e Conflict (Existem  conflitos de interesse para o cumprimento do softgoal, alguns indicadores positivos outros negativos)." (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
+
+**6** - "Claim Softgoal (Argumentation) – Anotação que pode ser acrescentada ao modelo, argumentando algo sobre um ponto específico da modelagem. Escrita em linguagem natural." (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
+
+**7** - <p>Contribuição AND: “Pai” é satisfeito se_somente_se todos os “filhos” forem  satisfeitos sob a perspectiva dos envolvidos.</p>
+<p>Contribuição OR: “Pai” é satisfeito se_somente_se um dos “filhos” é satisfeito sob a perspectiva dos envolvidos.</p>
+<p>Contribuição make: FILHO com contribuição tão positiva a ponto de satisfazero PAI sob a perspectiva dos envolvidos.</p> 
+<p>Contribuição help: FILHO com contribuição positiva parcial, que sozinho  não chega a satisfazer o PAI sob a perspectiva dos envolvidos.</p>
+(Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
 
 ## 5. Tabela de Avaliação
 
