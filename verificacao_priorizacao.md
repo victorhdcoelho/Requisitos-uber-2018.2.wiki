@@ -235,8 +235,6 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 ### 7.2 Qualidade Média
 
-* **US10:**
-
 * Não possui rastreabilidade.
 
 ### 7.3 Qualidade Alta
