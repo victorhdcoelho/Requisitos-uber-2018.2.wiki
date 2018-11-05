@@ -42,7 +42,9 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 **1** - "O NFR Framework trata-se de um framework conceitual para condução da Engenharia de Requisitos orientada aos requisitos não funcionais, com uma extensão que apoia suposições para avaliação de satisfação das metas-flexíveis." (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
 
-**2** - "Operationalizing Softgoal– forma concreta de viabilizar ou não as características abstratas. Aqui, no fundo, são funcionalidades!" (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
+**2** - "Operationalizing Softgoal – forma concreta de viabilizar ou não as características abstratas. Aqui, no fundo, são funcionalidades!" (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
+
+**3** - "NFR Softgoal – Característica abstrata, a qual se deseja considerar na análise, visando saber se a mesma será cumprida ou não cumprida, ou seja, escolhida ou não escolhida para ser implementada. Aqui, no fundo, são requisitos não funcionais, vistos como critérios/atributos de qualidade." (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
 
 ## 5. Tabela de Avaliação
 
