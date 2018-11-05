@@ -32,7 +32,7 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 **9** - As dependências no SD estão devidamente representadas (graficamente e semanticamente)?
 
-## Tabela
+## 5. Tabela de Avaliação
 | i* | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | ---- | - | - | - | - | - | - | - | - | - |
 | SR-Solicitar Viagem | &#10003; |  | &#10003; |  | &#10003; |  |  | &#10003; | - |
