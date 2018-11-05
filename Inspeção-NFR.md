@@ -51,11 +51,7 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 **6** - "Claim Softgoal (Argumentation) – Anotação que pode ser acrescentada ao modelo, argumentando algo sobre um ponto específico da modelagem. Escrita em linguagem natural." (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
 
-**7** - <p>Contribuição AND: “Pai” é satisfeito se_somente_se todos os “filhos” forem  satisfeitos sob a perspectiva dos envolvidos.</p>
-<p>Contribuição OR: “Pai” é satisfeito se_somente_se um dos “filhos” é satisfeito sob a perspectiva dos envolvidos.</p>
-<p>Contribuição make: FILHO com contribuição tão positiva a ponto de satisfazero PAI sob a perspectiva dos envolvidos.</p> 
-<p>Contribuição help: FILHO com contribuição positiva parcial, que sozinho  não chega a satisfazer o PAI sob a perspectiva dos envolvidos.</p>
-(Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
+**7** - Contribuição AND: “Pai” é satisfeito se_somente_se todos os “filhos” forem  satisfeitos sob a perspectiva dos envolvidos, Contribuição OR: “Pai” é satisfeito se_somente_se um dos “filhos” é satisfeito sob a perspectiva dos envolvidos, Contribuição make: FILHO com contribuição tão positiva a ponto de satisfazero PAI sob a perspectiva dos envolvidos, Contribuição help: FILHO com contribuição positiva parcial, que sozinho  não chega a satisfazer o PAI sob a perspectiva dos envolvidos. (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
 
 ## 5. Tabela de Avaliação
 
