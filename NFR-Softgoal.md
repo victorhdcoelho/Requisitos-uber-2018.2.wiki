@@ -59,4 +59,5 @@
 
 ## Privacidade
 ![NFR11](http://i68.tinypic.com/2hmh91j.jpg)
+---
 ![NFR11](http://i67.tinypic.com/r0sb9c.jpg)
