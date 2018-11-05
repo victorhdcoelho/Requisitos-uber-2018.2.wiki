@@ -242,7 +242,7 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 * Passou em todos os critérios e foi utilizado como base para a parte de modelagem de requisitos;
 
 ## 8. Conclusões
-	<p>A maioria dos requisitos tem a rastreabilidade e estão bem escritos. Porém ainda tem que melhorar as justificativas do por que daquele requisito.
-	Outra verificação que foi vista é a parte de alguns requisitos que tem que ser reavaliados e agrupados em um único requisito.
-	Os requisitos com baixa qualidade foram feitos com o Brain Storm. E isso se dá graças a abstração das ideias levantadas que por não apresentarem um prioridade alta não foram bem descritas e explicadas nessa parte.</p>
+A maioria dos requisitos tem a rastreabilidade e estão bem escritos. Porém ainda tem que melhorar as justificativas do por que daquele requisito.
+Outra verificação que foi vista é a parte de alguns requisitos que tem que ser reavaliados e agrupados em um único requisito.
+Os requisitos com baixa qualidade foram feitos com o Brain Storm. E isso se dá graças a abstração das ideias levantadas que por não apresentarem um prioridade alta não foram bem descritas e explicadas nessa parte.
 		 	 
