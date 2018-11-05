@@ -40,7 +40,7 @@
 
 ### Critérios de qualidade: 
 
-* Reprovação em no máximo um quesito - **Qualidade Alta**
+* Reprovação em no máximo um critério - **Qualidade Alta**
 * Reprovação em 2 ou 3 critérios - **Qualidade Média**
 * Reprovação em mais de 3 critérios - **Qualidade Baixa**
 
