@@ -15,6 +15,10 @@ Este documento tem a finalidade de fazer a verificação dos NFRs feitos pelo gr
 Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefatos produzidos pelo grupo e priorizar quais artefatos refatorar com base nos resultados obtidos.
 
 ## 3. Metodologia
+O modelo de verificação escolhido foi o de inspeção, é um modelo eficaz que verifica se os artefatos estão de acordo com a notação esperada. Para a aplicação do modelo foi seguido o processo de Fagan.
+Foram elaboradas 7 perguntas baseadas no material disponibilizado pelos professores, as respostas das perguntas devem ser "sim" ou "não", onde "sim" resulta em um impacto positivo e o "não" resulta em um impacto negativo. Foi dado um "contexto" a cada uma das perguntas, como uma forma de justificá-la.
+Os membros Renan Schadt e Rômulo Souza responderam as 7 perguntas para os 9 NFRs feitos pelo grupo, após cada um responder as perguntas individualmente, os dois compararam suas respostas, geraram uma única tabela e uma análise escrita com o que há de errado em cada um dos NFRs.
+Com base na tabela e no número de critérios não cumpridos, os NFRs foram divididos em qualidades alta, média e baixa. Onde os NFRs de qualidade baixa são os que precisam de refatoração urgente.
 
 ## 4. Perguntas
 
