@@ -64,6 +64,30 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
    * Metas não descritas na maneira apropriada
    * Existem poucos recursos
 
+* **SD-Motorista:**
+   * Tarefas não estão descritas na maneira correta
+
+* **SR-Motorista:**
+   * Não possui dependência externa
+   * Há metas utilizadas de forma incorreta
+   * As setas não estão direcionadas corretamente
+   * Existem poucos recursos
+
+### 7.2 Qualidade Média
+
+* **SD-Realizar Pagamento:**
+   * Não possui metas
+
+* **SR-Realizar Pagamento:**
+   * Não possui recursos
+   * Não possui dependência externa
+
+* **SR-Escolha de Carro:**
+   * Uso incorreto de ANDs
+
+
+### 7.3 Qualidade Alta
+
 * **SD-Passageiro faz Reclamação:**
    * Não foi detectado nenhum defeito de modelagem, com base no questionário aplicado
 
@@ -76,41 +100,7 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 * **SR-Avaliação do Passageiro:**
    * Não possui dependência externa
 
-* **SR-Escolha de Carro:**
-   * Uso incorreto de ANDs
 
-* **SD-Motorista:**
-   * Tarefas não estão descritas na maneira correta
-
-* **SR-Motorista:**
-   * Não possui dependência externa
-   * Há metas utilizadas de forma incorreta
-   * As setas não estão direcionadas corretamente
-   * Existem poucos recursos
-
-* **SD-Realizar Pagamento:**
-   * Não possui metas
-
-* **SR-Realizar Pagamento:**
-   * Não possui recursos
-   * Não possui dependência externa
-
-* **
-
-### 7.2 Qualidade Média
-
-* **Facilidade de Uso:**
-
-   * As labels de cumprimento abrangem apenas funcionalidades
-   * Não são descritos os impactos para todas as contribuições
-
-### 7.3 Qualidade Alta
-
-* **Usabilidade:**
-   * Não faz uso de Claim Softgoal
-
-* **Privacidade:**
-   * Não faz uso de Claim Softgoal
 
 ## 8. Conclusões
 <p>Os resultados obtidos com a inspeção foram de que 6 modelos tem qualidade baixa, 1 tem qualidade média e 2 tem qualidade alta.</p> 
