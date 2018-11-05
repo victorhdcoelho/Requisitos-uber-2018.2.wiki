@@ -22,7 +22,7 @@
 
 ### Priorização
 
-* [MoSCoW]()
+* [MoSCoW](moscow)
 
 ***
 
