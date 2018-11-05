@@ -150,4 +150,55 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF120|A UBER poderia trabalhar com outras formas de transporte rápido como ônibus e motos|Want|Instrospecção|
 |RF121|Poderia informar para o motorista qual a forma de pagamento do usuário antes da corrida|Should|Instrospecção|
 
-
+|**ID**| **Requisito**| **Prioridade**| **Rastro**|
+|---|---|---|
+|RF122|Deve haver um sistema de posição global|Must|Instrospecção|
+|RF123|Deve ser possível navegar pelo GPS|Must|Instrospecção|
+|RF124|Deve ser possível ver minha localização atual no GPS do aplicativo|Must|Instrospecção|
+|RF125|Deve ser possível retornar para minha localização atual com apenas um clique|Should|Instrospecção|
+|RF126|Deve ser possível ver, no gps do aplicativo, os veículos de ubers disponíveis, em tempo real|Should|Instrospecção|
+|RF127|Deve ser possível solicitar uma viagem para uma localização específica|Must|Instrospecção|
+|RF128|Deve ser possível selecionar localizações de viagens recentes, para agilizar o processo|Should|Instrospecção|
+|RF129|Deve ser possível olhar o preço da viagem antes de aceitá-la|Must|Instrospecção|
+|RF130|Deve ser possível escolher o tipo do veículo em que se quer viajar|Must|Instrospecção|
+|RF131|Deve ser possível analisar os dados do motorista e do carro solicitado pelo aplicativo|Should|Instrospecção|
+|RF132|Deve ser possível escolher o modo de pagamento antes de confirmar a viagem|Must|Instrospecção|
+|RF133|Deve ser possível ver o tempo estimado e a distancia até o destino|Could|Instrospecção|
+|RF134|Deve ser possível me comunicar com o motorista pelo aplicativo|Should|Instrospecção|
+|RF135|Deve ser possível ver a localização do carro do motorista em tempo real|Could|Instrospecção|
+|RF136|Deve ser possível avaliar o motorista de 1 a 5 estrelas|Should|Instrospecção|
+|RF137|Deve ser possível dar o feedback sobre o motorista para a uber|Must|Instrospecção|
+|RF138|Deve ser possível fazer um elogio ao motorista|Could|Instrospecção|
+|RF139|Deve ser possível dar uma gorjeta ao motorista|Could|Instrospecção|
+|RF140|Deve haver um menu lateral com as demais informações do aplicativo|Must|Instrospecção|
+|RF141|Deve ser possível ver a média das avaliações no menu lateral|Could|Instrospecção|
+|RF142|Deve aparecer a foto de perfil no menu lateral|Could|Instrospecção|
+|RF143|Deve haver uma mensagem incentivando o cliente a se tornar um motorista de uber|Could|Instrospecção|
+|RF144|Deve haver titulos direcionando para o historico de viagens, para o guia de ajuda, para a configuração das formas de pagamento, para o guia de viagens com desconto e para as configurações em geral|Could|Instrospecção|
+|RF145|Deve haver um título direcionando para uma propaganda do uber eats|Could|Instrospecção|
+|RF146|Deve haver um título direcionando para as informações legais do aplicativo|Should|Instrospecção|
+|RF147|Deve ser possível ver todas viagens já feitas|Should|Instrospecção|
+|RF148|Deve ser possível selecionar uma viagem para ver os detalhes desta|Should|Instrospecção|
+|RF149|Nos detalhes da viagem deve ser possível ver o caminho percorrido, data, horário, valor da viagem, avaliação dada ao motorista, uma aba de ajuda e um recibo com todos os valores cobrados pela uber|Could|Instrospecção|
+|RF150|Deve ser possível ver todas as viagens agendadas|Should|Instrospecção|
+|RF151|Deve ser possível ver as viagens feitas com perfil familiar|Could|Instrospecção|
+|RF152|Deve ser possível relatar um problema sobre a última viagem|Should|Instrospecção|
+|RF153|Deve redirecionar para problemas específicos: revisão do valor de viagens, opções de conta e pagamento, o guia da uber, cadastrando, outros problemas, acessibilidade|Should|Instrospecção|
+|RF154|Deve ser possível escolher as formas de pagamento, entre cartão de crédito ou débito, dinheiro, paypal, uber pré-pago|Must|Instrospecção|
+|RF155|Deve ser possível cadastrar mais de uma forma de pagamento|Must|Instrospecção|
+|RF156|Deve ser possível criar perfis de usuários com preferências de pagamento para cada perfil|Could|Instrospecção|
+|RF157|Deve ser possível adicionar códigos promocionais|Should|Instrospecção|
+|RF158|Deve ser possível compartilhar o código promocional do usuário em diversas plataformas para ganhar cupons de desconto|Should|Instrospecção|
+|RF159|Deve ser possível compartilhar o código promocional do usuário diretamente com o what’s app|Could|Instrospecção|
+|RF160|Deve ser possível editar o perfil de usuário|Must|Instrospecção|
+|RF161|Deve ser possível salvar localizações específicas para facilitar seu acesso|Should|Instrospecção|
+|RF162|Deve ser possível adicionar contatos de segurança, para que estes acompanhem suas viagens com a Uber|Should|Instrospecção|
+|RF163|Deve ser possível configurar o perfil familiar|Could|Instrospecção|
+|RF164|Deve ser possível configurar a privacidade das informações compartilhadas com a Uber|Should|Instrospecção|
+|RF165|Deve ser possível realizar o logout da aplicação|Must|Instrospecção|
+|RF166|Deve ser possível permitir ou não o compartilhamento da localização com a Uber|Should|Instrospecção|
+|RF167|Deve ser possível permitir ou não o compartilhanento da localização em tempo real com o motorista|Should|Instrospecção|
+|RF168|Deve ser possível permitir ou não a sincronização dos contatos do telefone com o aplicativo (não existe mais)|Won’t|Instrospecção|
+|RF169|Deve ser possível alterar as preferências das notificações|Could|Instrospecção|
+|RF170|Deve ser possível sincronizar o calendário do celular com o aplicativo (não existe mais)|Won’t|Instrospecção|
+|RF171|Deve ser possível exluir a conta do usuário|Should|Instrospecção|
