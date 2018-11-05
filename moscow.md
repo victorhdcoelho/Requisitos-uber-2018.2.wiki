@@ -69,10 +69,10 @@
 **Requisitos retirado da reunião gravada.**
 
 **Disponível em :
-Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
+Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)**   
  **Senha:**requisitos
 
-|**ID**|**Requisitos Gerais**|**Prioridade**|**Rastro (min:seg)**
+|**ID**|**Requisitos Gerais**|**Prioridade**|**Rastro (min:seg)**|
 |------------| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------| ----------------| ----------------------|
 |RF065|É necessário que a localização do smartphone esteja ligada para fazer uso da funcionalidade principal do aplicativo.|Must|00:05
 |RF066|Ao abrir o aplicativo, a tela inicial deve ser o mapa mostrando onde o cliente está localizado e os carros da Uber disponíveis ao seu redor.|Should|00:05
