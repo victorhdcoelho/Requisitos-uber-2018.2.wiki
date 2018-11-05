@@ -1,7 +1,7 @@
 # Site
 
 ### Classificação
-* Objeto
+* Sujeito
 
 ### Noção
 * Cadastra e executa login dos seus usuários.
