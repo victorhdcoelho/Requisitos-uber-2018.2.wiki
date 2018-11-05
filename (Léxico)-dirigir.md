@@ -8,5 +8,5 @@
 * O carro é dirigido pelo motorista.
 * O motorista dirige até o lugar de encontro. 
 
-### Sinonimos 
+### Sinônimos 
 * Conduzir
