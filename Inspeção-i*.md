@@ -14,11 +14,9 @@
 
 **6** - As metas são válidas e estão escritas corretamente?
 
-**7** - Existe dependência externa ao SR?
+**7** - Há clareza na ordem sequencial/cronológica dos artefatos?
 
-**8** - As dependências no SD estão devidamente representadas?
+**8** - Existe dependência externa ao SR?
 
-**9** - Há o uso correto das contribuições de OR e AND?
-
-**10** - Há clareza na ordem sequencial/cronológica dos artefatos?
+**9** - As dependências no SD estão devidamente representadas?
 
