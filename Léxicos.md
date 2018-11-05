@@ -34,7 +34,7 @@
 * [L18 - Destino Final]((Léxico)-Destino-Final)
 * [L19 - Detalhes da Viagem]((Léxico)Detalhes-da-Viagem)
 * [L20 - Dirigir]((léxico)-dirigir)
-* [L21 - Escolher]((léxico) escolher)
+* [L21 - Escolher]((léxico)-escolher)
 * [L22 - Forma de Pagamento definida]((léxico)-forma-de-pagamento-definida)
 * [L23 - Itens perdidos]((Léxico)-itens-perdidos)
 * [L24 - Local de Partida]((léxico)-local-de-partida)
