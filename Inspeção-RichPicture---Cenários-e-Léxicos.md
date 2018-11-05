@@ -12,7 +12,7 @@ O grupo se organizou e planejou realizar a análise dos artefatos já produzidos
 ## 2. Visão Geral
 Foram feitas as divisões por tema e os resultados foram os seguintes:
 - RichPictures/Cenários e Léxicos - João Vítor e Luciano 
-- Elicitações e histórias de usuários - João Lucas e João Pedro
+- Argumentação e histórias de usuários - João Lucas e João Pedro
 - NRF Softgoal e I* - Renan e Rômulo
 - Priorização - Davi e Victor Hugo
 
