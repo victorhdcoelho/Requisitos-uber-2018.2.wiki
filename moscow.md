@@ -5,10 +5,10 @@
 |RF003|A aplicação tem que permitir o usuário entrar nela apenas se efetuar o login.|Must|Story Telling
 |RF004|A aplicação tem que permitir o usuário entrar nela apenas se efetuar o cadastro.|Must|Story Telling
 |RF005|A aplicação tem que guardar as informações do cadastro e login do usuário.|Must|Story Telling
-|RF006|A aplicação tem que efetuar o cadastro pelo facebook.|could|Story Telling
-|RF007|A aplicação tem que efetuar o cadastro pelo google+.|could|Story Telling
-|RF008|A aplicação tem que efetuar o login pelo facebook.|could|Story Telling
-|RF009|A aplicação tem que efetuar o login pelo google+.|could|Story Telling
+|RF006|A aplicação tem que efetuar o cadastro pelo facebook.|Could|Story Telling
+|RF007|A aplicação tem que efetuar o cadastro pelo google+.|Could|Story Telling
+|RF008|A aplicação tem que efetuar o login pelo facebook.|Could|Story Telling
+|RF009|A aplicação tem que efetuar o login pelo google+.|Could|Story Telling
 |RF010|A	aplicação tem que solicitar que o usuário permita ela pegar as informações pessoais do facebook.|Should|Story Telling
 |RF011|A aplicação tem que solicitar que o usuário permita ela pegar as informações pessoais do google+.|Should|Story Telling
 |RF012|A aplicação tem que validar as informações do facebook.|Must|Story Telling
