@@ -1,25 +1,25 @@
 # Cenário 007 - Avaliação dos Motoristas
 
 ### Objetivo:
-* Avaliar o Passageiro
+* [Avaliar]((léxico)-Avaliar) o [Passageiro]((Léxico)-Passageiro)
 
 ### Contexto: 
 
 * Após concluída a viagem
 * Em qualquer localização
-* Passageiro está apto a avaliar o motorista
+* [Passageiro]((Léxico)-Passageiro) está apto a avaliar o [motorista]((Léxico)-Motorista)
 
 ### Atores: 
-* Passageiro e Motorista
+* [Passageiro]((Léxico)-Passageiro) e [motorista]((Léxico)-Motorista)
 
 ### Recursos: 
 * Smartphone, aplicativo da Uber, conexão com internet
 
 ### Episódios: 
-* Passageiro chega ao seu destino
+* [Passageiro]((Léxico)-Passageiro) chega ao seu [destino]((Léxico)-Destino-Final)
 * Viagem finalizada
-* Motorista abre o aplicativo
-* Motorista avalia o passageiro
+* [motorista]((Léxico)-Motorista) abre o aplicativo
+* [motorista]((Léxico)-Motorista) [avalia o passageiro](Avaliação-do-Passageiro)
 * Média das avaliações do passageiro é recalculada (pós-condição)
 
 ### Restrições:
