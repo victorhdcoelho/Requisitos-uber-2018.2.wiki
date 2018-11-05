@@ -74,56 +74,56 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 ### 7.2 Qualidade Média
 
-* **US010:**
+**US010:**
 
 * Não apresenta features
 * A sprint dessa história não está pontuada
 
 
-* **US022:**
-
-* Não apresenta features
-* A sprint dessa história não está pontuada
-* A história não apresenta um link de rastreamento
-
-* **US025:**
+**US022:**
 
 * Não apresenta features
 * A sprint dessa história não está pontuada
 * A história não apresenta um link de rastreamento
 
-* **US030:**
+**US025:**
 
 * Não apresenta features
 * A sprint dessa história não está pontuada
 * A história não apresenta um link de rastreamento
 
-* **US031:**
+**US030:**
 
 * Não apresenta features
 * A sprint dessa história não está pontuada
 * A história não apresenta um link de rastreamento
 
-* **US033:**
+**US031:**
 
 * Não apresenta features
 * A sprint dessa história não está pontuada
 * A história não apresenta um link de rastreamento
 
-* **US041:**
+**US033:**
 
 * Não apresenta features
 * A sprint dessa história não está pontuada
 * A história não apresenta um link de rastreamento
 
-* **US042:**
+**US041:**
+
+* Não apresenta features
+* A sprint dessa história não está pontuada
+* A história não apresenta um link de rastreamento
+
+**US042:**
 
 * Não apresenta features
 * A sprint dessa história não está pontuada
 
 ### 7.3 Qualidade Alta
 
-* **US001:**
+**US001:**
 
 * Não apresenta features
 
