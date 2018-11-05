@@ -25,6 +25,7 @@
 * [MoSCoW]()
 
 ***
+
 ### Modelagem
 
 * [Cenários](Cenários)
@@ -34,3 +35,9 @@
 * [Critérios de Aceitação](Critérios-de-aceitação)
 * [NFR Softgoal](NFR-Softgoal)
 * [IStar](istar)
+
+***
+
+### Análise
+
+* [Verificação-Inspeção](Verificação-inspeção)
