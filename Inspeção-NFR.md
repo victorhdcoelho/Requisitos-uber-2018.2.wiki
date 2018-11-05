@@ -31,6 +31,12 @@ Os objetivos pretendidos com esta inspeção é verificar a qualidade dos artefa
 
 **7** - Há separação no uso de contribuições OR e AND  e contruibuições make, help, hurt e break?
 
+### Contexto Perguntas
+
+**1** - "O NFR Framework trata-se de um framework conceitual para condução da Engenharia de Requisitos orientada aos requisitos não funcionais, com uma extensão que apoia suposições para avaliação de satisfação das metas-flexíveis." (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
+
+**2** - "Operationalizing Softgoal– forma concreta de viabilizar ou não as características abstratas. Aqui, no fundo, são funcionalidades!" (Requisitos Aula 19 - NFR Framework - Milene Serrano e Maurício Serrano)
+
 ## Tabela de Avaliação
 
 | NFRs | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
