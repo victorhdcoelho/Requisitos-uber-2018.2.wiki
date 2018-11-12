@@ -10,54 +10,56 @@
 |04/11/2018|1.7|Correção do Softgoal referente à Usabilidade | Rômulo Souza |
 
 ***
-## Pagamento versão 1.0
+## 1.0 - Pagamento
 
 ![NFR01](https://image.ibb.co/fVpdY0/nrf-pagamentos-1.png)
 
-## Pagamento versão 2.0
+## 1.1 - Pagamento
 
 ![NFR10](https://preview.ibb.co/hkqEYA/NFR-Framework-pagamento-Seguro-v2-1.png)
 
-## Usabilidade
+## 2.0 - Usabilidade
 
 ![NFR02](https://i.imgur.com/uRJn4Vz.png)
 
----
+## 2.1 - Usabilidade
 
 ![NFR02](https://i.imgur.com/nuL3Jr9.png)
 
-## Cancelamento de Viagem
+## 3.0 - Cancelamento de Viagem
 
 ![NFR02](https://image.ibb.co/jAGxRL/Requisitos-Nao-Funcionais.jpg)
 
----
+## 3.1 - Cancelamento de Viagem
 
 ![NFR03](https://image.ibb.co/noWLff/Requisitos-Nao-Funcionais1.jpg)
 
----
+## 3.2 - Cancelamento de Viagem
 
 ![NFR04](https://image.ibb.co/dqwWmL/Requisitos-Nao-Funcionais2.jpg)
 
-## Passageiro
+## 4.0 - Passageiro
 
 ![NFR05](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/27-artefatos-para-inserir-na-wiki/docs/NFR_Softgoal/NFR_Softgoal_versao2.jpg)
 
-## Motorista
+## 5.0 - Motorista
 
 ![NFR06](https://image.ibb.co/kMFD0f/Modelagen-Intencional.png)
 
-## Suporte
+## 6.0 - Suporte
 
 ![NFR07](https://image.ibb.co/jmh46L/NFRDOSATANAS.jpg)
 
-## Facilidade de uso
+## 7.0 - Facilidade de uso
 
 ![NFR09](https://image.ibb.co/kj9vVf/RNF2.png)
 
-## Manutenção
+## 8.0 - Manutenção
 ![NFR10](https://image.ibb.co/c38rwV/Manuten-o-V-3-0.png)
 
-## Privacidade
+## 9.0 - Privacidade
 ![NFR11](http://i68.tinypic.com/2hmh91j.jpg)
----
+
+## 9.1 - Privacidade
+
 ![NFR11](http://i67.tinypic.com/r0sb9c.jpg)
