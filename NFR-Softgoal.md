@@ -40,7 +40,7 @@
 
 ## Passageiro
 
-![NFR05](https://image.ibb.co/bRcAFf/snow.jpg)
+![NFR05](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/27-artefatos-para-inserir-na-wiki/docs/NFR_Softgoal/NFR_Softgoal_versao2.jpg)
 
 ## Motorista
 
