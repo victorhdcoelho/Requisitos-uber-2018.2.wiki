@@ -1,50 +1,27 @@
-| ---- | - | - | - | - | - |
-|RF001|Empacotar a aplicação e disponibilizar em repositórios confiáveis como AppleStore e PlayStore.| &#10003; | &#10003; | &#10003; | &#10003; |
-|RF002|O usuário tem que fazer um cadastro para entrar no App.| &#10003; | &#10003; | &#10003; | &#10003; |
-|RF003|A aplicação tem que permitir o usuário entrar nela apenas se efetuar o login.| &#10003; | &#10003; | &#10003; | &#10003; |
-|RF004|A aplicação tem que permitir o usuário entrar nela apenas se efetuar o cadastro.| &#10003; | &#10003; | &#10003; |
-|RF005|A aplicação tem que guardar as informações do cadastro e login do usuário.| &#10003; | &#10003; | &#10003; |
-|RF006|A aplicação tem que efetuar o cadastro pelo facebook.| &#10003; | &#10003; | &#10003; |
-|RF007|A aplicação tem que efetuar o cadastro pelo google+.| &#10003; | | &#10003; |
-|RF008|A aplicação tem que efetuar o login pelo facebook.| &#10003; | 
-|RF009|A aplicação tem que efetuar o login pelo google+.| &#10003; | &#10003; | &#10003; |
-|RF010|A	aplicação tem que solicitar que o usuário permita ela pegar as informações pessoais do facebook.| &#10003; | | &#10003; |
-|RF011|A aplicação tem que solicitar que o usuário permita ela pegar as informações pessoais do google+.| &#10003; | &#10003; | &#10003; |
-|RF012|A aplicação tem que validar as informações do facebook.| &#10003; | &#10003; | &#10003; |
-|RF013|A aplicação tem que validar as informações do google+| &#10003; | | &#10003; |
-|RF014|O usuário tem que conseguir verificar o trajeto para o destino desejado.| &#10003; | &#10003; | &#10003; |
-|RF015|A aplicação tem que solicitar ao usuário que ele digite o trajeto do destino.| &#10003; | &#10003; | &#10003; |
-|RF016|A aplicação tem que solicitar ao usuário um ponto de partida da corrida.| &#10003; | &#10003; | &#10003; |
-|RF017|A aplicação tem que validar se o endereço do usuário existe| &#10003; | &#10003; | &#10003; | &#10003; | &#10003; |
-|RF018|A aplicação tem que avaliar endereços com o nome ou posição próximos ao que ele digitou e mostrar ao usuário.| &#10003; | &#10003; | &#10003; |
-|RF019|O usuário tem que receber dicas de lugares para que ele possa ir caso tenha digitado metade do endereço ou o endereço errado.| &#10003; | &#10003; | &#10003; | &#10003; | &#10003; |
-|RF020|A aplicação tem que solicitar ao usuário que ele possa pedir a viagem ou não.| &#10003; | &#10003; | &#10003; |
-|RF021|O usuário tem que ser capaz antes de confirmar a viagem ver o preço por tipo de carro.| &#10003; | &#10003; | &#10003; |
-|RF022|A aplicação tem que calcular a trajetória do usuário para cada tipo de carro disponível. E mostrar o preço ao usuário.| &#10003; | &#10003; | &#10003; |
-|RF023|A aplicação tem que calcular a trajetória do usuário para cada tipo de carro disponível. E mostrar o tempo ao usuário.| &#10003; | &#10003; | &#10003; |
-|RF024|O usuário tem que ser capaz de solicitar o carro desejado apertando na opção que lhe agradar.| &#10003; | 
-|RF025|A aplicação tem que solicitar a forma de pagamento antes da confirmação da viagem.| &#10003; | 
-|RF026|A aplicação tem que mostra as formas de pagamento para o usuário.| &#10003; | 
-|RF027|O usuário tem que escolher a forma de pagamento que mais lhe agrada.| &#10003; | 
-|RF028|A aplicação tem que solicitar dados do cartão caso a opção seja de cartão de crédito ou débito.| &#10003; | 
-|RF029|A aplicação tem que solicitar as informações necessárias da conta PayPal caso seja escolhida.| &#10003; | 
-|RF030|A aplicação tem que redirecionar para a página de aguardo de carros para caso o usuário escolha a opção dinheiro.| &#10003; | 
-|RF031|Caso a opção seja dinheiro o motorista será notificado e terá que ficar com conta dele a questão do troco.| &#10003; | 
-|RF032|A aplicação tem que validar os dados de cartão de crédito .| &#10003; | 
-|RF033|A aplicação tem que validar os dados da conta PayPal .| &#10003; | 
-|RF034|A aplicação tem que notificar o motorista caso a opção seja dinheiro.| &#10003;| 
-|RF035|A aplicação tem que notificar o motorista caso a opção seja cartão ou conta PayPal.| &#10003;| 
-|RF036|A aplicação tem que solicitar o motorista para a corrida especificada.| &#10003; | 
-|RF037|A aplicação tem que notificar os motoristas próximos da corrida solicitada.| &#10003; | 
-|RF038|A aplicação tem que solicitar para os motoristas que confirmem a corrida ou não.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF039|A aplicação tem que pegar as informações do motorista que está aceitou a corrida e mostrar ao usuário.| &#10003; | 
-|RF040|O usuário tem que se capaz de solicitar o cancelamento da corrida.| &#10003;| &#10003; |&#10003;| &#10003; |
-|RF041|O motorista tem que se capaz de solicitar o cancelamento da corrida.| &#10003;| &#10003; |&#10003;| &#10003; |
-|RF042|A aplicação tem que processar o cancelamento e passar ao usuário ou ao motorista.| &#10003;| &#10003; |&#10003;| &#10003; |
-|RF041|O usuário tem que ser capaz de dar justificativa para que o dinheiro da corrida seja devolvido.| &#10003;| &#10003; |&#10003;| &#10003; |
-|RF042|A aplicação tem que solicitar ao usuário que ele dê uma justificativa para o cancelamento| &#10003;| &#10003; |&#10003;| &#10003; |
-|RF043|A aplicação tem que validar se o motivo do cancelamento é valido ou não para devolver ou não o dinheiro| &#10003; | 
-|RF044|A aplicação ao final do trajeto traçado tem que perguntar a avaliação de 0 a 5 estrelas ao usuário sobre a viagem.| &#10003;| 
+| ID | Requisito | Técnica |
+| ---- | - | - | - | 
+|RF001| Realizar cadastro |  |
+|RF002| Efetuar login |  |
+|RF014| Verificar trajeto | |
+|RF015| Inserir destino | |
+|RF016| Inserir local de partida | |
+|RF018| Salvar locais recentes | |
+|RF021| Exibir valor do trajeto | |
+|RF022| Exibir valor do trajeto para outros tipos de carro | |
+|RF023| Exibir tempo estimado do trajeto | |
+|RF024| Selecionar tipo de carro | | 
+|RF025| Escolher entre formas de pagamento | | 
+|RF027| Adicionar nova forma de pagamento | | 
+|RF031| Notificar motorista da forma de pagamento utilizada | | 
+|RF036| Notificar motoristas próximos sobre uma nova corrida | |  
+|RF038| Confirmar corrida (Motorista) | |
+|RF039| Exibir dados do motorista | | 
+|RF040| Cancelar corrida antes do motorista chegar ao local de partida | |
+|RF041| Cancelar corrida em andamento | |
+|RF042| Notificar motorista do cancelamento | |
+|RF041| Exibir taxa de cancelamento | |
+|RF042| Reembolsar taxa de cancelamento | |
+|RF044| Avaliar motorista através de estrelas | | 
 |RF045|A aplicação ao final do trajeto traçado tem que perguntar a avaliação de 0 a 5 estrelas ao motorista sobre o passageiro.| &#10003;| 
 |RF046|O usuário tem que ser capaz de avaliar o motorista.| &#10003; | 
 |RF047|O motorista tem que ser capaz de avaliar o usuário.| &#10003; | 
@@ -185,3 +162,7 @@
 |RF183|Acessibilidade para deficientes.| &#10003; |&#10003;|
 |RF184|Integração com eventos.| &#10003; |&#10003;|
 |RF185|Parceria com eventos.| &#10003; |&#10003;|
+
+## Descrição
+
+ID 001 - Realizar Cadastro
