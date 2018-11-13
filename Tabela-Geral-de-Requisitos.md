@@ -17,48 +17,39 @@
 |RF038| Confirmar corrida (Motorista) | |
 |RF039| Exibir dados do motorista | | 
 |RF040| Cancelar corrida antes do motorista chegar ao local de partida | |
+|RF040| Cancelar corrida antes do motorista chegar ao local de partida (Motorista) | |
 |RF041| Cancelar corrida em andamento | |
 |RF042| Notificar motorista do cancelamento | |
 |RF041| Exibir taxa de cancelamento | |
 |RF042| Reembolsar taxa de cancelamento | |
-|RF044| Avaliar motorista através de estrelas | | 
-|RF045|A aplicação ao final do trajeto traçado tem que perguntar a avaliação de 0 a 5 estrelas ao motorista sobre o passageiro.| &#10003;| 
-|RF046|O usuário tem que ser capaz de avaliar o motorista.| &#10003; | 
-|RF047|O motorista tem que ser capaz de avaliar o usuário.| &#10003; | 
-|RF048|A aplicação tem que fazer a média das avaliações gerais e salvar no perfil do usuário.| &#10003; | 
-|RF049|A aplicação tem que fazer a média das avaliações gerais e salvar no perfil do motorista.| &#10003;| 
-|RF050|O usuário tem que solicitar mudanças no perfil dele.| &#10003; | 
-|RF051|O motorista tem que ser capaz de mudar suas configurações de perfil.| &#10003; | 
-|RF052|O motorista e o usuário tem que conseguir fazer as solicitações de mudanças de configurações gerais do app.| &#10003; | 
-|RF053|O usuário e o motorista tem que solicitar histórico de viagens.| &#10003; | |&#10003;| &#10003; |
-|RF054|A aplicação tem que conseguir guardar o histórico de viagens.| &#10003; | |&#10003;| &#10003; |
-|RF056|O motorista tem ser capaz de colocar seu plano de carreira dentro do app.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF057|A aplicação tem que ser capaz de calcular o plano de carreira do motorista a cada corrida.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF058|O usuário tem que se capaz de adicionar mais formas de pagamento.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF059|A aplicação tem que solicitar ao usuário caso queira para se tornar um motorista uber.| &#10003; | 
-|RF060|A aplicação tem que dar ao usuário a opção de resgatar cupom de desconto para outras corridas .| &#10003; | 
-|RF061|A aplicação tem que ser capaz de ver se o cupom está válido e se pode utilizá-lo para corridas.| &#10003; | 
-|RF062|A aplicação tem que fazer a solicitação dos dados do motorista para cadastro na uber.| &#10003; | 
-|RF063|A aplicação tem que validar as informações do motorista para ver se ele tá apto ou não a participar da empresa.| &#10003; | 
-|RF064|O futuro motorista ou não tem que saber o feedback da sua requisição para motorista.| &#10003; | 
-|RF065|É necessário que a localização do smartphone esteja ligada para fazer uso da funcionalidade principal do aplicativo.| &#10003; |
-|RF066|Ao abrir o aplicativo, a tela inicial deve ser o mapa mostrando onde o cliente está localizado e os carros da Uber disponíveis ao seu redor.| &#10003; |&#10003;
-|RF067|O aplicativo deve manter um histórico de destinos, para sugerir diretamente destinos que o cliente costuma ir.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF068|Na tela inicial, deve haver um campo para escrever o destino para qual o cliente deseja se deslocar.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF069|Ao selecionar um destino deve ser mostrado ao cliente os tipos de carros disponíveis, o valor da corrida para o carro padrão e o método de pagamento que o cliente está utilizando, além do botão de confirmar viagem.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF070|Os diferentes carros disponíveis devem ser UberX, UberSelect, UberBlack e UberBag.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF071|O aplicativo deve mostrar mensagens exibindo a flutuação dos preços, conforme o horário e o número de carros disponíveis ao redor.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF072|Ao selecionar um tipo de carro deve ser exibido uma breve descrição de qual seu diferencial.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF073|Ao selecionar um tipo de carro deve ser exibido o valor da viagem e o tempo para chegar ao destino.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF074|Ao selecionar um tipo de carro deve ser verificada a disponibilidade deste nas redondezas, caso nenhum seja encontrado, não é possível confirmar a viagem.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF075|Ao realizar um swipe para cima na tela inicial o cliente deverá ser levado a uma tela de mensagens, contendo avisos e dicas da Uber.| &#10003; |
-|RF076|O menu “Viagens com desconto” deve conter o código promocional do usuário para que ele compartilhe com novos clientes, gerando desconto para ambos.| &#10003; |
-|RF077|Ao clicar nas três barras na parte de cima do mapa, o menu lateral deve abrir.| &#10003; |
-|RF078|O menu lateral deve conter, o nome do cliente, sua média de avaliações e versão do aplicativo| &#10003; |
-|RF079|O menu lateral deve conter os botões “Suas viagens”, “Ajuda”, “Pagamento”, “Viagens com desconto” e “Configurações”.| &#10003; |
-|RF080|O menu lateral deve conter propagandas de outros serviços Uber, como o UberEats e o UberDriver| &#10003; |
-|RF081|A aba “Suas viagens” deve conter um histórico de viagens feitas, exibindo o trajeto, o horário da realização da viagem, o carro usado e o valor pago.| &#10003; |
-|RF082|Ao clicar em uma viagem feita o usuário deve ser deslocado a uma aba de detalhes da viagem, exibindo o exibindo o trajeto, o horário da realização da viagem, o carro usado, valor pago, nome do motorista, a avaliação que o cliente deu a ele e o endereço completo do local inicial e destino.| &#10003; |
+|RF044| Avaliar motorista através de estrelas | |
+|RF044| Avaliar passageiro através de estrelas (Motorista) | |
+|RF048| Recalcular média de avaliações do passageiro | | 
+|RF049| Recalcular média de avaliações do motorista (Motorista) | | 
+|RF050| Editar perfil do passageiro | | 
+|RF051| Editar perfil do motorista | | 
+|RF053| Visualizar histórico de viagens | |
+|RF056| Inserir plano de carreira | |
+|RF057| Recalcular plano de carreira a cada corrida | |
+|RF060| Resgatar cupom de desconto | | 
+|RF061| A aplicação tem que ser capaz de ver se o cupom está válido e se pode utilizá-lo para corridas.| &#10003; |  
+|RF063| Validar as informações do motorista | |
+|RF064| O futuro motorista ou não tem que saber o feedback da sua requisição para motorista.| &#10003; | 
+|RF065| Gerenciar configurações de privacidade | |
+|RF066| Exibir localização atual | |
+|RF066| Exibir carros da Uber disponíveis nas redondezas | |
+|RF071| Exibir a flutuação de preços | |
+|RF072| Exibir descrição do tipo de carro selecionado | |
+|RF073| Ao selecionar um tipo de carro deve ser exibido o valor da viagem e o tempo para chegar ao destino.| &#10003; | &#10003; |&#10003;| &#10003; |
+|RF074| Ao selecionar um tipo de carro deve ser verificada a disponibilidade deste nas redondezas, caso nenhum seja encontrado, não é possível confirmar a viagem.| &#10003; | &#10003; |&#10003;| &#10003; |
+|RF075| Ao realizar um swipe para cima na tela inicial o cliente deverá ser levado a uma tela de mensagens, contendo avisos e dicas da Uber.| &#10003; |
+|RF076| O menu “Viagens com desconto” deve conter o código promocional do usuário para que ele compartilhe com novos clientes, gerando desconto para ambos.| &#10003; |
+|RF077| Ao clicar nas três barras na parte de cima do mapa, o menu lateral deve abrir.| &#10003; |
+|RF078| O menu lateral deve conter, o nome do cliente, sua média de avaliações e versão do aplicativo| &#10003; |
+|RF079| O menu lateral deve conter os botões “Suas viagens”, “Ajuda”, “Pagamento”, “Viagens com desconto” e “Configurações”.| &#10003; |
+|RF080| O menu lateral deve conter propagandas de outros serviços Uber, como o UberEats e o UberDriver| &#10003; |
+|RF081| A aba “Suas viagens” deve conter um histórico de viagens feitas, exibindo o trajeto, o horário da realização da viagem, o carro usado e o valor pago.| &#10003; |
+|RF082| Ao clicar em uma viagem feita o usuário deve ser deslocado a uma aba de detalhes da viagem, exibindo o exibindo o trajeto, o horário da realização da viagem, o carro usado, valor pago, nome do motorista, a avaliação que o cliente deu a ele e o endereço completo do local inicial e destino.| &#10003; |
 |RF083|“Detalhes da viagem” deve conter uma aba de “Ajuda” e outra de “Recibo”.| &#10003; |
 |RF084|A aba de ajuda contida em “Detalhes da viagem” deve apresentar as seguintes opções, “Eu me envolvi em um acidente”, “Revisão de valores ou taxas”, “Itens perdidos”, “Opiniões sobre o motorista”, “Opiniões sobre o veículo” e “Tive outro problema”.| &#10003; |
 |RF085|A aba Recibo contida em “Detalhes da Viagem” deve apresentar as seguintes informações, “Preço da viagem”, “Subtotal”, “Regulação Distrital”, “Pedágios, cobranças extras e taxas”, “Total” e qual foi o método de pagamento utilizado.| &#10003; |
