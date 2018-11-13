@@ -2,16 +2,16 @@
 | ---- | - | - |
 |RF001| Realizar cadastro |  |
 |RF002| Efetuar login |  |
-|RF003| Verificar trajeto | |
-|RF004| Inserir destino | |
+|RF003| Editar o perfil de usuário | | 
+|RF004| Exluir a conta do usuário | |
 |RF005| Inserir local de partida | |
-|RF006| Salvar locais recentes | |
-|RF007| Exibir valor do trajeto | |
+|RF006| Inserir destino | | 
+|RF007| Salvar locais recentes | | 
 |RF008| Exibir valor do trajeto para outros tipos de carro | |
 |RF009| Exibir tempo estimado do trajeto | |
 |RF010| Selecionar tipo de carro | | 
 |RF011| Escolher entre formas de pagamento | | 
-|RF012| Adicionar nova forma de pagamento | | 
+|RF012| Exibir valor do trajeto | |
 |RF013| Notificar motorista da forma de pagamento utilizada | | 
 |RF014| Notificar motoristas próximos sobre uma nova corrida | |  
 |RF015| Confirmar corrida (Motorista) | |
@@ -73,7 +73,7 @@
 |RF071| Visualizar informações legais do aplicativo| |
 |RF072| Visualizar detalhes da viagem | |
 |RF073| Visualizar viagens agendadas | |
-|RF074| Editar o perfil de usuário | |
+|RF074| Verificar trajeto | |
 |RF075| Salvar localizações específicas | |
 |RF076| Adicionar contatos de segurança | |
 |RF077| Compartilhar localização com a Uber | |
@@ -81,7 +81,7 @@
 |RF079| Permitir sincronização dos contatos do telefone com o aplicativo | |
 |RF080| Alterar preferências das notificações | |
 |RF081| Sincronizar o calendário do celular com o aplicativo | |
-|RF082| Exluir a conta do usuário | |
+|RF082| Adicionar nova forma de pagamento | | 
 |RF083| Mostrar opções de embarque em locais de muito movimento | |
 
 ## Descrição
