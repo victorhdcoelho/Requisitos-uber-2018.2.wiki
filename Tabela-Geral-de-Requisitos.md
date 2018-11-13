@@ -81,9 +81,9 @@
 |RF077| Compartilhar localização em tempo real com o motorista | | AP |
 |RF078| Permitir sincronização dos contatos do telefone com o aplicativo | | AP |
 
-* M - Presente no aplicativo do Motorista
-* P - Presente no aplicativo do Passageiro
-* P e M - Presente no aplicativo do Passageiro e do Motorista
+* AM - Presente no aplicativo do Motorista
+* AP - Presente no aplicativo do Passageiro
+* AP e AM - Presente no aplicativo do Passageiro e do Motorista
 
 ## Descrição
 
