@@ -1,6 +1,6 @@
 ## Tabela Geral de Requisitos
 
-| ID | Requisito | Técnica | Papel |
+| ID | Requisito | Técnica | Presente no |
 | ---- | - | - | - |
 |RF001| Realizar cadastro |  | P e M |
 |RF002| Efetuar login |  | P e M |
