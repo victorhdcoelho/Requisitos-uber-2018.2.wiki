@@ -32,9 +32,8 @@
 |RF056| Inserir plano de carreira | |
 |RF057| Recalcular plano de carreira a cada corrida | |
 |RF060| Resgatar cupom de desconto | | 
-|RF061| A aplicação tem que ser capaz de ver se o cupom está válido e se pode utilizá-lo para corridas.| &#10003; |  
-|RF063| Validar as informações do motorista | |
-|RF064| O futuro motorista ou não tem que saber o feedback da sua requisição para motorista.| &#10003; | 
+|RF061| Validar cupom de desconto | |  
+|RF063| Validar as informações do motorista | | 
 |RF065| Gerenciar configurações de privacidade | |
 |RF066| Exibir localização atual | |
 |RF066| Exibir carros da Uber disponíveis nas redondezas | |
@@ -57,11 +56,7 @@
 |RF093| Gerenciar configurações de privacidade.| |
 |RF094| Deslogar do aplicativo | |
 |RF105| Reportar bug | |
-|RF106| Opção para retirar alguma Forma de Pagamentos, se o usuário desejar retirar aquela opção de pagamento assinada anteriormente.| &#10003;|
-|RF107| Simular um pagamento, para que o usuário possa realizar uma simulaçao de preços, saldo em conta, aceitação do cartão.| &#10003;|
-|RF108| Alocar todo conteúdo relacionado ao pagamento em um só menu, de modo que seja intuitivo e fácil de se localizar.| &#10003; | &#10003;|
-|RF109| Mostrar o custos que gera o valor final, para que o usuário possa avaliar o serviço.| &#10003; | &#10003;|
-|RF110| Adicionar extratos de viagens também no menu de Pagamentos| &#10003; | &#10003;|
+|RF106| Remover forma de pagamento | |
 |RF111| O aplicativo tem que apresentar o sistema de GPS e Mapa para sua localização e a do usuário quando solicitado| &#10003; |&#10003;|
 |RF112| O aplicativo tem que apresentar várias formas de pagamento de modo que seja de fácil execução e desempenho rápido| &#10003; |&#10003;|
 |RF113| Os requisitos minímos do carro do Motorista UBER padrão deve ter 5 assentos, 4 portas e ar condicionado| &#10003; |&#10003;|
