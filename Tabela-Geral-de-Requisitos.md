@@ -43,56 +43,41 @@
 |RF074| Confirmar viagem | |
 |RF075| Exibir tela de mensagens | |
 |RF076| Compartilhar código promocional | |
-|RF077| Ao clicar nas três barras na parte de cima do mapa, o menu lateral deve abrir.| &#10003; |
-|RF078| O menu lateral deve conter, o nome do cliente, sua média de avaliações e versão do aplicativo| &#10003; |
-|RF079| O menu lateral deve conter os botões “Suas viagens”, “Ajuda”, “Pagamento”, “Viagens com desconto” e “Configurações”.| &#10003; |
-|RF080| O menu lateral deve conter propagandas de outros serviços Uber, como o UberEats e o UberDriver| &#10003; |
-|RF081| A aba “Suas viagens” deve conter um histórico de viagens feitas, exibindo o trajeto, o horário da realização da viagem, o carro usado e o valor pago.| &#10003; |
-|RF082| Ao clicar em uma viagem feita o usuário deve ser deslocado a uma aba de detalhes da viagem, exibindo o exibindo o trajeto, o horário da realização da viagem, o carro usado, valor pago, nome do motorista, a avaliação que o cliente deu a ele e o endereço completo do local inicial e destino.| &#10003; |
-|RF083|“Detalhes da viagem” deve conter uma aba de “Ajuda” e outra de “Recibo”.| &#10003; |
-|RF084|A aba de ajuda contida em “Detalhes da viagem” deve apresentar as seguintes opções, “Eu me envolvi em um acidente”, “Revisão de valores ou taxas”, “Itens perdidos”, “Opiniões sobre o motorista”, “Opiniões sobre o veículo” e “Tive outro problema”.| &#10003; |
-|RF085|A aba Recibo contida em “Detalhes da Viagem” deve apresentar as seguintes informações, “Preço da viagem”, “Subtotal”, “Regulação Distrital”, “Pedágios, cobranças extras e taxas”, “Total” e qual foi o método de pagamento utilizado.| &#10003; |
-|RF086|O menu “Pagamento” deve conter as formas de pagamento armazenadas e uma opção para adicionar nova forma de pagamento.| &#10003; |
-|RF087|O menu “Pagamento” deve conter perfis de usuário e a opção de adicionar um novo perfil de usuário.| &#10003; |&#10003;
-|RF088|O menu “Pagamento” deve conter uma opção de recompensas dando dicas de promoções da Uber com parceiras.| &#10003; |
-|RF089|O menu “Pagamento” deve conter uma opção para que o usuário insira um código promocional.| &#10003; |
-|RF090|O menu “Configurações” deve conter as seguintes informações: Nome do usuário, celular e e-mail.| &#10003; |&#10003;
-|RF091|O menu “Configurações” deve conter uma opção para gerenciar contatos de confiança.|&#10003; |
-|RF092|O menu “Configurações” deve conter uma opção para configurar perfil familiar.| &#10003;
-|RF093|O menu “Configurações” deve conter uma opção para gerenciar privacidade.| &#10003;
-|RF094|O menu “Configurações” deve conter um botão para se deslogar do aplicativo.| &#10003; |
-|RF95|Bitcoin como mais uma Forma de Pagamento| &#10003;|
-|RF96|Implementar outros meios de pagamento, aumentar as opções do usuário| &#10003;|
-|RF97|Crédito/Débito no Evento em que o usuário estiver presente, adicionar o preço do uber na comanda do evento em que o usuário estiver frequentando.| &#10003;|
-|RF98|Extra de código promocional| &#10003;|
-|RF99|Fazer mais promoções| &#10003;|
-|RF100|Implementar Pacotes de Promoções| &#10003;|
-|RF101|Implementar Pacotes de Fidelização| &#10003;|
-|RF102|Implementar Único pagamento Ida/Volta|  &#10003;|
-|RF103|Adicionar Mais Gerenciadores de Pagamentos| &#10003;|
-|RF104|SAC para Pagamentos, auxiliar nas dificuldades dos usuários| &#10003;|
-|RF105|Opção de relatar erro mais visível, de modo que seja fácil para o usuário reportar um erro.| &#10003;|
-|RF106|Opção para retirar alguma Forma de Pagamentos, se o usuário desejar retirar aquela opção de pagamento assinada anteriormente.| &#10003;|
-|RF107|Simular um pagamento, para que o usuário possa realizar uma simulaçao de preços, saldo em conta, aceitação do cartão.| &#10003;|
-|RF108|Alocar todo conteúdo relacionado ao pagamento em um só menu, de modo que seja intuitivo e fácil de se localizar.| &#10003; | &#10003;|
-|RF109|Mostrar o custos que gera o valor final, para que o usuário possa avaliar o serviço.| &#10003; | &#10003;|
-|RF110|Adicionar extratos de viagens também no menu de Pagamentos| &#10003; | &#10003;|
-|RF111|O aplicativo tem que apresentar o sistema de GPS e Mapa para sua localização e a do usuário quando solicitado| &#10003; |&#10003;|
-|RF112|O aplicativo tem que apresentar várias formas de pagamento de modo que seja de fácil execução e desempenho rápido| &#10003; |&#10003;|
-|RF113|Os requisitos minímos do carro do Motorista UBER padrão deve ter 5 assentos, 4 portas e ar condicionado| &#10003; |&#10003;|
-|RF114|O aplicativo deve ter um bom chat de conversas rápidas entre o passageiro e o motorista apenas para se comunicarem caso tenha algum problema| &#10003; |&#10003;|
-|RF115|O aplicativo deve oferecer um sistema de auxílio ao motorista e tutorias a utilização do programa| &#10003; |&#10003;|
-|RF116|O aplicativo poderia aceitar outras formas de pagamento além de dinheiro e cartões de débito/crédito| &#10003; |&#10003;|
-|RF117|A empresa UBER poderia compensar os motoristas dedicados e exemplares com premiações e assim incentivar outros motoristas| &#10003; |&#10003;|
-|RF118|O aplicativo poderia apresentar o histórico de transações do Motorista a empresa UBER em meses e anos| &#10003; |&#10003;|
-|RF119|Os métodos para avaliação da Premiação seria pelo Ranking de corridas, avalição e tempo trabalhado (anos)| &#10003; |&#10003;|
-|RF120|A UBER poderia trabalhar com outras formas de transporte rápido como ônibus e motos| &#10003; |&#10003;|
-|RF121|Poderia informar para o motorista qual a forma de pagamento do usuário antes da corrida| &#10003; |&#10003;|
-|RF122|Deve haver um sistema de posição global| &#10003; |&#10003;|
-|RF123|Deve ser possível navegar pelo GPS| &#10003; |&#10003;|
-|RF124|Deve ser possível ver minha localização atual no GPS do aplicativo| &#10003; |&#10003;|
-|RF125|Deve ser possível retornar para minha localização atual com apenas um clique| &#10003; |&#10003;|
-|RF126|Deve ser possível ver, no gps do aplicativo, os veículos de ubers disponíveis, em tempo real| &#10003; |&#10003;|
+|RF077| Exibir menu lateral | |
+|RF080| Exibir propagandas de outros serviços Uber, como o UberEats e o UberDriver | |
+|RF083| Exibir recibo da viagem | |
+|RF083| Reportar acidente | |
+|RF083| Revisar valores | |
+|RF083| Reportar item perdido | |
+|RF087| Adicionar um novo perfil de usuário | |
+|RF088| Exibir promoções da Uber com parceiras | |
+|RF090| O menu “Configurações” deve conter as seguintes informações: Nome do usuário, celular e e-mail. | |
+|RF091| Gerenciar contatos de confiança | |
+|RF092| Configurar perfil familiar | |
+|RF093| Gerenciar configurações de privacidade.| |
+|RF094| Deslogar do aplicativo | |
+|RF105| Reportar bug | |
+|RF106| Opção para retirar alguma Forma de Pagamentos, se o usuário desejar retirar aquela opção de pagamento assinada anteriormente.| &#10003;|
+|RF107| Simular um pagamento, para que o usuário possa realizar uma simulaçao de preços, saldo em conta, aceitação do cartão.| &#10003;|
+|RF108| Alocar todo conteúdo relacionado ao pagamento em um só menu, de modo que seja intuitivo e fácil de se localizar.| &#10003; | &#10003;|
+|RF109| Mostrar o custos que gera o valor final, para que o usuário possa avaliar o serviço.| &#10003; | &#10003;|
+|RF110| Adicionar extratos de viagens também no menu de Pagamentos| &#10003; | &#10003;|
+|RF111| O aplicativo tem que apresentar o sistema de GPS e Mapa para sua localização e a do usuário quando solicitado| &#10003; |&#10003;|
+|RF112| O aplicativo tem que apresentar várias formas de pagamento de modo que seja de fácil execução e desempenho rápido| &#10003; |&#10003;|
+|RF113| Os requisitos minímos do carro do Motorista UBER padrão deve ter 5 assentos, 4 portas e ar condicionado| &#10003; |&#10003;|
+|RF114| O aplicativo deve ter um bom chat de conversas rápidas entre o passageiro e o motorista apenas para se comunicarem caso tenha algum problema| &#10003; |&#10003;|
+|RF115| O aplicativo deve oferecer um sistema de auxílio ao motorista e tutorias a utilização do programa| &#10003; |&#10003;|
+|RF116| O aplicativo poderia aceitar outras formas de pagamento além de dinheiro e cartões de débito/crédito| &#10003; |&#10003;|
+|RF117| A empresa UBER poderia compensar os motoristas dedicados e exemplares com premiações e assim incentivar outros motoristas| &#10003; |&#10003;|
+|RF118| O aplicativo poderia apresentar o histórico de transações do Motorista a empresa UBER em meses e anos| &#10003; |&#10003;|
+|RF119| Os métodos para avaliação da Premiação seria pelo Ranking de corridas, avalição e tempo trabalhado (anos)| &#10003; |&#10003;|
+|RF120| A UBER poderia trabalhar com outras formas de transporte rápido como ônibus e motos| &#10003; |&#10003;|
+|RF121| Poderia informar para o motorista qual a forma de pagamento do usuário antes da corrida| &#10003; |&#10003;|
+|RF122| Deve haver um sistema de posição global| &#10003; |&#10003;|
+|RF123| Deve ser possível navegar pelo GPS| &#10003; |&#10003;|
+|RF124| Deve ser possível ver minha localização atual no GPS do aplicativo| &#10003; |&#10003;|
+|RF125| Deve ser possível retornar para minha localização atual com apenas um clique| &#10003; |&#10003;|
+|RF126| Deve ser possível ver, no gps do aplicativo, os veículos de ubers disponíveis, em tempo real| &#10003; |&#10003;|
 |RF127|Deve ser possível solicitar uma viagem para uma localização específica| &#10003; |&#10003;|
 |RF128|Deve ser possível selecionar localizações de viagens recentes, para agilizar o processo| &#10003; |&#10003;|
 |RF129|Deve ser possível olhar o preço da viagem antes de aceitá-la| &#10003; |&#10003;|
