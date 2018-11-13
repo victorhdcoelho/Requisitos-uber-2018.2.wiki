@@ -43,14 +43,13 @@
 |RF075| Exibir tela de mensagens | |
 |RF076| Compartilhar código promocional | |
 |RF077| Exibir menu lateral | |
-|RF080| Exibir propagandas de outros serviços Uber, como o UberEats e o UberDriver | |
+|RF080| Exibir propagandas de outros serviços Uber | |
 |RF083| Exibir recibo da viagem | |
 |RF083| Reportar acidente | |
 |RF083| Revisar valores | |
 |RF083| Reportar item perdido | |
 |RF087| Adicionar um novo perfil de usuário | |
 |RF088| Exibir promoções da Uber com parceiras | |
-|RF090| O menu “Configurações” deve conter as seguintes informações: Nome do usuário, celular e e-mail. | |
 |RF091| Gerenciar contatos de confiança | |
 |RF092| Configurar perfil familiar | |
 |RF093| Gerenciar configurações de privacidade.| |
