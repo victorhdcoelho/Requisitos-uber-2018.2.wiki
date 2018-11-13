@@ -40,10 +40,9 @@
 |RF066| Exibir carros da Uber disponíveis nas redondezas | |
 |RF071| Exibir a flutuação de preços | |
 |RF072| Exibir descrição do tipo de carro selecionado | |
-|RF073| Ao selecionar um tipo de carro deve ser exibido o valor da viagem e o tempo para chegar ao destino.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF074| Ao selecionar um tipo de carro deve ser verificada a disponibilidade deste nas redondezas, caso nenhum seja encontrado, não é possível confirmar a viagem.| &#10003; | &#10003; |&#10003;| &#10003; |
-|RF075| Ao realizar um swipe para cima na tela inicial o cliente deverá ser levado a uma tela de mensagens, contendo avisos e dicas da Uber.| &#10003; |
-|RF076| O menu “Viagens com desconto” deve conter o código promocional do usuário para que ele compartilhe com novos clientes, gerando desconto para ambos.| &#10003; |
+|RF074| Confirmar viagem | |
+|RF075| Exibir tela de mensagens | |
+|RF076| Compartilhar código promocional | |
 |RF077| Ao clicar nas três barras na parte de cima do mapa, o menu lateral deve abrir.| &#10003; |
 |RF078| O menu lateral deve conter, o nome do cliente, sua média de avaliações e versão do aplicativo| &#10003; |
 |RF079| O menu lateral deve conter os botões “Suas viagens”, “Ajuda”, “Pagamento”, “Viagens com desconto” e “Configurações”.| &#10003; |
