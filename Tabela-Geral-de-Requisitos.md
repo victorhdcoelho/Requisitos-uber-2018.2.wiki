@@ -51,60 +51,28 @@
 |RF087| Adicionar um novo perfil de usuário | |
 |RF088| Exibir promoções da Uber com parceiras | |
 |RF091| Gerenciar contatos de confiança | |
-|RF092| Configurar perfil familiar | |
+|RF092| Criar perfil familiar | |
+|RF092| Gerenciar perfil familiar | |
 |RF093| Gerenciar configurações de privacidade.| |
 |RF094| Deslogar do aplicativo | |
 |RF105| Reportar bug | |
 |RF106| Remover forma de pagamento | |
-|RF111| O aplicativo tem que apresentar o sistema de GPS e Mapa para sua localização e a do usuário quando solicitado| &#10003; |&#10003;|
-|RF112| O aplicativo tem que apresentar várias formas de pagamento de modo que seja de fácil execução e desempenho rápido| &#10003; |&#10003;|
-|RF113| Os requisitos minímos do carro do Motorista UBER padrão deve ter 5 assentos, 4 portas e ar condicionado| &#10003; |&#10003;|
-|RF114| O aplicativo deve ter um bom chat de conversas rápidas entre o passageiro e o motorista apenas para se comunicarem caso tenha algum problema| &#10003; |&#10003;|
-|RF115| O aplicativo deve oferecer um sistema de auxílio ao motorista e tutorias a utilização do programa| &#10003; |&#10003;|
-|RF116| O aplicativo poderia aceitar outras formas de pagamento além de dinheiro e cartões de débito/crédito| &#10003; |&#10003;|
-|RF117| A empresa UBER poderia compensar os motoristas dedicados e exemplares com premiações e assim incentivar outros motoristas| &#10003; |&#10003;|
-|RF118| O aplicativo poderia apresentar o histórico de transações do Motorista a empresa UBER em meses e anos| &#10003; |&#10003;|
-|RF119| Os métodos para avaliação da Premiação seria pelo Ranking de corridas, avalição e tempo trabalhado (anos)| &#10003; |&#10003;|
-|RF120| A UBER poderia trabalhar com outras formas de transporte rápido como ônibus e motos| &#10003; |&#10003;|
-|RF121| Poderia informar para o motorista qual a forma de pagamento do usuário antes da corrida| &#10003; |&#10003;|
-|RF122| Deve haver um sistema de posição global| &#10003; |&#10003;|
-|RF123| Deve ser possível navegar pelo GPS| &#10003; |&#10003;|
-|RF124| Deve ser possível ver minha localização atual no GPS do aplicativo| &#10003; |&#10003;|
-|RF125| Deve ser possível retornar para minha localização atual com apenas um clique| &#10003; |&#10003;|
-|RF126| Deve ser possível ver, no gps do aplicativo, os veículos de ubers disponíveis, em tempo real| &#10003; |&#10003;|
-|RF127|Deve ser possível solicitar uma viagem para uma localização específica| &#10003; |&#10003;|
-|RF128|Deve ser possível selecionar localizações de viagens recentes, para agilizar o processo| &#10003; |&#10003;|
-|RF129|Deve ser possível olhar o preço da viagem antes de aceitá-la| &#10003; |&#10003;|
-|RF130|Deve ser possível escolher o tipo do veículo em que se quer viajar| &#10003; |&#10003;|
-|RF131|Deve ser possível analisar os dados do motorista e do carro solicitado pelo aplicativo| &#10003; |&#10003;|
-|RF132|Deve ser possível escolher o modo de pagamento antes de confirmar a viagem| &#10003; |&#10003;|
-|RF133|Deve ser possível ver o tempo estimado e a distancia até o destino| &#10003; |&#10003;|
-|RF134|Deve ser possível me comunicar com o motorista pelo aplicativo| &#10003; |&#10003;|
-|RF135|Deve ser possível ver a localização do carro do motorista em tempo real| &#10003; |&#10003;|
-|RF136|Deve ser possível avaliar o motorista de 1 a 5 estrelas| &#10003; |&#10003;|
-|RF137|Deve ser possível dar o feedback sobre o motorista para a uber| &#10003; |&#10003;|
-|RF138|Deve ser possível fazer um elogio ao motorista| &#10003; |&#10003;|
-|RF139|Deve ser possível dar uma gorjeta ao motorista| &#10003; |&#10003;|
-|RF140|Deve haver um menu lateral com as demais informações do aplicativo| &#10003; |&#10003;|
-|RF141|Deve ser possível ver a média das avaliações no menu lateral| &#10003;| &#10003; | &#10003; |
-|RF142|Deve aparecer a foto de perfil no menu lateral|&#10003;| &#10003; | &#10003; |
-|RF143|Deve haver uma mensagem incentivando o cliente a se tornar um motorista de uber| &#10003; |&#10003;|
-|RF144|Deve haver titulos direcionando para o historico de viagens, para o guia de ajuda, para a configuração das formas de pagamento, para o guia de viagens com desconto e para as configurações em geral| &#10003; |&#10003;|
-|RF145|Deve haver um título direcionando para uma propaganda do uber eats| &#10003; |&#10003;|
-|RF146|Deve haver um título direcionando para as informações legais do aplicativo| &#10003; |&#10003;|
-|RF147|Deve ser possível ver todas viagens já feitas| &#10003; |&#10003;|
-|RF148|Deve ser possível selecionar uma viagem para ver os detalhes desta| &#10003; |&#10003;|
-|RF149|Nos detalhes da viagem deve ser possível ver o caminho percorrido, data, horário, valor da viagem, avaliação dada ao motorista, uma aba de ajuda e um recibo com todos os valores cobrados pela uber| &#10003; |&#10003;|
-|RF150|Deve ser possível ver todas as viagens agendadas| &#10003; |&#10003;|
-|RF151|Deve ser possível ver as viagens feitas com perfil familiar| &#10003; |&#10003;|
-|RF152|Deve ser possível relatar um problema sobre a última viagem| &#10003; |&#10003;|
-|RF153|Deve redirecionar para problemas específicos: revisão do valor de viagens, opções de conta e pagamento, o guia da uber, cadastrando, outros problemas, acessibilidade| &#10003; |&#10003;|
-|RF154|Deve ser possível escolher as formas de pagamento, entre cartão de crédito ou débito, dinheiro, paypal, uber pré-pago| &#10003; |&#10003;|
-|RF155|Deve ser possível cadastrar mais de uma forma de pagamento| &#10003; |&#10003;|
-|RF156|Deve ser possível criar perfis de usuários com preferências de pagamento para cada perfil| &#10003; |&#10003;|
-|RF157|Deve ser possível adicionar códigos promocionais| &#10003; |&#10003;|
-|RF158|Deve ser possível compartilhar o código promocional do usuário em diversas plataformas para ganhar cupons de desconto| &#10003; |&#10003;|
-|RF159|Deve ser possível compartilhar o código promocional do usuário diretamente com o what’s app| &#10003; |&#10003;|
+|RF115| Exibir dicas e tutoriais do aplicativo | |
+|RF123| Navegar pelo mapa | |
+|RF124| Ver minha localização atual no mapa do aplicativo| |
+|RF125| Retornar para minha localização atual | |
+|RF127| Solicitar viagem | |
+|RF131| Ver os dados do motorista e do carro solicitado pelo aplicativo| |
+|RF134| Falar com o motorista pelo aplicativo| |
+|RF135| Ver a localização do carro do motorista em tempo real | |
+|RF137| Dar feedback sobre o motorista | |
+|RF138| Fazer um elogio ao motorista | |
+|RF139| Dar gorjeta ao motorista| |
+|RF141| Visualizar a média das avaliações | |
+|RF142| Visualizar foto de perfil | |
+|RF146| Visualizar informações legais do aplicativo| |
+|RF148| Visualizar detalhes da viagem | |
+|RF150| Visualizar viagens agendadas| |
 |RF160|Deve ser possível editar o perfil de usuário| &#10003; |&#10003;|
 |RF161|Deve ser possível salvar localizações específicas para facilitar seu acesso| &#10003; |&#10003;|
 |RF162|Deve ser possível adicionar contatos de segurança, para que estes acompanhem suas viagens com a Uber| &#10003;| &#10003; | &#10003; |
