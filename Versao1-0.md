@@ -17,8 +17,8 @@
 ### RP005 - Uber eats
 ![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1/Uber_eats_1.jpg)
 ### RP006 - Uber motorista
-![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1/Uber_motorista_1.jpg)
+![](https://image.ibb.co/mZKPyL/Richpicture-Aplicativo-Motorista-V-0-1.jpg)
 ### RP007 - Uber passageiro
 ![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1/Uber_passageiro_1.png)
 ### RP006 V2 - Aplicativo Motorista
-![](https://image.ibb.co/mZKPyL/Richpicture-Aplicativo-Motorista-V-0-1.jpg)
+![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/docs/RichPicture/versao1/Uber_motorista_1.jpg)
