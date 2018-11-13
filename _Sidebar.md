@@ -12,11 +12,12 @@
 
 ### [Elicitação]()
 
-* [Questionário]()
+* [Questionário](Questionário)
 * [Storytelling]()
 * [Observação]()
 * [Introspecção]()
 * [Entrevista]()
+* [Brainstorming]()
 * [Tabela Geral de Requisitos](Tabela-Geral-de-Requisitos)
 
 ***
