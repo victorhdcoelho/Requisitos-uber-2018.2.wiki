@@ -15,9 +15,9 @@
 * [Questionário](Questionário)
 * [Storytelling](StoryTelling)
 * [Observação](Observacao)
-* [Introspecção]()
-* [Entrevista]()
-* [Brainstorming]()
+* [Introspecção](Introspecção)
+* [Entrevista](Entrevista)
+* [Brainstorming](Brainstorming)
 * [Tabela Geral de Requisitos](Tabela-Geral-de-Requisitos)
 
 ***
