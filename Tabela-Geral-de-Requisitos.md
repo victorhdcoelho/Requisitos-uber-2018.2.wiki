@@ -81,5 +81,7 @@
 |RF077| Compartilhar localização em tempo real com o motorista | | P |
 |RF078| Permitir sincronização dos contatos do telefone com o aplicativo | | P |
 
+* M - Motorista / P - Passageiro
+
 ## Descrição
 
