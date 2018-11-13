@@ -1,7 +1,7 @@
 ## Tabela Geral de Requisitos
 
 | ID | Requisito | Técnica | Papel |
-| ---- | - | - |
+| ---- | - | - | - |
 |RF001| Realizar cadastro |  | P e M |
 |RF002| Efetuar login |  | P e M |
 |RF003| Editar o perfil de usuário | | P e M |
