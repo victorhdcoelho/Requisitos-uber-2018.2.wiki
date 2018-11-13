@@ -17,6 +17,7 @@
 * [Observação]()
 * [Introspecção]()
 * [Entrevista]()
+* [Tabela Geral de Requisitos](Tabela-Geral-de-Requisitos)
 
 ***
 
