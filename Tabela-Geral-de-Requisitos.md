@@ -1,5 +1,5 @@
 | ID | Requisito | Técnica |
-| ---- | - | - | - | 
+| ---- | - | - |
 |RF001| Realizar cadastro |  |
 |RF002| Efetuar login |  |
 |RF014| Verificar trajeto | |
