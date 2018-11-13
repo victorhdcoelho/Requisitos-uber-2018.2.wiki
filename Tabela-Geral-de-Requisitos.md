@@ -72,33 +72,17 @@
 |RF142| Visualizar foto de perfil | |
 |RF146| Visualizar informações legais do aplicativo| |
 |RF148| Visualizar detalhes da viagem | |
-|RF150| Visualizar viagens agendadas| |
-|RF160|Deve ser possível editar o perfil de usuário| &#10003; |&#10003;|
-|RF161|Deve ser possível salvar localizações específicas para facilitar seu acesso| &#10003; |&#10003;|
-|RF162|Deve ser possível adicionar contatos de segurança, para que estes acompanhem suas viagens com a Uber| &#10003;| &#10003; | &#10003; |
-|RF163|Deve ser possível configurar o perfil familiar|&#10003;|
-|RF164|Deve ser possível configurar a privacidade das informações compartilhadas com a Uber| &#10003; |&#10003;|
-|RF165|Deve ser possível realizar o logout da aplicação| &#10003; |&#10003;|
-|RF166|Deve ser possível permitir ou não o compartilhamento da localização com a Uber| &#10003; |&#10003;|
-|RF167|Deve ser possível permitir ou não o compartilhanento da localização em tempo real com o motorista| &#10003; |&#10003;|
-|RF168|Deve ser possível permitir ou não a sincronização dos contatos do telefone com o aplicativo (não existe mais)| &#10003; |&#10003;|
-|RF169|Deve ser possível alterar as preferências das notificações| &#10003; |&#10003;|
-|RF170|Deve ser possível sincronizar o calendário do celular com o aplicativo (não existe mais)| &#10003; |&#10003;|
-|RF171|Deve ser possível exluir a conta do usuário| &#10003; |&#10003;|
-|RF172|Mostrar informações do motorista no perfil dele, como, por exemplo, tempo de trabalho, número de viagens, sua avaliação, elogios.| &#10003; |&#10003;|
-|RF173|Sistema de conquistas para motoristas.| &#10003; |&#10003;|
-|RF174|Opção de compartilhar histórias.| &#10003; |&#10003;|
-|RF175|Confirmação de identidade por foto antes de iniciar o trabalho.| &#10003; |&#10003;|
-|RF176|Melhorar a opção de voz do GPS do aplicativo.| &#10003; |&#10003;|
-|RF177|Melhorar o sistema de navegação.| &#10003; |&#10003;|
-|RF178|Resolver o problema com passageiros demorados, que tomam o tempo dos motoristas.| &#10003; |&#10003;|
-|RF179|Criar uma I.A. para o aplicativo da Uber.| &#10003; |&#10003;|
-|RF180|Melhorar mais a precisão do mapa.| &#10003; |&#10003;|
-|RF181|Tornar o app mais prático, precisando de menos interações com o usuário.| &#10003; |&#10003;|
-|RF182|Mostrar destinos mais populares.| &#10003; |&#10003;|
-|RF183|Acessibilidade para deficientes.| &#10003; |&#10003;|
-|RF184|Integração com eventos.| &#10003; |&#10003;|
-|RF185|Parceria com eventos.| &#10003; |&#10003;|
+|RF150| Visualizar viagens agendadas | |
+|RF160| Editar o perfil de usuário | |
+|RF161| Salvar localizações específicas | |
+|RF162| Adicionar contatos de segurança | |
+|RF166| Compartilhar localização com a Uber | |
+|RF167| Compartilhar localização em tempo real com o motorista | |
+|RF168| Permitir sincronização dos contatos do telefone com o aplicativo | |
+|RF169| Alterar preferências das notificações | |
+|RF170| Sincronizar o calendário do celular com o aplicativo | |
+|RF171| Exluir a conta do usuário | |
+|RF184| Mostrar opções de embarque em locais de muito movimento | |
 
 ## Descrição
 
