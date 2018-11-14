@@ -51,3 +51,6 @@
 ### RP021 - Avaliação do Passageiro
 
 ![](https://i.imgur.com/phGo85E.png)
+
+### RP022 - Cancelamento de Viagem
+![](https://uploaddeimagens.com.br/imagens/cancelarviagem-jpg)
