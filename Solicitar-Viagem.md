@@ -21,6 +21,7 @@
 * [Passageiro]((léxico)-passageiro) verifica tempo estimado da corrida
 * [Passageiro]((léxico)-passageiro) confirma solicitação
 * Solicitação é enviada aos [motoristas](motorista) próximos (pós-condição)
+* [Passageiro]((léxico)-passageiro) recebe dados do motorista quando a viagem é confirmada (pós condição)
 
 ### Restrições: 
 * Deve haver [motoristas](motorista) próximos para que o [passageiro]((léxico)-passageiro) consiga fazer a [solicitação de viagem]((léxico)-chamar-um-uber)
