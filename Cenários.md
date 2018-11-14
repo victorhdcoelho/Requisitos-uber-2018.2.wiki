@@ -57,4 +57,4 @@
 * [Cenário 041 - Fazer elogio ao motorista](Fazer-elogio)
 * [Cenário 042 - Dar feedback ao motorista](Dar-feedback)
 * [Cenário 043 - Realizar viagem](Realizar-viagem)
-* [Cenário 044 - Visualizar histórico de viagens](visualizar-historico-de-viagem)
+* [Cenário 044 - Visualizar histórico de viagens](visualizar-historico-de-viagens)
