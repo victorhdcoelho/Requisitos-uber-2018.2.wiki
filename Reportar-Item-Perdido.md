@@ -1,0 +1,30 @@
+# Cenário 045 - Reportar Item Perdido
+
+### Objetivo: 
+* Descrever as etapas para reportar item perdido em uma viagem específica
+
+### Contexto: 
+* [Passageiro]((léxico)passageiro) deseja reportar um item perdido
+* [Passageiro]((léxico)passageiro) está com o aplicativo aberto na tela inicial
+
+### Atores: 
+* [Passageiros]((léxico)passageiros)
+
+### Recursos: 
+* Celular, [Aplicativo]((léxico)aplicativo), Conexão com a Internet
+
+### Episódios: 
+* Cenário 044 - Visualizar histórico de viagens
+* Passageiro seleciona opção ajuda
+* Passageiro decide entrar em contato com o motorista para comunicar sobre o item perdido
+
+### Restrições: 
+* O [passageiro]((léxico)passageiro) não pode interagir com outras áreas do aplicativo enquanto o [menu]((léxico)menu) está aberto
+* O [passageiro]((léxico)passageiro) deve ter conexão com a internet
+* Passageiro decide entrar em contato com a Uber para comunicar sobre o item perdido (Ep 3)
+
+
+### Exceções: 
+* Celular deixa de funcionar
+* [Aplicativo]((léxico)aplicativo) trava
+* O [passageiro]((léxico)passageiro) interage com alguma área fora do [menu]((léxico)menu), fazendo com que ele feche
