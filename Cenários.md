@@ -58,3 +58,4 @@
 * [Cenário 042 - Dar feedback ao motorista](Dar-feedback)
 * [Cenário 043 - Realizar viagem](Realizar-viagem)
 * [Cenário 044 - Visualizar histórico de viagens](visualizar-historico-de-viagens)
+* [Cenário 045 - Reportar item perdido](reportar-item-perdido)
