@@ -85,5 +85,22 @@
 * AP - Presente no aplicativo do Passageiro
 * AP e AM - Presente no aplicativo do Passageiro e do Motorista
 
-## Descrição
+## Tabela de Requisitos Não Funcionais
 
+| ID | Requisito | Técnica | Presente no |
+| ---- | - | - | - |
+|RNF001| Plataforma segura |  | AP e AM |
+|RNF002| Autenticação de usuário |  | AP e AM |
+|RNF003| Facilidade de uso | | AP e AM |
+|RNF004| Ações realizadas em um curto período de tempo | | AP e AM |
+|RNF005| Clareza nas informações | | AP |
+|RNF006| Ícones representativos | | AP |
+|RNF007| Baixo tempo de resposta do servidor | | AP |
+|RNF008| Facilidade para relatar problema | | AP e AM |
+|RNF009| Resolução rápida e eficaz | | AP e AM |
+|RNF010| Alta visibilidade para o usuário | | AP |
+|RNF011| Pouco espaço ocupado | | AP |
+|RNF012| Alto desempenho | | AP |
+|RNF013| Armazenamento seguro de informações | | AP |
+|RNF014| Compartilhamento de informaçoes limitado com serviços de terceiros | | AP |
+|RNF015| Alto desempenho | | AP |
