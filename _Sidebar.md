@@ -48,3 +48,7 @@
 * [Verificação - Inspeção Backlog de Produto](Inspeção-Backlog-de-Produto)
 * [Verificação - Inspeção Argumentação](Inspeção-Argumentação)
 * [Verificação - Inspecção Priorização](verificacao_priorizacao)
+
+***
+
+* [Telas do Aplicativo](Telas)
