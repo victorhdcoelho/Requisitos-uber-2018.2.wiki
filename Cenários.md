@@ -55,3 +55,4 @@
 * [Cenário 039 - Realizar pagamento com cartão crédito/débito](Realizar-pagamento-com-crédito-débito)
 * [Cenário 040 - Realizar pagamento com uber pré-pago](Realizar-pagamento-com-uber-pré-pago)
 * [Cenário 041 - Fazer elogio ao motorista](Fazer-elogio)
+* [Cenário 042 - Dar feedback ao motorista](Dar-feedback)
