@@ -57,7 +57,7 @@ Pagamento | Forma de Pagamento | US052 | Passageiro | Realizar pagamento com Ube
 Pagamento | Promoções | US053 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | 8 | Must | [Cenário 018](Adicionar-código-promocional)
 Conta | Excluir | US054 | Passageiro | Excluir conta | Me desvincular do aplicativo | ... |  | Must | 
 Viagem | Pré-viagem | US055 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... |  | Must | 
-
+Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... |  | Must |
   
 
 
