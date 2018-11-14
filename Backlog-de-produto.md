@@ -56,6 +56,7 @@ Pagamento | Forma de Pagamento | US051 | Passageiro | Realizar pagamento com Pay
 Pagamento | Forma de Pagamento | US052 | Passageiro | Realizar pagamento com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | 13 | Must | [Cenário 040](Realizar-pagamento-com-uber-pré-pago)
 Pagamento | Promoções | US053 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | 8 | Must | [Cenário 018](Adicionar-código-promocional)
 Conta | Excluir | US054 | Passageiro | Excluir conta | Me desvincular do aplicativo | ... |  | Must | 
+Viagem | Pré-viagem | US055 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... |  | Must | 
 
   
 
