@@ -1,0 +1,31 @@
+# Cenário 044 - Visualizar histórico de viagens
+
+### Objetivo: 
+* Descrever as etapas para visualizar histórico de viagens
+
+### Contexto: 
+* [Passageiro]((léxico)passageiro) deseja ver seu histórico de viagens
+* [Passageiro]((léxico)passageiro) está com o aplicativo aberto na tela inicial
+
+### Atores: 
+* [Passageiros]((léxico)passageiros)
+
+### Recursos: 
+* Celular, [Aplicativo]((léxico)aplicativo), Conexão com a Internet
+
+### Episódios: 
+* Cenário 032 - Passageiro abre o menu lateral
+* Passageiro seleciona opção "Minhas Viagens"
+* Passageiro tem acesso a lista de viagens feitas exibindo algumas informações
+* Passageiro clica na viagem desejada
+* Passageiro tem acesso a diversas informações e recibo da viagem
+
+### Restrições: 
+* O [passageiro]((léxico)passageiro) não pode interagir com outras áreas do aplicativo enquanto o [menu]((léxico)menu) está aberto
+* O [passageiro]((léxico)passageiro) deve ter conexão com a internet
+
+
+### Exceções: 
+* Celular deixa de funcionar
+* [Aplicativo]((léxico)aplicativo) trava
+* O [passageiro]((léxico)passageiro) interage com alguma área fora do [menu]((léxico)menu), fazendo com que ele feche
