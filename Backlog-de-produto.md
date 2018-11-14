@@ -58,5 +58,5 @@ Pagamento | Promoções | US053 | Passageiro | Adicionar código promocional | U
 Conta | Excluir | US054 | Passageiro | Excluir conta | Me desvincular do aplicativo | ... |  | Must | 
 Viagem | Pré-viagem | US055 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... |  | Must | 
 Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... |  | Must |
-Ajuda | Pós-viagem | US057 | Passageiro | Receber ajuda da Uber | Caso tenha perdido algo, ou queira revisar algum valor cobrado | ... |  | Must |
+Ajuda | Pós-viagem | US057 | Passageiro | Visualizar histórico de viagem | Verificar viagens passadas | ... |  | Must |
 
