@@ -46,7 +46,7 @@ que eles arrumaram esse erro.
 Data: 09 de Setembro de 2018
 
 #### 1. Qual modelo/marca de carro você usa para trabalhar?
-* Classic 2012 da Chevrolet, 4 portas e Ar-condicionado.
+* Classic 2014 da Chevrolet, 4 portas e Ar-condicionado.
 #### 2. Quanto tempo já trabalha como motorista UBER?
 * 1 ano e 6 meses
 #### 3. Quais são as obrigações que o motorista UBER precisar ter?
