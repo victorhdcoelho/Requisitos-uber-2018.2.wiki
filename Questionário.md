@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |13/11/2018|1.0|Adição do questionário 1|João Lucas|
-|16/11/2018|1.1|Adição do questionário 2|João Vítor|
+|16/11/2018|2.0|Adição do questionário 2|João Vítor|
 
 ## QST02 - João Lucas Sousa Reis
 
