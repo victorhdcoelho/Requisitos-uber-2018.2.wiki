@@ -3,7 +3,7 @@
 |13/11/2018|1.0|Adição do questionário 1|João Lucas|
 |16/11/2018|2.0|Adição do questionário 2|João Vítor|
 
-## QST02 - João Lucas Sousa Reis
+## QST01 - João Lucas Sousa Reis
 
 ### [Versão 1.0](Questionário-1.0)
 ### [Versão 1.1](Questionário-1.1)
