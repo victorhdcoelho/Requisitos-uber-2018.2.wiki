@@ -12,3 +12,5 @@
 ## QST02 - João Vítor Morandi Lemos
 
 ### [Versão 1.0](Questionário2-1.0)
+
+### [Resultados - Versão 1.0](Questionário2-resultados)
