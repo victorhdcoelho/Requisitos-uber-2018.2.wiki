@@ -1,4 +1,4 @@
-[<img style="display: block; margin: 0 auto;" src="https://cdn.blog.tdstelecom.com/wp-content/uploads/2017/08/Uber_App_Icon.svg_.png" width=100px height=100px align="middle">]()
+[<img style="display: block; margin: 0 auto;" src="https://cdn.blog.tdstelecom.com/wp-content/uploads/2017/08/Uber_App_Icon.svg_.png" width=200px height=200px align="middle">]()
 
 ***
 
