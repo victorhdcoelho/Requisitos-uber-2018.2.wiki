@@ -1,106 +1,48 @@
 ## Questionário 1 - Perguntas elaboradas para o Questionário.
 
-1 - Qual sua idade?
+1 - Com que frequência você utiliza o Uber?
 
-* ( ) Menos de 18 anos
-* ( ) 18 a 20
-* ( ) 21 a 25
-* ( ) 26 a 30 
-* ( ) 30 a 40
-* ( ) Acima de 40 anos
+* ( ) Diariamente
+* ( ) Mais de uma vez na semana
+* ( ) Uma vez a cada 2 semanas
+* ( ) Uma vez no mês ou mais
+* ( ) Raramente ou só usou uma vez
 
-2 - Já utilizou o Aplicativo UBER?
+2 - Qual sua opinião sobre o preço atual do Uber?
 
-* ( ) Sim
-* ( ) Não
+* ( ) Muito positiva
+* ( ) Positiva
+* ( ) Neutra
+* ( ) Negativa
+* ( ) Muito negativa
 
-## Caso na questão 2 seja respondida SIM
+3 - Qual sua opinião sobre os motoristas que já lhe deram carona no Uber?
 
-1 - Além do UBER, qual desses aplicativos você usou?
+* ( ) Muito positiva
+* ( ) Positiva
+* ( ) Neutra
+* ( ) Negativa
+* ( ) Muito negativa
 
-* [ ] Lyft
-* [ ] 99 POP
-* [ ] Cabify
-* [ ] Nenhum
-* Outros:_______________ 
+4 - Qual sua opinião sobre o layout do aplicativo?
 
-2 - Com qual frequência utiliza-se o aplicativo UBER?
+* ( ) Muito bonito e muito prático
+* ( ) Muito feio mas pelo menos é prático
+* ( ) Muito bonito mas é pouco prático
+* ( ) Muito feio e sem nenhuma praticidade
 
-* ( ) Sempre
-* ( ) Quase Sempre
-* ( ) Uma vez na semana
-* ( ) Uma vez no mês
-* ( ) Raramente
+5 - Qual sua opinião sobre o sistema de localização?
 
-3 - Como classifica o aplicativo UBER?
+* ( ) Muito preciso
+* ( ) Preciso
+* ( ) Dá pro gasto
+* ( ) Pouco preciso
+* ( ) Nada preciso
 
-* ( ) Excelente
-* ( ) Muito Bom
-* ( ) Regular
-* ( ) Ruim
-* ( ) Péssimo
+6 - Qual sua opinião sobre o sistema de avaliação do motorista?
 
-## Caso na questão 2 seja respondida NÃO
-
-1 - Qual ou quais motivo(s) o levaram a não utilizar o aplicativo UBER?
-
-* [ ] Não conhecia o UBER
-* [ ] Não acho seguro
-* [ ] Utilizo outros aplicativos de mesmo intuito
-* [ ] Preço
-* [ ] Não me interesso por esse tipo de serviço
-* [ ] Eu sou RICA(O)!
-* Outros:_______________ 
-
-2 - Já utilizou algum desses aplicativos?
-
-* [ ] Lyft
-* [ ] 99 POP
-* [ ] Cabify
-* [ ] Nenhum
-* Outros:_______________ 
-
-3 - Com qual frequência utiliza-se o(s) aplicativo(s)?
-
-* ( ) Sempre
-* ( ) Quase Sempre
-* ( ) Uma vez na semana
-* ( ) Uma vez no mês
-* ( ) Raramente
-* ( ) Nunca
-
-3 - Como classifica o aplicativo?
-
-* ( ) Excelente
-* ( ) Muito Bom
+* ( ) Muito bom
 * ( ) Bom
-* ( ) Péssimo
-* ( ) Horrível
-* ( ) NDA
-
-## Questionário 2 - Perguntas relacionadas a Formas de Pagamento
-
-1- Quais métodos de pagamento você utiliza?
-
-* [ ] Dinheito
-* [ ] Crédito
-* [ ] Débito
-* [ ] Paypal
-* Outros: ___________
-
-2 - Quais outras formas de pagamento você gostaria que tivesse?
-
-* [ ] Ebanx
-* [ ] Débito Automático
-* [ ] Bitcoin
-* [ ] Dots
-* [ ] Sistema de milha
-* Outros: ___________
-
-3 - Como classifica a forma de Pagamento do UBER?
-
-* ( ) Excelente
-* ( ) Muito Bom
-* ( ) Regular
+* ( ) Razoável
 * ( ) Ruim
 * ( ) Péssimo
