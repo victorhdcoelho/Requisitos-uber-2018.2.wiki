@@ -3,7 +3,8 @@
 |11/09/2018|1.0|Criação e Adição de conteudos|Davi Alves|
 |11/09/2018|1.1|Adição de conteúdo introdutório|João Pedro|
 |18/09/2018|1.1.1|Organização da versão 1.0|Davi Alves|
-|16/11/2018|1.2|Criando estrutura da página|João Vítor|
+|16/11/2018|1.2|Criação da estrutura da página|João Vítor|
+|17/11/2018|1.3|Adição dos itens Introdução, Objetivo, Metodologia e Conclusão|João Vítor| 
 
 # Sumário
 [1. Introdução](#1-Introdução)
@@ -26,18 +27,19 @@ Estes desenhos são realizados durante o estágio de pré-análise (como artefad
 
 ## 2. Objetivo
 
-<p align="justify">Os objetivos de realizar esses richpictures são identificar:
+O principal objetivo de realizar esses richpictures é identificar:
 * processos de negócio e seus requisitos
 * atores envolvidos
 * relacionamentos entre processos e atores
-</p>
+
 
 ## 3. Metodologia
 
 <p align="justify">A realização de richpictures consiste em realizar desenhos parecidos com mapas conceituais, porém especificando cada ação que pode ser feita no aplicativo, juntamente com todas as interações com atores do mundo real.
 </p>
 
-
+<p align="justify">Cada membro do grupo ficou responsável por uma parte diferente do Uber, sendo, portanto, um richpicture para cada área.
+</p>
 
 ## 4. RichPictures
 
@@ -49,7 +51,7 @@ Estes desenhos são realizados durante o estágio de pré-análise (como artefad
 
 ## 5. Conclusão
 
-<p align="justify">
+<p align="justify">Com os richpictures finalizados, foi criada a primeira noção acerca das tarefas que o aplicativo realiza, além de mostrar todos os atores envolvidos e as relações entre eles.
 </p>
 
 ## 6. Referências
