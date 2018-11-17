@@ -1,4 +1,17 @@
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+| 16/11/2018 | 1.0 |Adição de informações sobre a metodologia| Luciano dos Santos|
+***
 # Backlog de Produto
+
+## 1. Introdução
+Este documento tem como objetivo apresentar as histórias dos usuários 
+e o product backlog do uber com foco em modelagem de requisitos para metodologia ágil.
+## 2. Objetivos
+Aplicar a modelagem de requisitos para o levantamento de funcionalidade desejadas para o uber com base nas histórias do usuário.
+## 3. Metodologia
+Cada integrante do grupo ficou responsável por uma parte das funcionalidades já levantadas anteriormente com a utilização da metodologia MoScoW, e também através dela foi decidido o grau de prioridade de cada história do usuário e a pontuação. A escolha das funcionalidades chaves para implementação na primeira sprint, se deu pelas necessidades básicas já notadas para a execução do aplicativo.
+## 4. Product Backlog
 
 Tema | Épico | ID | Eu, como | Desejo | Para que eu possa| Sprint | Pontos | Prioridade | Rastreio |
 :---------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------:
