@@ -1,9 +1,30 @@
-# Casos de uso do aplicativo Uber
+# Diagramas de Casos de Uso do Aplicativo Uber
 
-![](https://i1.wp.com/acgnews.com.br/wp-content/uploads/2018/06/UBER.jpg?fit=695%2C521&ssl=1)
+### Sumário 
 
-## Casos de uso
-Podendo ser representado como um diagrama que documenta o que o sistema faz do ponto de vista do usuário. Em outras palavras, ele descreve as principais funcionalidades do sistema e a interação dessas funcionalidades com os usuários do mesmo sistema. Nesse diagrama não nos aprofundamos em detalhes técnicos que dizem como o sistema faz.
+1. [Introdução](#1-Introdução)
+
+2. [Objetivo](#2-Objetivo)
+
+3. [Metodologia](#3-Metodologia)
+
+4. [Casos de Uso](#4-Casos-de-Uso)
+
+5. [Conclusão](#5-Conclusão)
+
+6. [Referências](#6-Referências)
+
+## 1. Introdução
+Os diagramas comportamentais na notação UML documenta o sistema do ponto de vista do usuário. Em outras palavras, ele descreve as principais funcionalidades do sistema e a interação dessas funcionalidades com os usuários do mesmo sistema.
+
+## 2. Objetivos
+A execução dos diagramas de caso de uso tem como objetivo aplicar a modelagem de requisitos e descrever o uso de uma funcionalidade do sistema, apresentando as características ou comportamentos do software Uber.
+
+## 3. Metodologia
+
+O desenvolvimento da atividade se constituiu na seguinte metodologia: Via Telegram, os alunos separam seus respectivos temas para elaboração dos diagramas. Com os temas selecionados, os alunos desenvolveram os diagramas em ferramentas como [Draw.io](draw.io) ou pelo LibreOffice Draw. No dia 03 de Outubro às 12:00, uma reunião entre membros do grupo foi feita para uma pré-apresentação e verificação dos diagramas para apresentação aos professores no mesmo dia.
+
+## 4. Casos de Uso
 
 * [UC01 - Passageiro Solicita Uber](Caso_de_uso_passageiro_solicita_viagem)
 * [UC02 - Passageiro Agenda Viagem](Caso_de_uso_passageiro_agenda_viagem)
@@ -35,3 +56,12 @@ Podendo ser representado como um diagrama que documenta o que o sistema faz do p
 * [UC28 - abrir configurações](AbrirConfig)
 * [UC29 - Passageiro envolvido em acidente](Diagrama-de-caso-de-uso---Passageiro-envolvido-em-acidente)
 * [UC30 - Sair do aplicativo](Sair-Aplicativo)
+
+## 5. Conclusão
+
+Com os diagramas criados, pode-se concluir que os diagramas são fatores de extrema importância na área de modelagem de requisitos. O Caso de Uso ajuda a compreender o sistema como um todo através das diferentes funcionalidades em que o software apresenta. 
+
+## 6. Referências
+
+* SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 15. 2º/2018. 40 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+* VINTURA, Plínio. O que é Caso de Uso?. Até o Momento. Disponível em: (https://www.ateomomento.com.br/o-que-e-caso-de-uso/). Acesso em 02 de outubro de 2018.
