@@ -26,8 +26,17 @@ Estes desenhos são realizados durante o estágio de pré-análise (como artefad
 
 ## 2. Objetivo
 
+<p align="justify">Os objetivos de realizar esses richpictures são identificar:
+* processos de negócio e seus requisitos
+* atores envolvidos
+* relacionamentos entre processos e atores
+</p>
 
 ## 3. Metodologia
+
+<p align="justify">A realização de richpictures consiste em realizar desenhos parecidos com mapas conceituais, porém especificando cada ação que pode ser feita no aplicativo, juntamente com todas as interações com atores do mundo real.
+</p>
+
 
 
 ## 4. RichPictures
@@ -40,4 +49,9 @@ Estes desenhos são realizados durante o estágio de pré-análise (como artefad
 
 ## 5. Conclusão
 
+<p align="justify">
+</p>
+
 ## 6. Referências
+
+Slides da aula 4.
