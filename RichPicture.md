@@ -3,19 +3,7 @@
 |11/09/2018|1.0|Criação e Adição de conteudos|Davi Alves|
 |11/09/2018|1.1|Adição de conteúdo introdutório|João Pedro|
 |18/09/2018|1.1.1|Organização da versão 1.0|Davi Alves|
-
-## [Versão 1.0](Versao1-0)
-
-## [Versão 1.1](Versao1-1)
-
-## [Versão 1.2](Versao1-2)
-
-|Data|Versão|Descrição|Autor|
-|----|------|---------|-----|
-|11/09/2018|1.0|Criação e Adição de conteudos|Davi Alves|
-|16/11/2018|1.1|Criando a página de versão 1.0|João Vítor|
-|16/11/2018|1.2|Criando a página de versão 1.1|João Vítor|
-
+|16/11/2018|1.2|Criando estrutura da página|João Vítor|
 
 # Sumário
 [1. Introdução](#1-Introdução)
@@ -24,12 +12,11 @@
 
 [3. Metodologia](#3-Metodologia)
 
-[4. Argumentação](#4-Argumentação)
+[4. RichPictures](#4-RichPictures)
 
 [5. Conclusão](#5-Conclusão)
 
 [6. Referências](#6-Referências)
-
 
 ## 1. Introdução
 
@@ -43,13 +30,13 @@ Estes desenhos são realizados durante o estágio de pré-análise (como artefad
 ## 3. Metodologia
 
 
-## 4. Argumentação
+## 4. RichPictures
 
-### [Versão 1.0](argumentacao-versao1.0)
+### [Versão 1.0](Versao1-0)
 
-### [Versão 1.1](argumentacao-versao1.1)
+### [Versão 1.1](Versao1-1)
 
-### [Versão 1.2](argumentacao-versao1.2)
+### [Versão 1.2](Versao1-2)
 
 ## 5. Conclusão
 
