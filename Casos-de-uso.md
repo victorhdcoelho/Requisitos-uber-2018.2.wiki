@@ -64,4 +64,4 @@ Com os diagramas criados, pode-se concluir que os diagramas são fatores de extr
 ## 6. Referências
 
 * SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 15. 2º/2018. 40 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
-* VINTURA, Plínio. O que é Caso de Uso?. Até o Momento. Disponível em: (https://www.ateomomento.com.br/o-que-e-caso-de-uso/). Acesso em 02 de outubro de 2018.
+* VINTURA, Plínio. O que é Caso de Uso?. Até o Momento. Disponível em: https://www.ateomomento.com.br/o-que-e-caso-de-uso/. Acesso em 02 de outubro de 2018.
