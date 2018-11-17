@@ -22,7 +22,7 @@ A execução dos diagramas de caso de uso tem como objetivo aplicar a modelagem 
 
 ## 3. Metodologia
 
-O desenvolvimento da atividade se constituiu na seguinte metodologia: Via Telegram, os alunos separam seus respectivos temas para elaboração dos diagramas. Com os temas selecionados, os alunos desenvolveram os diagramas em ferramentas como [Draw.io](draw.io) ou pelo LibreOffice Draw. No dia 03 de Outubro às 12:00, uma reunião entre membros do grupo foi feita para uma pré-apresentação e verificação dos diagramas para apresentação aos professores no mesmo dia.
+O desenvolvimento da atividade se constituiu na seguinte metodologia: Via Telegram, os alunos separam seus respectivos temas para elaboração dos diagramas. Com os temas selecionados, os alunos desenvolveram os diagramas em ferramentas como Draw.io ou pelo LibreOffice Draw. No dia 03 de Outubro às 12:00, uma reunião entre membros do grupo foi feita para uma pré-apresentação e verificação dos diagramas para apresentação aos professores no mesmo dia.
 
 ## 4. Casos de Uso
 
