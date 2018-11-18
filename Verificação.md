@@ -1,0 +1,6 @@
+* [Verificação - Inspeção NFR](Inspeção-NFR)
+* [Verificação - Inspeção i*](Inspeção-i*)
+* [Verificação - Inspeção RichPicture/Cenários e Léxicos](Inspeção-RichPicture---Cenários-e-Léxicos)
+* [Verificação - Inspeção Backlog de Produto](Inspeção-Backlog-de-Produto)
+* [Verificação - Inspeção Argumentação](Inspeção-Argumentação)
+* [Verificação - Inspecção Priorização](verificacao_priorizacao)
