@@ -54,4 +54,4 @@
 
 ## 6. Referências
 
-* SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 04. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 04. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
