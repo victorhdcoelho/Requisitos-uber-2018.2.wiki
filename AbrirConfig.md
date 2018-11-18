@@ -3,8 +3,9 @@
 
 ## Descrição
 O usuário deseja ter acesso a página de configurações.
+
 ## Atores
-* **Usuário –** O passageiro é o “cliente” da Uber, ele utiliza o aplicativo para ser levado de um local inicial até um destino final.
+* Usuário
 
 ## Pré-Condições
 * O usuário deve estar conectado a internet;
@@ -18,9 +19,6 @@ O usuário deseja ter acesso a página de configurações.
 3. O usuário aperta onde está escrito configurações, no menu aberto anteriormente.
 4. A aba de configurações é aberta.
 5. O caso de uso termina.
-## Fluxo Alternativo
-
-## Fluxo de Exceção
 
 ## Pós-Condições
 * O usuário deve ter acesso à aba de configurações.
