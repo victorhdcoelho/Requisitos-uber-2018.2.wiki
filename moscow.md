@@ -1,10 +1,10 @@
 # Introdução
-Uma das mais importantes partes em uma baseline de requisitos é a parte de priorização. Essa parte é responsável não apenas por eliminar requisitos menos significativos mas também por estabelecer e dar embassamento para a escolha daquele requisitos que irão para o processo de desenvolvimento de alguma funcionalidade e/ou melhoria de algum processo dentro do problema em questão. Então, graças a isso foi visto a necessidade de escolher um dos muitos métodos de priorização. Dentre esses métodos um dos mais conhecidos e que vai ser usado nesse modulo da disciplina é o MosCoW.   
-O MosCoW é uma técnica para ajuda de priorização de itens, escopo, requisitos, classificação de mudanças.   
+Uma das mais importantes partes em uma baseline de requisitos é a parte de priorização. Essa parte é responsável não apenas por eliminar requisitos menos significativos mas também por estabelecer e dar embassamento para a escolha daquele requisitos que irão para o processo de desenvolvimento de alguma funcionalidade e/ou melhoria de algum processo dentro do problema em questão. Então, graças a isso foi visto a necessidade de escolher um dos muitos métodos de priorização. Dentre esses métodos um dos mais conhecidos e que vai ser usado nesse modulo da disciplina é o MoSCoW.   
+O MoSCoW é uma técnica para ajuda de priorização de itens, escopo, requisitos, classificação de mudanças.   
 
-O MosCow é dividido em 4 partes:
+O MoSCoW é dividido em 4 partes:
 
-* Must: Que consiste em tudo que é imprencidível para o escopo do projeto. Que sejam funcionalidade __base__ do seu projeto.
+* Must: Que consiste em tudo que é imprencidível para o escopo do projeto. Que sejam funcionalidades __bases__ do seu projeto.
 * Should: Tudo que é importante para o escopo do projeto mas caso não tenha o produto não perderá seu valor de negócio.
 * Could: Itens opcionais para a aplicação que são muito das vezes usado para agradar o cliente com funcionalidades extras.
 * Won't: Tudo aquilo que será descartado da aplicação, ou seja, não será desenvolvido.
@@ -24,10 +24,10 @@ A metodologia aplicada foi uma análise em grupo de cada requisito levantado. Ne
 Essa metodologia é muito rápida na hora da priorização do requistos e possui grande flexibilidade na hora de revisar a prioridade daquele requisito, pois pode ser feito novamente sem muito esforço. Ela não apenas conseguiu priorizar os requisitos de uma forma ótima visto que a maioria dos integrantes concordaram com o valor de negócio dado a cada requisito mas também se mostrou mais que eficiente na poda de requisitos que fogem do escopo do projeto ou não são importantes no contexto do app.
 
 # Referências
-[https://www.agilebusiness.org/content/moscow-prioritisation](https://www.agilebusiness.org/content/moscow-prioritisation)
-[https://www.hotpmo.com/blog/moscow-kano-prioritize](https://www.hotpmo.com/blog/moscow-kano-prioritize)
-[https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos](https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos/)
-[https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa](https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa)
+[https://www.agilebusiness.org/content/moscow-prioritisation](https://www.agilebusiness.org/content/moscow-prioritisation)   
+[https://www.hotpmo.com/blog/moscow-kano-prioritize](https://www.hotpmo.com/blog/moscow-kano-prioritize)   
+[https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos](https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos/)   
+[https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa](https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa)   
 
 
   
