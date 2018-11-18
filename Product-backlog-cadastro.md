@@ -5,9 +5,9 @@ Tema | Épico | ID | Eu, como | Desejo | Para que eu possa| Sprint | Pontos | Pr
 | Cadastro | Perfil | US046 | Motorista | Cadastrar uma conta da UBER como Motorista | Realizar uma conta para começar a trabalhar como Motorista UBER | ... | 5 | Must | [Cenário 021](Criar-Perfil-de-Motoristas) |
 
 ## Cadastro
-- [US042 - Visualizar o número de viagens semanais](US042-Visualizar-o-número-de-viagens-semanais)
-- [US043 - Visualizar os destaques dos melhores motoristas](US043-Visualizar-os-destaques-dos-melhores-motoristas)
-- [US046 -  Adicionar uma forma de pagamento](US046-Adicionar-uma-forma-de-pagamento)
+- [US042 - Visualizar o número de viagens semanais](#US042-Visualizar-o-número-de-viagens-semanais)
+- [US043 - Visualizar os destaques dos melhores motoristas](#US043-Visualizar-os-destaques-dos-melhores-motoristas)
+- [US046 -  Adicionar uma forma de pagamento](#US046-Adicionar-uma-forma-de-pagamento)
 
 ## US042 - Visualizar o número de viagens semanais
 - [ ] Através do Menu Principal, deve-se ter um atalho que possa demostrar o número de viagens semanais do motorista.
