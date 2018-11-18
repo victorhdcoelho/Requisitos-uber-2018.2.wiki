@@ -3,8 +3,9 @@
 
 ## Descrição
 O usuário quer fazer o login no aplicativo a partir do número de celular que ele cadastrou anteriormente.
+
 ## Atores
-* **Usuário –** O passageiro é o “cliente” da Uber, ele utiliza o aplicativo para ser levado de um local inicial até um destino final.
+* Usuário
 
 ## Pré-Condições
 * O usuário deve estar conectado a internet;
@@ -15,9 +16,9 @@ O usuário quer fazer o login no aplicativo a partir do número de celular que e
 2. O usuário deve preencher o campo destinado ao seu número e sua senha.
 3. O usuário faz o login no aplicativo com sucesso.
 4. O caso de uso termina.
-## Fluxo Alternativo
+
 ## Fluxo de exceção
-* **FE001** Número digitado incorretamente
+* Número digitado incorretamente
 Se no passo 2 o usuário preenche o campo de número e/ou senha de forma incorreta, então
 1. O usuário rebe uma mensagem informando o erro.
 2. O caso de uso volta a repetir o passo 2.
