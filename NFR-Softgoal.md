@@ -8,23 +8,32 @@
 |29/10/2018|1.5|Adição dos Softgoal referente a Pagamentos versão 2 | Luciano Santos |
 |29/10/2018|1.6|Adição dos Softgoal referente à Manutenção dos Aplicativos | João Lucas |
 |04/11/2018|1.7|Correção do Softgoal referente à Usabilidade | Rômulo Souza |
+|18/11/2018|1.8|Evolução do Softgoal referente a Pagamentos para Plataforma Segura | Rômulo Souza |
 
 ***
 ## 1.0 - Pagamento
 
-![NFR01](https://image.ibb.co/fVpdY0/nrf-pagamentos-1.png)
+![NFR1a](https://image.ibb.co/fVpdY0/nrf-pagamentos-1.png)
 
 ## 1.1 - Pagamento
 
-![NFR10](https://preview.ibb.co/hkqEYA/NFR-Framework-pagamento-Seguro-v2-1.png)
+![NFR1b](https://preview.ibb.co/hkqEYA/NFR-Framework-pagamento-Seguro-v2-1.png)
 
-## 2.0 - Usabilidade
+## 2.0 Plataforma Segura
 
-![NFR02](https://i.imgur.com/uRJn4Vz.png)
+![NFR2a](https://i.imgur.com/V1fuTR8.png)
 
-## 2.1 - Usabilidade
+## 2.1 Plataforma Segura
 
-![NFR02](https://i.imgur.com/nuL3Jr9.png)
+![NFR2b](https://i.imgur.com/FoA8mHx.png)
+
+## 3.0 - Usabilidade
+
+![NFR3a](https://i.imgur.com/uRJn4Vz.png)
+
+## 3.1 - Usabilidade
+
+![NFR3b](https://i.imgur.com/nuL3Jr9.png)
 
 ## 3.0 - Cancelamento de Viagem
 
