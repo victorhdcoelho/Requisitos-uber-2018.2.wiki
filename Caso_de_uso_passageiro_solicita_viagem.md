@@ -1,15 +1,20 @@
-# Passageiro Solicita viagem
+# Passageiro Solicita Viagem
+
+## Versão 1.0
+
 ![](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/25-passageiro-solicita-viagem/docs/CasoDeUso/passageiro_solicitar_carro.png)
 
-## descrição
+## Versão 2.0
+![](https://image.ibb.co/jBaRAL/Victor-Hugo1.png)
+
+## Descrição
 Esse caso de uso relata a forma como é solicitado a viagem por parte do passageiro da uber.
 
 ## Atores
- __Passageiro__ - O passageiro é o “cliente” da Uber, ele utiliza o aplicativo para ser levado de um local inicial até um destino final.
- __Motorista__  -  Motorista é o “funcionário” da Uber, só através dele que as viagens dos passageiros são possíveis.
+ Passageiro, motorista.
 
 ## Pré-condições
-1. O passageiro e o motorista tem que está cadastrado no aplicativo uber das suas respectivas áreas.
+1. O passageiro e o motorista tem que está cadastrado no aplicativo Uber das suas respectivas áreas.
 2. O passageiro já sabe o local que irá ir.
 3. O motorista tem que aceitar a corrida para que seja seguido o fluxo.
 
@@ -21,15 +26,15 @@ Esse caso de uso relata a forma como é solicitado a viagem por parte do passage
 5. O passageiro é pego pelo motorista e levado ao destino.
 
 ## Fluxo alternativo
-* FA001-6a - O motorista cancela a viagem durante o percurso.
-* FA002-3a - passageiro cancela a viagem durante o percurso.
-* FA003-2a - O passageiro cancela a viagem na hora de escolher o tipo de carro e o preço.
+* O motorista cancela a viagem durante o percurso.
+* Passageiro cancela a viagem durante o percurso.
+* O passageiro cancela a viagem na hora de escolher o tipo de carro e o preço.
 
 ## Fluxo excepção
 
-* FE001-1a - O aplicativo apresenta mal funcionamento.
-* FE002-1a - A internete está instavél e não envia a notificação.
-* FE003-2a - Cancelamento requerido mas não feito.
+* O aplicativo apresenta mal funcionamento.
+* A internet está instável e não envia a notificação.
+* Cancelamento requerido mas não feito.
 
 ## Pós condição
 * A viagem ser tranquila e o passageiro está satisfeito.
