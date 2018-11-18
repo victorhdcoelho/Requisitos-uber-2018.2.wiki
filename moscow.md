@@ -1,3 +1,11 @@
+# Sumário
+ 1. [Introdução](#Introdução)
+ 2. [Objetivo](#Objetivo)
+ 3. [Metodologia](#Metodologia)
+ 4. [Conclusão](#Conclusão)
+ 5. [Referências](#Referências)
+ 6. [Requisitos](#ST1)
+
 # Introdução
 Uma das mais importantes partes em uma baseline de requisitos é a parte de priorização. Essa parte é responsável não apenas por eliminar requisitos menos significativos mas também por estabelecer e dar embassamento para a escolha daquele requisitos que irão para o processo de desenvolvimento de alguma funcionalidade e/ou melhoria de algum processo dentro do problema em questão. Então, graças a isso foi visto a necessidade de escolher um dos muitos métodos de priorização. Dentre esses métodos um dos mais conhecidos e que vai ser usado nesse modulo da disciplina é o __MoSCoW__.   
 O __MoSCoW__ é uma técnica para ajuda de priorização de itens, escopo, requisitos, classificação de mudanças.    
@@ -29,7 +37,7 @@ Essa metodologia é muito rápida na hora da priorização do requistos e possui
 [https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos](https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos/)   
 [https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa](https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa)   
 
-## ST1   
+# ST1   
 |**ID**	| **Requisito**	| **Prioridade**| **Rastro** |
 |--- |--- |--- |--- |   
 |RF001|Empacotar a aplicação e disponibilizar em repositórios confiáveis como AppleStore e PlayStore.|Must|Story Telling
@@ -98,7 +106,7 @@ Essa metodologia é muito rápida na hora da priorização do requistos e possui
 |RF186|O usuário tem que ser capaz de dar justificativa para que o dinheiro da corrida seja devolvido.|Must|Story Telling
 |RF187|A aplicação tem que solicitar ao usuário que ele dê uma justificativa para o cancelamento|Could|Story Telling
 
-##  OBS1
+# OBS1
 **Disponível em :
 Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)   
  **Senha:** requisitos
@@ -236,7 +244,7 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF170|Deve ser possível sincronizar o calendário do celular com o aplicativo (não existe mais)|Won’t|Instrospecção|
 |RF171|Deve ser possível exluir a conta do usuário|Should|Instrospecção|
 
-## ENT01
+# ENT01
 
 |**ID**|**Requisito**|**Prioridade**|**Rastro**|   
 |---|---|---|---|
