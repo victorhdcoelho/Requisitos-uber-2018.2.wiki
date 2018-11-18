@@ -17,7 +17,7 @@
 
 ## Cenários
 
-## C001 - V1.0 - Realizar Cadastro
+## C045 - Realizar Cadastro - V1.0
 
 ### Objetivo:
 * Mostrar o processo de cadastro no [aplicativo](aplicativo) de [passageiros](Passageiro)
@@ -60,6 +60,50 @@
 
 ### Referências:
 https://help.uber.com/pt-BR/riders/article/como-crio-uma-conta-uber?nodeId=fdfc0273-f67e-4545-9885-f89d0ca0aacf
+
+
+## C031 - Fazer Login - V1.1
+
+### Objetivo: 
+* Mostrar o processo de login no [aplicativo](aplicativo) de [passageiros](Passageiro)
+
+### Contexto / Pré-Condições: 
+* C045 - Realizar Cadastro
+* [Passageiro](Passageiro) está com o aplicativo aberto na tela de login
+
+### Atores: 
+* [Passageiro]((léxico)-Passageiro)
+
+### Recursos: 
+* [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet
+
+### Episódios: 
+* [Passageiro]((léxico)-Passageiro) escolhe se deseja logar com número de celular ou com rede social
+* Se desejar entrar com rede social, o [passageiro]((léxico)-Passageiro) deve escolher uma [conta](conta) já existente em uma das redes sociais disponíveis
+* Se desejar entrar pelo número de telefone, o [passageiro]((léxico)Passageiro) deve inserir seu número de telefone anteriormente cadastrado
+* O [passageiro]((léxico)-Passageiro) deve digitar sua senha anteriormente cadastrada
+
+### Pós-Condições:
+* Login efetuado
+* Passageiro é direcionado a tela inicial do aplicativo
+
+### Restrições: 
+* O [passageiro]((léxico)-Passageiro) deve ter conexão com a internet
+
+### Exceções: 
+* [Celular](Smartphone) deixa de funcionar
+* [Aplicativo](Aplicativo) trava
+* Falha na transmissão de informações para a central de processamento Uber
+* [Passageiro]((léxico)-Passageiro) insere um número de telefone não cadastrado na Uber
+* [Passageiro]((léxico)-Passageiro) seleciona uma rede social na qual ele não tem conta
+* [Passageiro]((léxico)-Passageiro) digita a senha incorretamente
+
+### Versões Anteriores:
+* [C031 - Fazer Login - V1.0](fazer-login-no-aplicativo-de-passageiros)
+
+### Referências:
+
+
 
 * [Cenário 001 - Cancelar Viagem (Passageiro)](cancelar-viagem-passageiro)
 * [Cenário 002 - Cancelar Viagem (Motorista)](cancelar-viagem-motorista)
