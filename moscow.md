@@ -29,7 +29,7 @@ Essa metodologia é muito rápida na hora da priorização do requistos e possui
 [https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos](https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos/)   
 [https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa](https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa)   
 
-#ST1
+## ST1   
 |**ID**	| **Requisito**	| **Prioridade**| **Rastro** |
 |--- |--- |--- |--- |   
 |RF001|Empacotar a aplicação e disponibilizar em repositórios confiáveis como AppleStore e PlayStore.|Must|Story Telling
@@ -148,7 +148,7 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF093|O menu “Configurações” deve conter uma opção para gerenciar privacidade.|Could|01:27
 |RF094|O menu “Configurações” deve conter um botão para se deslogar do aplicativo.|Must|01:27
 
-# INT3
+# INT1
 
 |**ID** |**Requisito**|**Prioridade**|**Rastro**|
 |-------|-------------|--------------|-------   |
@@ -236,7 +236,7 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF170|Deve ser possível sincronizar o calendário do celular com o aplicativo (não existe mais)|Won’t|Instrospecção|
 |RF171|Deve ser possível exluir a conta do usuário|Should|Instrospecção|
 
-# ENT01
+## ENT01
 
 |**ID**|**Requisito**|**Prioridade**|**Rastro**|   
 |---|---|---|---|
