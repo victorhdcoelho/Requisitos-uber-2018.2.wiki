@@ -1,3 +1,38 @@
+# Introdução
+Uma das mais importantes partes em uma baseline de requisitos é a parte de priorização. Essa parte é responsável não apenas por eliminar requisitos menos significativos mas também por estabelecer e dar embassamento para a escolha daquele requisitos que irão para o processo de desenvolvimento de alguma funcionalidade e/ou melhoria de algum processo dentro do problema em questão. Então, graças a isso foi visto a necessidade de escolher um dos muitos métodos de priorização. Dentre esses métodos um dos mais conhecidos e que vai ser usado nesse modulo da disciplina é o MosCoW.   
+O MosCoW é uma técnica para ajuda de priorização de itens, escopo, requisitos, classificação de mudanças.   
+
+O MosCow é dividido em 4 partes:
+
+* Must: Que consiste em tudo que é imprencidível para o escopo do projeto. Que sejam funcionalidade __base__ do seu projeto.
+* Should: Tudo que é importante para o escopo do projeto mas caso não tenha o produto não perderá seu valor de negócio.
+* Could: Itens opcionais para a aplicação que são muito das vezes usado para agradar o cliente com funcionalidades extras.
+* Won't: Tudo aquilo que será descartado da aplicação, ou seja, não será desenvolvido.
+
+Vantagens de se utilizar MoSCoW:
+* Os requisitos que são priorizados com MoSCoW podem ser facilmente "traduzida" para user stories no caso de uma metodologia ágil como o SCRUM, em queu requisitos com priorização como MUST ou SHOULD tem que ser entregues durante a sprint.   
+* Aumenta a interação com o cliente uma vez que esse tipo de métodologia pode facilmente ser entendida por clientes que não sabem muito a respeito de requisitos de software, assim aumentando a interação desenvolvedor cliente fácilitando a entrega de um produto final que seja condizente com o que o cliente queria.
+* Requisitos que são classificados como Won't podem ser cortados do projeto fazendo reduções de custo de produção com isso.
+    
+# Objetivo
+Essa técnica tem como objetivo priorizar requisitos de forma que possa ser feito um melhor refinamento daqueles mais importantes no contexto da aplicação do UBER.
+
+# Metodologia
+A metodologia aplicada foi uma análise em grupo de cada requisito levantado. Nessa análise cada integrante descrevia a prioridade conforme sua concepção do problema, e em caso de conflito de ideias as partes discutiam e protegiam seu ponto, após isso a priorização que a maioria dos integrantes escolheu era tida como o valor de negócio para aquele requisito.
+
+# Conclusão
+Essa metodologia é muito rápida na hora da priorização do requistos e possui grande flexibilidade na hora de revisar a prioridade daquele requisito, pois pode ser feito novamente sem muito esforço. Ela não apenas conseguiu priorizar os requisitos de uma forma ótima visto que a maioria dos integrantes concordaram com o valor de negócio dado a cada requisito mas também se mostrou mais que eficiente na poda de requisitos que fogem do escopo do projeto ou não são importantes no contexto do app.
+
+# Referências
+[https://www.agilebusiness.org/content/moscow-prioritisation](https://www.agilebusiness.org/content/moscow-prioritisation)
+[https://www.hotpmo.com/blog/moscow-kano-prioritize](https://www.hotpmo.com/blog/moscow-kano-prioritize)
+[https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos](https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos/)
+[https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa](https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa)
+
+
+  
+
+
 |**ID**	| **Requisito**	| **Prioridade**| **Rastro** |
 |--- |--- |--- |--- |   
 |RF001|Empacotar a aplicação e disponibilizar em repositórios confiáveis como AppleStore e PlayStore.|Must|Story Telling
