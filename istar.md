@@ -11,7 +11,7 @@
 |29/10/2018| 0.7| I* SR de Pagamento| Luciano Santos|
 
 ## 1 - Uber é pedido pelo passageiro
-![](https://imgur.com/a/d2G3JLZ)
+![](https://imgur.com/ttFqUnZ)
 
 ## 2 - Passageiro faz reclamação
 ![](https://image.ibb.co/cvvq6V/SD-suporte-corrigido.png)
