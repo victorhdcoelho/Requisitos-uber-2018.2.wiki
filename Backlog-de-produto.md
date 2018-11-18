@@ -12,6 +12,16 @@ Aplicar a modelagem de requisitos para o levantamento de funcionalidade desejada
 ## 3. Metodologia
 Cada integrante do grupo ficou responsável por uma parte das funcionalidades já levantadas anteriormente com a utilização da metodologia MoScoW, e também através dela foi decidido o grau de prioridade de cada história do usuário e a pontuação. A escolha das funcionalidades chaves para implementação na primeira sprint, se deu pelas necessidades básicas já notadas para a execução do aplicativo.
 ## 4. Product Backlog
+### [4.1. Viagem](Product-backlog-viagem)
+### [4.2. Avaliação]()
+### [4.3. Recursos Adicionais]()
+### [4.4. Login/Perfil]()
+### [4.5. Logout]()
+### [4.6. Portabilidade]()
+### [4.7. Cadastro]()
+### [4.8. Pagamento]()
+### [4.9. Conta]()
+### [4.10. Ajuda]()
 
 Tema | Épico | ID | Eu, como | Desejo | Para que eu possa| Sprint | Pontos | Prioridade | Rastreio |
 :---------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------:
