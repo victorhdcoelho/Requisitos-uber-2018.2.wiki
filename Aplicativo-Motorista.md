@@ -229,7 +229,7 @@ conversar com passageiro.
 ## Fluxo básico de eventos
 
 1. O caso se inicia quando o motorista inicia o aplicativo estando logado.
-2. O usuário realiza o caso [“UC011 – Abrir Conversas”](#UC011-–-Abrir-Conversas)
+2. O usuário realiza o caso "UC011 – Abrir Conversas”
 3. O motorista escolhe um chat de conversas clicando no botão que a
 corresponde.
 4. O motorista conversa com o passageiro.
