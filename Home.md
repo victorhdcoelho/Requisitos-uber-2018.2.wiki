@@ -1,6 +1,44 @@
 ![<style="display: block; margin: 0 auto;width=400px heigth=100px>](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/master/imagens/LogoPrincipal.jpg)
 
 # Bem-vindo a Requisitos-uber-2018.2 wiki!
+
+## Sobre a Uber
+
+A Uber é uma empresa Multinacional que apresenta serviços de transporte privado através de um aplicativo que permite a busca por motoristas baseada na localização, oferecendo um serviço semelhante ao tradicional táxi.
+
+## Breve História
+
+Travis Kalanick e Garrett Camp são os empreendedores e fundadores da Uber criada em 2009 com a ideia de um serviço semelhante a um táxi de luxo, oferecendo carros como Mercedes S550 e Escalade pela cidade de São Francisco na Califórnia Americana. O aplicativo foi lançado em 2010 para Android e iPhone.
+
+## Sobre a Escolha do Tema
+
+A escolha do tema veio a torna por votação entre outros aplicativos e programas que eram o Discord, Steam e Google Agenda. 
+
+## Grupo
+
+O grupo Uber é composto por 8 alunos da disciplina de Requisitos de Software do 2º Semestre de 2018. Sendo eles:
+
+|Nome|Matrícula|GitHub|
+|----|---------|------|
+|Davi Alves|15/0122837|@davialvb|
+|João Lucas|16/0009758|@jlucassr|
+|João Pedro|16/0046602|@jpmartins201|
+|João Vítor|16/0010195|@joaovitorml|
+|Luciano Santos|16/0013321|@lucianosz7|
+|Renan Schadt|16/0143403|@renan601|
+|Rômulo Souza|15/0147601|@RomuloSouza|
+|Victor Hugo|16/0019401|@victorhdcoelho|
+
+## Conversas 
+
+Telegram foi o principal meio de contato dos membros do grupo, pelo aplicativo eram definidas separação de conteúdo de cada dinâmica, marcação de encontros presenciais e demais discussões envolvendo a disciplina.
+
+## Dinâmicas
+
+Após o fim de cada aula, o grupo dividia o que fazer para a seguinte aula que era de dinâmica. Antes de cada dinâmica, o grupo se encontrava por volta das 12:00 no 2º do UED, para debater qual os melhores resultados que obtiveram com as práticas feitas antes em casa e apresenta-las. 
+
+## Contribuição no Repositório
+
 Para contribuir com esse repositório deve-se seguir as seguinte regras:
 
 ## Issues

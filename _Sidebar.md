@@ -33,6 +33,7 @@
 * [Cenários](Cenários)
 * [Léxicos](Léxicos)
 * [Casos de uso](Casos-de-uso)
+* [Especificação Suplementar](Especificação-Suplementar)
 * [Backlog de Produto](Backlog-de-produto)
 * [Critérios de Aceitação](Critérios-de-aceitação)
 * [NFR Softgoal](NFR-Softgoal)
@@ -54,5 +55,6 @@
 ### Pós-rastreabilidade
 
 * [Backward-from 1 - Requisitos Funcionais](backward-from)
+* [Backward-from 2 - Requisitos Não-Funcionais](backward-from-2)
 * [Forward-from](forward-from)
 * [Telas do Aplicativo](Telas)

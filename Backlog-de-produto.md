@@ -61,7 +61,7 @@ Recursos Adicionais| Cupom de Desconto| US039| Passageiro| Adicionar cupom para 
 | Recursos Adicionais | Atalho | US044 | Motorista | Visualizar o número de viagens semanais | Ter um destaque para futuras viagens | ... | 3 | Could | [BS01](Brainstorming) |
 | Recursos Adicionais | Extras | US045 | Motorista | Visualizar os destaques dos melhores motoristas | saber se a UBER irá recompensa-los pelo bom serviço | ... | 8 | Could | [BS01](Brainstorming) |
 | Cadastro | Perfil | US046 | Motorista | Cadastrar uma conta da UBER como Motorista | Realizar uma conta para começar a trabalhar como Motorista UBER | ... | 5 | Must | [Cenário 021](Criar-Perfil-de-Motoristas) |
-| Login | Perfil | US047 | Motorista | Fazer login a uma conta da UBER como Motorista | Logar com a conta para começar a trabalhar como Motorista UBER | ... | 8 | Must |  [UC 10](FazerLogin-Motorista)/[Cenário 022](fazer-login-motorista)  |
+| Login | Perfil | US047 | Motorista | Fazer login a uma conta da UBER como Motorista | Logar com a conta para começar a trabalhar como Motorista UBER | ... | 8 | Must |  [UC10](FazerLogin-Motorista)/[Cenário 022](fazer-login-motorista)  |
 Pagamento | Forma de Pagamento | US048 | Passageiro | Adicionar uma forma de pagameto | Realizar o pagamento de uma viagem com o meu método padrão/favorito de pagamento | ... | 13 | Must |[Cenário 016](adicionar-uma-forma-de-pagamento)
 Pagamento | Forma de Pagamento | US049 | Passageiro | Realizar pagamento com dinheiro | Realizar o pagamento de uma viagem em dinheiro | ... | 3 | Must | [Cenário 019](realizar-pagamento-com-dinheiro)
 Pagamento | Forma de Pagamento | US050 | Passageiro | Realizar pagamento com crédito/débito | Realizar o pagamento de uma viagem com crédito/débito | ... | 13 | Must | [Cenário 039](Realizar-pagamento-com-crédito-débito)
@@ -69,12 +69,12 @@ Pagamento | Forma de Pagamento | US051 | Passageiro | Realizar pagamento com Pay
 Pagamento | Forma de Pagamento | US052 | Passageiro | Realizar pagamento com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | 13 | Must | [Cenário 040](Realizar-pagamento-com-uber-pré-pago)
 Pagamento | Promoções | US053 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | 8 | Must | [Cenário 018](Adicionar-código-promocional)
 Conta | Excluir | US054 | Passageiro | Excluir conta | Me desvincular do aplicativo | ... |  | Must | |
-Viagem | Pré-viagem | US055 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... |  | Must | 
-Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... |  | Must |
-Ajuda | Pós-viagem | US057 | Passageiro | Visualizar histórico de viagem | Verificar viagens passadas | ... |  | Must |
+Viagem | Pré-viagem | US055 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... |  | Must | [UC12](SelecaoCarros) / [Cenário 035](escolher-o-tipo-de-carro)
+Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... |  | Must | [UC02](Caso_de_uso_passageiro_agenda_viagem) | 
+Ajuda | Pós-viagem | US057 | Passageiro | Visualizar histórico de viagem | Verificar viagens passadas | ... |  | Must | [Cenário 44](Visualizar-Historico-de-Viagens) |
 
 ## 5. Conclusão
-Foi possível realizar o levantamento das principais funcionalidades que podem ser implementadas na primeira sprint, que são funcionalidades relacionadas ao funcionamento básico do aplicativo, como pagamento, cadastro do motorista/passageiro, cadastro de automóveis e viagem no geral. 
+Foi possível realizar o levantamento das principais funcionalidades que podem ser implementadas na primeira sprint, que são funcionalidades relacionadas ao funcionamento básico do aplicativo, como pagamento, cadastro do motorista/passageiro, cadastro de automóveis e viagem no geral, gerando um total de 57 histórias do usuário. 
 ## 6. Referências
 SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 17. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 

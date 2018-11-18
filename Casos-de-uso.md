@@ -5,7 +5,7 @@
 |03/10/2018|1.0|Adição do Caso de Uso Login|Davi Alves|
 |03/10/2018|1.1|Adição de Casos de Uso Solicitação e agendamento|Victor Hugo|
 |03/10/2018|1.2|Adição do Caso de Uso de Formas de Pagamento|Luciano Santos|
-|03/10/2018|1.3|Adição do Caso de Uso de Cancelamento de viagem, avaliação e local salvo|Renan Schadt|
+|03/10/2018|1.3|Adição do Caso de Uso de Cancelamento de viagem|Renan Schadt|
 |03/10/2018|1.4|Adição do Caso de Uso de local salvo|Renan Schadt|
 |03/10/2018|1.5|Adição do Caso de Uso de avaliação|Renan Schadt|
 |03/10/2018|1.6|Adição do Caso de Uso de Login por telefone|João Vítor|
@@ -13,8 +13,10 @@
 |03/10/2018|1.8|Adição do Caso de Uso de Abrir Menu|João Vítor|
 |03/10/2018|1.9|Adição do Caso de Uso de Seleção de Carro|Davi Alves|
 |03/10/2018|1.10|Adição do Caso de Uso de Passageiro envolvido em acidentes|João Pedro|
-|17/11/2018|2.0|Padronização de Casos de Uso| João Lucas|
-|17/11/2018|2.1|Adição de Introdução, objetivos, metodologia, conclusão e referências| João Lucas|
+|17/11/2018|2.0|Padronização de Casos de Uso|João Lucas|
+|17/11/2018|2.1|Adição de Introdução, objetivos, metodologia, conclusão e referências|João Lucas|
+|18/11/2018|2.2|Correção de alguns Casos de Uso|João Lucas|
+
 ### Sumário 
 
 1. [Introdução](#1-Introdução)

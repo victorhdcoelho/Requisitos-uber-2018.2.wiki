@@ -14,6 +14,52 @@
 
 ***
 
+
+## Cenários
+
+
+
+## C043 - Realizar Viagem - V1.1 
+
+### Objetivo: 
+* Realizar uma viagem no [aplicativo da Uber](aplicativo).
+
+### Contexto / Pré-Condições: 
+* C010 - Solicitar Viagem
+* Passageiro está com o aplicativo aberto
+
+### Atores: 
+* [Passageiro]((léxico)-passageiro)
+
+### Recursos: 
+* Celular,  [Aplicativo](aplicativo), Conexão com a Internet, Localização
+
+### Episódios: 
+* Passageiro acompanha localização do motorista até chegar ao local de partida
+* Passageiro é notificado da chegada do motorista
+* Passageiro entra no carro
+* Passageiro é entregue em seu destino escolhido
+
+### Pós-Condições:
+* Passageiro paga a viagem com o método de pagamento selecionado anteriormente
+* Motorista está apto a buscar novos passageiros
+* Passageiro pode solicitar novas viagens
+
+### Restrições: 
+* Passageiro pode acompanhar o trajeto com a viagem em andamento 
+
+### Exceções: 
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Aplicativo trava](aplicativo-não-funciona)
+* Falha na transmissão de informações para a central de processamento Uber
+* [Passageiro]((léxico)-passageiro) não está no local de partida
+* Motorista não busca passageiro
+
+### Versões Anteriores:
+* [C043 - Realizar viagem - V1.0](Realizar-viagem)
+
+### Referências:
+
 * [Cenário 001 - Cancelar Viagem (Passageiro)](cancelar-viagem-passageiro)
 * [Cenário 002 - Cancelar Viagem (Motorista)](cancelar-viagem-motorista)
 * [Cenário 003 - Cancelar Viagem (Em Andamento)](cancelar-viagem-andamento)
@@ -59,3 +105,4 @@
 * [Cenário 043 - Realizar viagem](Realizar-viagem)
 * [Cenário 044 - Visualizar histórico de viagens](visualizar-historico-de-viagens)
 * [Cenário 045 - Reportar item perdido](reportar-item-perdido)
+* [Cenário 046 - Realizar cadastro](realizar-cadastro)
