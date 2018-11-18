@@ -236,7 +236,7 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF170|Deve ser possível sincronizar o calendário do celular com o aplicativo (não existe mais)|Won’t|Instrospecção|
 |RF171|Deve ser possível exluir a conta do usuário|Should|Instrospecção|
 
-# ENT01
+## ENT01
 
 |**ID**|**Requisito**|**Prioridade**|**Rastro**|   
 |---|---|---|---|
