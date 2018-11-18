@@ -1,14 +1,19 @@
 # Caso de Uso: Cancelamento de Viagem 
 
+## Versão 1
 ![Caso de Uso: Cancelamento de Viagem](http://i65.tinypic.com/257m5g8.jpg)
+
+## Versão 2
+
+![](https://image.ibb.co/hFa2jf/US37.png)
 
 ## Descrição
 Este caso de uso relata como é feito o cancelamento de viagem por parte do passageiro, no aplicativo da Uber.
 
 ## Atores
-* **Passageiro –** O passageiro é o “cliente” da Uber, ele utiliza o aplicativo para ser levado de um local inicial até um destino final.
-* **Motorista –** Motorista é o “funcionário” da Uber, só através dele que as viagens dos passageiros são possíveis.
-* **Uber –** Uber é a “plataforma” de negócio, através dela que as viagens são requisitadas e o pagamento é realizado.
+* Passageiro
+* Motorista
+* Uber
 
 ## Pré-Condições
 * Passageiro solicitou uma viagem
@@ -25,13 +30,13 @@ Este caso de uso relata como é feito o cancelamento de viagem por parte do pass
 6. Motorista recebe a informação da viagem cancelada
 
 ## Fluxo Alternativo
-* **FA001- 4a-** Passageiro não confirma cancelamento – Fim do Fluxo
-* **FA002- 5a-** Não é cobrada taxa de cancelamento do passageiro
+* Passageiro não confirma cancelamento – Fim do Fluxo
+* Não é cobrada taxa de cancelamento do passageiro
 
 ## Fluxo de Exceção
-* **FE001- 2a-** Passageiro não recebe informações sobre o cancelamento de viagem
-* **FE002- 5a-** Pagamento não autorizado
-* **FE003- 6a-** Motorista não recebe informação da viagem cancelada
+* Passageiro não recebe informações sobre o cancelamento de viagem
+* Pagamento não autorizado
+* Motorista não recebe informação da viagem cancelada
 
 ## Pós-Condições
 * Passageiro está apto a solicitar nova viagem
