@@ -15,7 +15,7 @@ Cada integrante do grupo ficou responsável por uma parte das funcionalidades j�
 ### [4.1. Viagem](Product-backlog-viagem)
 ### [4.2. Avaliação](Product-backlog-avaliacao)
 ### [4.3. Recursos Adicionais](Product-Backlog-recursos-adicionais)
-### [4.4. Login/Perfil]()
+### [4.4. Login/Perfil](Product-backlog-login-perfil)
 ### [4.5. Logout]()
 ### [4.6. Portabilidade]()
 ### [4.7. Cadastro]()
