@@ -38,7 +38,7 @@ Os alunos João Lucas e João Vítor foram os únicos que participaram dessa té
 
 ### [Versão 1.2](Questionário-1.2)
 
-### [Resultados - Versão 1.2](Questionário-resultados)
+### [Resultados - Versão 1.2](Questionário-Resultados)
 
 ## QST02 - João Vítor Morandi Lemos
 
