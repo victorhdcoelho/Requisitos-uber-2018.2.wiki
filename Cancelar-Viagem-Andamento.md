@@ -48,8 +48,9 @@ https://help.uber.com/h/6bec690f-ee35-40ba-96ee-c38a8ae796e0
 ### Objetivo: 
 * Descrever as etapas do [cancelamento de uma viagem](cancelar-viagem) que já foi iniciada.
 
-### Contexto: 
+### Contexto / Pré-Condições: 
 * C010 - Solicitar Viagem
+* C026 - Motorista Aceita Corrida
 * [Passageiro]((léxico)-passageiro) deseja [cancelar a viagem](cancelar-viagem)
 
 ### Atores: 
@@ -63,14 +64,14 @@ https://help.uber.com/h/6bec690f-ee35-40ba-96ee-c38a8ae796e0
 * [Passageiro]((léxico)-passageiro) recebe informações acerca do cancelamento
 * [Passageiro]((léxico)-passageiro) confirma cancelamento
 * [Motorista](motorista) é informado do cancelamento pelo [passageiro]((léxico)-passageiro) ou [aplicativo](aplicativo)
+
+### Pós-Condições:
 * [Passageiro]((léxico)-passageiro) para de ser cobrado a partir daquele ponto
 * [Motorista](motorista) deixa o [passageiro]((léxico)-passageiro) em algum local próximo
 * [Motorista](motorista) está apto a [receber novas viagens]((léxico)-receber-viagem)
 * [Passageiro]((léxico)-passageiro) está apto a [solicitar novas viagens]((léxico)-chamar-um-uber)
 
 ### Restrições: 
-* O [passageiro]((léxico)-passageiro) deve ter [solicitado a viagem]((léxico)-chamar-um-uber)
-* O [motorista](motorista) deve ter [confirmado a viagem]((léxico)-confirmar-viagem)
 * O [passageiro]((léxico)-passageiro) deve estar [embarcado]((léxico)-viagem-em-andamento)
 
 ### Exceções: 
