@@ -1,15 +1,15 @@
 # Introdução
 Uma das mais importantes partes em uma baseline de requisitos é a parte de priorização. Essa parte é responsável não apenas por eliminar requisitos menos significativos mas também por estabelecer e dar embassamento para a escolha daquele requisitos que irão para o processo de desenvolvimento de alguma funcionalidade e/ou melhoria de algum processo dentro do problema em questão. Então, graças a isso foi visto a necessidade de escolher um dos muitos métodos de priorização. Dentre esses métodos um dos mais conhecidos e que vai ser usado nesse modulo da disciplina é o MoSCoW.   
-O MoSCoW é uma técnica para ajuda de priorização de itens, escopo, requisitos, classificação de mudanças.   
+O MoSCoW é uma técnica para ajuda de priorização de itens, escopo, requisitos, classificação de mudanças.    
 
-O MoSCoW é dividido em 4 partes:
+O MoSCoW é dividido em 4 partes:   
 
-* Must: Que consiste em tudo que é imprencidível para o escopo do projeto. Que sejam funcionalidades __bases__ do seu projeto.
-* Should: Tudo que é importante para o escopo do projeto mas caso não tenha o produto não perderá seu valor de negócio.
-* Could: Itens opcionais para a aplicação que são muito das vezes usado para agradar o cliente com funcionalidades extras.
-* Won't: Tudo aquilo que será descartado da aplicação, ou seja, não será desenvolvido.
+* __Must:__ Que consiste em tudo que é imprencidível para o escopo do projeto. Que sejam funcionalidades __bases__ do seu projeto.
+* __Should:__ Tudo que é importante para o escopo do projeto mas caso não tenha o produto não perderá seu valor de negócio.
+* __Could:__ Itens opcionais para a aplicação que são muito das vezes usado para agradar o cliente com funcionalidades extras.
+* __Won't:__ Tudo aquilo que será descartado da aplicação, ou seja, não será desenvolvido.
 
-Vantagens de se utilizar MoSCoW:
+## Vantagens de se utilizar MoSCoW:
 * Os requisitos que são priorizados com MoSCoW podem ser facilmente "traduzida" para user stories no caso de uma metodologia ágil como o SCRUM, em queu requisitos com priorização como MUST ou SHOULD tem que ser entregues durante a sprint.   
 * Aumenta a interação com o cliente uma vez que esse tipo de métodologia pode facilmente ser entendida por clientes que não sabem muito a respeito de requisitos de software, assim aumentando a interação desenvolvedor cliente fácilitando a entrega de um produto final que seja condizente com o que o cliente queria.
 * Requisitos que são classificados como Won't podem ser cortados do projeto fazendo reduções de custo de produção com isso.
@@ -28,10 +28,6 @@ Essa metodologia é muito rápida na hora da priorização do requistos e possui
 [https://www.hotpmo.com/blog/moscow-kano-prioritize](https://www.hotpmo.com/blog/moscow-kano-prioritize)   
 [https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos](https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos/)   
 [https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa](https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa)   
-
-
-  
-
 
 |**ID**	| **Requisito**	| **Prioridade**| **Rastro** |
 |--- |--- |--- |--- |   
@@ -77,8 +73,6 @@ Essa metodologia é muito rápida na hora da priorização do requistos e possui
 |RF040|O usuário tem que se capaz de solicitar o cancelamento da corrida.|Must|Story Telling
 |RF041|O motorista tem que se capaz de solicitar o cancelamento da corrida.|Must|Story Telling
 |RF042|A aplicação tem que processar o cancelamento e passar ao usuário ou ao motorista.|Must|Story Telling
-|RF041|O usuário tem que ser capaz de dar justificativa para que o dinheiro da corrida seja devolvido.|Must|Story Telling
-|RF042|A aplicação tem que solicitar ao usuário que ele dê uma justificativa para o cancelamento|Could|Story Telling
 |RF043|A aplicação tem que validar se o motivo do cancelamento é valido ou não para devolver ou não o dinheiro|Should|Story Telling
 |RF044|A aplicação ao final do trajeto traçado tem que perguntar a avaliação de 0 a 5 estrelas ao usuário sobre a viagem.|Must|Story Telling
 |RF045|A aplicação ao final do trajeto traçado tem que perguntar a avaliação de 0 a 5 estrelas ao motorista sobre o passageiro.|Must|Story Telling
@@ -100,6 +94,9 @@ Essa metodologia é muito rápida na hora da priorização do requistos e possui
 |RF062|A aplicação tem que fazer a solicitação dos dados do motorista para cadastro na uber.|Must|Story Telling
 |RF063|A aplicação tem que validar as informações do motorista para ver se ele tá apto ou não a participar da empresa.|Must|Story Telling
 |RF064|O futuro motorista ou não tem que saber o feedback da sua requisição para motorista.|Should|Story Telling
+|RF186|O usuário tem que ser capaz de dar justificativa para que o dinheiro da corrida seja devolvido.|Must|Story Telling
+|RF187|A aplicação tem que solicitar ao usuário que ele dê uma justificativa para o cancelamento|Could|Story Telling
+
 
 **Requisitos retirado da reunião gravada.**
 
