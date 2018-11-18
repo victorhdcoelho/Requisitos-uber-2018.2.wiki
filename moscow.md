@@ -29,6 +29,7 @@ Essa metodologia é muito rápida na hora da priorização do requistos e possui
 [https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos](https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos/)   
 [https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa](https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa)   
 
+#ST1
 |**ID**	| **Requisito**	| **Prioridade**| **Rastro** |
 |--- |--- |--- |--- |   
 |RF001|Empacotar a aplicação e disponibilizar em repositórios confiáveis como AppleStore e PlayStore.|Must|Story Telling
@@ -97,9 +98,7 @@ Essa metodologia é muito rápida na hora da priorização do requistos e possui
 |RF186|O usuário tem que ser capaz de dar justificativa para que o dinheiro da corrida seja devolvido.|Must|Story Telling
 |RF187|A aplicação tem que solicitar ao usuário que ele dê uma justificativa para o cancelamento|Could|Story Telling
 
-
-**Requisitos retirado da reunião gravada.**
-
+##  OBS1
 **Disponível em :
 Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)   
  **Senha:** requisitos
@@ -149,6 +148,8 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF093|O menu “Configurações” deve conter uma opção para gerenciar privacidade.|Could|01:27
 |RF094|O menu “Configurações” deve conter um botão para se deslogar do aplicativo.|Must|01:27
 
+# INT3
+
 |**ID** |**Requisito**|**Prioridade**|**Rastro**|
 |-------|-------------|--------------|-------   |
 |RF95|Bitcoin como mais uma Forma de Pagamento|Should| Introspecção|
@@ -167,7 +168,7 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF108|Alocar todo conteúdo relacionado ao pagamento em um só menu, de modo que seja intuitivo e fácil de se localizar.|Should| Introspecção|
 |RF109|Mostrar o custos que gera o valor final, para que o usuário possa avaliar o serviço.|Should| Introspecção|
 |RF110|Adicionar extratos de viagens também no menu de Pagamentos|Could| Introspecção|
-
+## INT2
 |ID| Requisito| Prioridade| Rastro|
 |-----|---| ---| ---|
 |RF111|O aplicativo tem que apresentar o sistema de GPS e Mapa para sua localização e a do usuário quando solicitado|Must|Instrospecção|
@@ -181,7 +182,7 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF119|Os métodos para avaliação da Premiação seria pelo Ranking de corridas, avalição e tempo trabalhado (anos)|Want|Instrospecção|
 |RF120|A UBER poderia trabalhar com outras formas de transporte rápido como ônibus e motos|Want|Instrospecção|
 |RF121|Poderia informar para o motorista qual a forma de pagamento do usuário antes da corrida|Should|Instrospecção|
-
+## INT3
 |**ID**| **Requisito**| **Prioridade**| **Rastro**|
 |---|---|---|---|
 |RF122|Deve haver um sistema de posição global|Must|Instrospecção|
@@ -235,8 +236,8 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF170|Deve ser possível sincronizar o calendário do celular com o aplicativo (não existe mais)|Won’t|Instrospecção|
 |RF171|Deve ser possível exluir a conta do usuário|Should|Instrospecção|
 
-**Pela entrevista:**
-   
+# ENT01
+
 |**ID**|**Requisito**|**Prioridade**|**Rastro**|   
 |---|---|---|---|
 |RF172|Mostrar informações do motorista no perfil dele, como, por exemplo, tempo de trabalho, número de viagens, sua avaliação, elogios.|Must|Entrevista|
