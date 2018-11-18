@@ -1,5 +1,20 @@
 # Diagramas de Casos de Uso do Aplicativo Uber
 
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|03/10/2018|1.0|Adição do Caso de Uso Login|Davi Alves|
+|03/10/2018|1.1|Adição de Casos de Uso Solicitação e agendamento|Victor Hugo|
+|03/10/2018|1.2|Adição do Caso de Uso de Formas de Pagamento|Luciano Santos|
+|03/10/2018|1.3|Adição do Caso de Uso de Cancelamento de viagem, avaliação e local salvo|Renan Schadt|
+|03/10/2018|1.4|Adição do Caso de Uso de local salvo|Renan Schadt|
+|03/10/2018|1.5|Adição do Caso de Uso de avaliação|Renan Schadt|
+|03/10/2018|1.6|Adição do Caso de Uso de Login por telefone|João Vítor|
+|03/10/2018|1.7|Adição do Caso de Uso de Login Motorista|João Lucas|
+|03/10/2018|1.8|Adição do Caso de Uso de Abrir Menu|João Vítor|
+|03/10/2018|1.9|Adição do Caso de Uso de Seleção de Carro|Davi Alves|
+|03/10/2018|1.10|Adição do Caso de Uso de Passageiro envolvido em acidentes|João Pedro|
+|17/11/2018|2.0|Padronização de Casos de Uso| João Lucas|
+|17/11/2018|2.1|Adição de Introdução, objetivos, metodologia, conclusão e referências| João Lucas|
 ### Sumário 
 
 1. [Introdução](#1-Introdução)
@@ -39,14 +54,12 @@ O desenvolvimento da atividade se constituiu na seguinte metodologia: Via Telegr
 * [UC11 - Abrir Menu](AbrirMenu)
 * [UC12 - Seleção de Carro](SelecaoCarros)
 * [UC13 - Cadastro (Passageiro)](Cadastro)
-* [UC14 - Passageiro Solicita Uber](Caso_de_uso_passageiro_solicita_viagem)
-* [UC15 - Passageiro Agenda Viagem](Caso_de_uso_passageiro_agenda_viagem)
-* [UC16 - Login](Caso_de_uso_login)
-* [UC17 - Motorista - Abrir Aplicativo](Aplicativo-Motorista)
-* [UC18 - Motorista - Abrir Avaliações](Avaliacao-Motorista)
-* [UC19 - abrir configurações](AbrirConfig)
-* [UC20 - Passageiro envolvido em acidente](Diagrama-de-caso-de-uso---Passageiro-envolvido-em-acidente)
-* [UC21 - Sair do aplicativo](Sair-Aplicativo)
+* [UC14 - Login](Caso_de_uso_login)
+* [UC15 - Motorista - Abrir Aplicativo](Aplicativo-Motorista)
+* [UC16 - Motorista - Abrir Avaliações](Avaliacao-Motorista)
+* [UC17 - abrir configurações](AbrirConfig)
+* [UC18 - Passageiro envolvido em acidente](Diagrama-de-caso-de-uso---Passageiro-envolvido-em-acidente)
+* [UC19 - Sair do aplicativo](Sair-Aplicativo)
 
 ## 5. Conclusão
 
