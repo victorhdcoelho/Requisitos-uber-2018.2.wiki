@@ -186,3 +186,76 @@ passageiro deve selecionar outra forma de pagamento no sistema uber.
 
 ### Pós-condições
 Pagamento com uber pré-pago realizado.
+
+## US008 - Adicionar Forma de Pagamento.
+
+### Breve descrição
+Passageiro adiciona a forma de pagamento.
+
+## Atores
+Passageiro.
+
+### Pré-condições
+1. Passageiro deve estar logado no aplicativo.
+
+### Fluxo básico
+1. O caso de uso começa quando o passageiro abre o aplicativo uber, abre o menu lateral,
+seleciona pagamento e clica em adicionar forma de pagamento.
+2. Passageiro é apresentado a tela de adicionar forma de pagamento.
+3. Passageiro seleciona uma forma de pagamento disponível.
+
+### Fluxo alternativo
+Caso a forma de pagamento já tenha sido selecionada anteriormente ela não estará disponível na
+tela de adicionar forma de pagamento
+
+### Pós-condições
+Forma de pagamento adicionada.
+
+## US009 - Processar Pagamento
+
+### Breve descrição
+A central da Uber processa o pagamento realizado.
+
+## Atores
+Sistema Uber.
+
+### Pré-condições
+1. Tentativa de pagamento deve ter sido realizada.
+
+### Fluxo básico
+1. O caso de uso começa quando o passageiro realiza uma tentativa de pagamento.
+2. O sistema de processamento realiza uma requisição ao sistema responsável pelo
+processamento da forma de pagamento escolhida.
+3. O sistema uber recebe um resposta do sistema responsável pelo processamento da
+forma de pagamento.
+4. Sistema uber retorna uma resposta com o status do pagamento para o passageiro.
+
+### Fluxo alternativo
+Caso a forma de pagamento não possua um sistema responsável pelo processamento, o sistema uber
+assume esse processamento.
+
+### Pós-condições
+Transação de pagamento realizada com sucesso.
+
+## US010 - Válidar Código
+
+### Breve descrição
+A central da Uber valida o código.
+
+## Atores
+Sistema Uber, Passageiro.
+
+### Pré-condições
+Uma Tentativa de adicionar um código promocional deve ter sido realizada pelo passageiro
+
+### Fluxo básico
+1. O caso de uso começa quando o passageiro realiza uma tentativa de adicionar um
+código promocional.
+2. O sistema uber realiza a validação do código promocional.
+3. O sistema uber retorna uma mensagem com o status da validação do código para o
+passageiro.
+4. O passageiro recebe uma mensagem com status da operação de adicionar um código
+promocional.
+
+### Pós-condições
+Código promocional validado
