@@ -17,7 +17,7 @@ Cada integrante do grupo ficou respons√°vel por uma parte das funcionalidades j√
 ### [4.3. Recursos Adicionais](Product-Backlog-recursos-adicionais)
 ### [4.4. Login/Perfil](Product-backlog-login-perfil)
 ### [4.5. Logout](Product-backlog-logout)
-### [4.6. Portabilidade]()
+### [4.6. Portabilidade](Product-backlog-Portabilidade)
 ### [4.7. Cadastro]()
 ### [4.8. Pagamento]()
 ### [4.9. Conta]()
