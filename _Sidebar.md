@@ -33,6 +33,7 @@
 * [Cenários](Cenários)
 * [Léxicos](Léxicos)
 * [Casos de uso](Casos-de-uso)
+* [Especificação Suplementar](Especificação-Suplementar)
 * [Backlog de Produto](Backlog-de-produto)
 * [Critérios de Aceitação](Critérios-de-aceitação)
 * [NFR Softgoal](NFR-Softgoal)
