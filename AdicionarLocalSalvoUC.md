@@ -1,13 +1,19 @@
 # Caso de Uso: Adicionar Local Salvo
 
+## Versão 1.0
+
 ![Caso de Uso: Adicionar Local Salvo](http://i63.tinypic.com/10hkq4w.jpg)
+
+## Versão 2.0
+
+![](https://image.ibb.co/m1mQLL/us5.png)
 
 ## Descrição
 Este caso de uso relata como um passageiro adiciona um local salvo no aplicativo da Uber.
 
 ## Atores
-* **Passageiro –** O passageiro é o “cliente” da Uber, ele utiliza o aplicativo para ser levado de um local inicial até um destino final.
-* **Uber –** Uber é a “plataforma” de negócio, através dela que as viagens são requisitadas e o pagamento é realizado.
+* Passageiro
+* Uber
 
 ## Pré-Condições
 * Passageiro deseja salvar um local
@@ -23,11 +29,11 @@ Este caso de uso relata como um passageiro adiciona um local salvo no aplicativo
 6. Passageiro confirma local salvo
 
 ## Fluxo Alternativo
-* **FA004- 4a-** Passageiro seleciona o local manualmente
+* Passageiro seleciona o local manualmente
 
 ## Fluxo de Exceção
-* **FE007- 4a-** Passageiro digita um endereço inexistente
-* **FE008- 5a-** Passageiro define nome de local repetido
+* Passageiro digita um endereço inexistente
+* Passageiro define nome de local repetido
 
 ## Pós-Condições
 * Local salvo aparece na tela inicial do aplicativo
