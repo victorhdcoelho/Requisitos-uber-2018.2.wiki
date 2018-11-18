@@ -1,3 +1,9 @@
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|18/11/2018|1.0|Transferência da tabela do Drive para a Wiki|João Vítor|
+
+## BFR01 - Requisitos Funcionais
+
 |   |  |  |  |  | BACKWARD FROM UBER |  |  |  |  |
 |  :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
 |  **ID** | **Requisitos** | **Rich Picture** | **Técnicas de Elicitação** | **Cenários** | **Léxicos** | **Casos de Uso** | **Backlog de Produto** | **NFR Softgoal** | **IStar** |
