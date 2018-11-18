@@ -57,11 +57,10 @@ O desenvolvimento da atividade se constituiu na seguinte metodologia: Via Telegr
 * [UC12 - Seleção de Carro](SelecaoCarros)
 * [UC13 - Cadastro (Passageiro)](Cadastro)
 * [UC14 - Login](Caso_de_uso_login)
-* [UC15 - Motorista - Abrir Aplicativo](Aplicativo-Motorista)
-* [UC16 - Motorista - Abrir Avaliações](Avaliacao-Motorista)
-* [UC17 - abrir configurações](AbrirConfig)
-* [UC18 - Passageiro envolvido em acidente](Diagrama-de-caso-de-uso---Passageiro-envolvido-em-acidente)
-* [UC19 - Sair do aplicativo](Sair-Aplicativo)
+* [UC15 - Motorista](Aplicativo-Motorista)
+* [UC16 - Abrir Configurações](AbrirConfig)
+* [UC17 - Passageiro envolvido em acidente](Diagrama-de-caso-de-uso---Passageiro-envolvido-em-acidente)
+* [UC18 - Sair do Aplicativo](Sair-Aplicativo)
 
 ## 5. Conclusão
 

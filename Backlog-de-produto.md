@@ -2,26 +2,38 @@
 |----|------|---------|-----|
 | 16/11/2018 | 1.0 |Adição de informações sobre a metodologia| Luciano dos Santos|
 ***
-# Backlog de Produto
+
+# Sumário
+[1. Introdução](#1-Introdução)
+
+[2. Objetivo](#2-Objetivo)
+
+[3. Metodologia](#3-Metodologia)
+
+[4. Product Backlog](#4-Product-Backlog)
+
+[5. Conclusão](#5-Conclusão)
+
+[6. Referências](#6-Referências)
 
 ## 1. Introdução
 Este documento tem como objetivo apresentar as histórias dos usuários 
 e o product backlog do uber com foco em modelagem de requisitos para metodologia ágil.
-## 2. Objetivos
+## 2. Objetivo
 Aplicar a modelagem de requisitos para o levantamento de funcionalidade desejadas para o uber com base nas histórias do usuário.
 ## 3. Metodologia
 Cada integrante do grupo ficou responsável por uma parte das funcionalidades já levantadas anteriormente com a utilização da metodologia MoScoW, e também através dela foi decidido o grau de prioridade de cada história do usuário e a pontuação. A escolha das funcionalidades chaves para implementação na primeira sprint, se deu pelas necessidades básicas já notadas para a execução do aplicativo.
 ## 4. Product Backlog
 ### [4.1. Viagem](Product-backlog-viagem)
 ### [4.2. Avaliação](Product-backlog-avaliacao)
-### [4.3. Recursos Adicionais]()
-### [4.4. Login/Perfil]()
-### [4.5. Logout]()
-### [4.6. Portabilidade]()
-### [4.7. Cadastro]()
-### [4.8. Pagamento]()
-### [4.9. Conta]()
-### [4.10. Ajuda]()
+### [4.3. Recursos Adicionais](Product-Backlog-recursos-adicionais)
+### [4.4. Login/Perfil](Product-backlog-login-perfil)
+### [4.5. Logout](Product-backlog-logout)
+### [4.6. Portabilidade](Product-backlog-Portabilidade)
+### [4.7. Cadastro](Product-backlog-cadastro)
+### [4.8. Pagamento](Product-backlog-pagamento)
+### [4.9. Conta](Product-backlog-conta)
+### [4.10. Ajuda](Product-backlog-ajuda)
 
 Tema | Épico | ID | Eu, como | Desejo | Para que eu possa| Sprint | Pontos | Prioridade | Rastreio |
 :---------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------:
