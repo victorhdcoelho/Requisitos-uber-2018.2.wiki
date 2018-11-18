@@ -7,7 +7,7 @@
 |03/10/2018|1.2|Adição do Caso de Uso de Formas de Pagamento|Luciano Santos|
 |03/10/2018|1.3|Adição do Caso de Uso de Cancelamento de viagem|Renan Schadt|
 |03/10/2018|1.4|Adição do Caso de Uso de local salvo|Renan Schadt|
-|03/10/2018|1.5|Adição do Caso de Uso de avaliação|Renan Schadt|
+|03/10/2018|1.5|Adição do Caso de Uso de avaliação|Rômulo Souza|
 |03/10/2018|1.6|Adição do Caso de Uso de Login por telefone|João Vítor|
 |03/10/2018|1.7|Adição do Caso de Uso de Login Motorista|João Lucas|
 |03/10/2018|1.8|Adição do Caso de Uso de Abrir Menu|João Vítor|
@@ -55,12 +55,11 @@ O desenvolvimento da atividade se constituiu na seguinte metodologia: Via Telegr
 * [UC10 - Login (Motorista)](FazerLogin-Motorista)
 * [UC11 - Abrir Menu](AbrirMenu)
 * [UC12 - Seleção de Carro](SelecaoCarros)
-* [UC13 - Cadastro (Passageiro)](Cadastro)
-* [UC14 - Login](Caso_de_uso_login)
-* [UC15 - Motorista](Aplicativo-Motorista)
-* [UC16 - Abrir Configurações](AbrirConfig)
-* [UC17 - Passageiro envolvido em acidente](Diagrama-de-caso-de-uso---Passageiro-envolvido-em-acidente)
-* [UC18 - Sair do Aplicativo](Sair-Aplicativo)
+* [UC13 - Login](Caso_de_uso_login)
+* [UC14 - Motorista](Aplicativo-Motorista)
+* [UC15 - Abrir Configurações](AbrirConfig)
+* [UC16 - Passageiro Envolvido em Acidente](Diagrama-de-caso-de-uso---Passageiro-envolvido-em-acidente)
+* [UC17 - Sair do Aplicativo](Sair-Aplicativo)
 
 ## 5. Conclusão
 
