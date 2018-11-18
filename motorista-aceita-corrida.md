@@ -1,4 +1,4 @@
-# Cenário 026 - [Motorista]((léxico)-motorista) aceita [corrida]((léxico)-corrida)
+## Cenário 026 - [Motorista]((léxico)-motorista) aceita [corrida]((léxico)-corrida) - V1.0
 
 ### Objetivo: 
 * [Motorista]((léxico)-motorista) [aceita]((léxico)-aceitar) a [corrida]((léxico)-corrida) do [passageiro]((léxico)-passageiro) para leva-lo ao [destino]((léxico)-destino-final).
@@ -33,4 +33,41 @@
 * Assalto.
 * Sequestro.
 * Falta de internete.
-* [carro]((léxico)-carro) quebrar. 
+* [carro]((léxico)-carro) quebrar.
+
+--- 
+
+## Cenário 026 - Motorista aceita corrida - V1.1
+
+### Objetivo: 
+* [Motorista]((léxico)-motorista) [aceita]((léxico)-aceitar) a [corrida]((léxico)-corrida) do [passageiro]((léxico)-passageiro) para levá-lo ao [destino]((léxico)-destino-final)
+
+### Contexto: 
+* C010 - Solicitar Viagem
+* [Motorista]((léxico)-motorista) está disposto a ir ao local de encontro
+
+### Atores: 
+* [Passageiro]((léxico)-passageiro), [Motorista]((léxico)-motorista)
+
+### Recursos: 
+* Internet, celular, [carro]((léxico)-carro) 
+
+### Episódios: 
+* Motorista é notificado sobre nova corrida
+* Motorista aceita nova corrida
+
+## Pós-Condições:
+* Passageiro recebe as informações do motorista
+* Motorista se desloca até a localização do passageiro
+
+### Restrições: 
+* Ter conexão com a internet
+* Estar de acordo com as normas do aplicativo
+
+### Exceções: 
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Travamento do aplicativo](aplicativo-não-funciona)
+* Falha na transmissão de informações para a central de processamento Uber
+* Falha na recepção de informações por parte do [motorista](motorista)
+
+### Referências:
