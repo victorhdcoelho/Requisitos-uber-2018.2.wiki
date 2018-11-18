@@ -68,8 +68,12 @@ Pagamento | Forma de Pagamento | US050 | Passageiro | Realizar pagamento com cr�
 Pagamento | Forma de Pagamento | US051 | Passageiro | Realizar pagamento com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | 13 | Must | [Cenário 020](realizar-pagamento-com-paypal)
 Pagamento | Forma de Pagamento | US052 | Passageiro | Realizar pagamento com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | 13 | Must | [Cenário 040](Realizar-pagamento-com-uber-pré-pago)
 Pagamento | Promoções | US053 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | 8 | Must | [Cenário 018](Adicionar-código-promocional)
-Conta | Excluir | US054 | Passageiro | Excluir conta | Me desvincular do aplicativo | ... |  | Must | 
+Conta | Excluir | US054 | Passageiro | Excluir conta | Me desvincular do aplicativo | ... |  | Must | duct backlog do uber com foco em modelagem de requisitos para metodologia ágil.
 Viagem | Pré-viagem | US055 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... |  | Must | 
 Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... |  | Must |
 Ajuda | Pós-viagem | US057 | Passageiro | Visualizar histórico de viagem | Verificar viagens passadas | ... |  | Must |
 
+## 5. Conclusão
+Foi possível realizar o levantamento das principais funcionalidades que podem ser implementadas na primeira sprint, que são funcionalidades relacionadas ao funcionamento básico do aplicativo, como pagamento, cadastro do motorista/passageiro, cadastro de automóveis e viagem no geral. 
+## 6. Referências
+SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 17. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
