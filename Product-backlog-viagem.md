@@ -23,7 +23,7 @@ Viagem | Pré-viagem | US055 | Passageiro | Escolher tipo de carro | Usufruir de
 Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... |  | Must | [UC02](Caso_de_uso_passageiro_agenda_viagem) | 
 
 ## Viagem
-- [US01 - Visualizar mapa da minha redondeza](#US01-Visualizar-mapa-da-minha-redondeza)
+- [US01 - Visualizar mapa da minha redondeza](US01-Visualizar-mapa-da-minha-redondeza)
 - [US02 - Re-centralizar meu mapa]()
 - [US03 - Inserir o meu local de destino]()
 - [US04 - Visualizar meu histórico de destinos]()
