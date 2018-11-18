@@ -1,9 +1,9 @@
 # Caso de Uso: Cancelamento de Viagem 
 
-## Versão 1
+## Versão 1.0
 ![Caso de Uso: Cancelamento de Viagem](http://i65.tinypic.com/257m5g8.jpg)
 
-## Versão 2
+## Versão 2.0
 
 ![](https://image.ibb.co/hFa2jf/US37.png)
 
