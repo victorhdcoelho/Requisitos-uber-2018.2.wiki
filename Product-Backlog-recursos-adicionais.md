@@ -18,15 +18,15 @@ Recursos Adicionais| Cupom de Desconto| US039| Passageiro| Adicionar cupom para 
 Recursos Adicionais  | Local Salvo | US054 | Passageiro | Salvar local | Selecioná-lo facilmente ao fazer uma nova viagem | ... | 5 | Could | [Cenário 004](Adicionar-Local-Salvo)|
 
 ## Recursos Adicionais
-- [US018 – Visualizar Perfil / Motorista](US018–Visualizar-Perfil-/-Motorista)
-- [US019 – Sistema de Conquistas / Motorista](US019–Sistema-de-Conquistas-/-Motorista)
-- [US023 – Receber Ajuda / Passageiro](US023–Receber-Ajuda-/-Passageiro)
-- [US024 – Alterar configurações de privacidade / Passageiro
-](US024–Alterar-configurações-de-privacidade-/-Passageiro)
-- [US025 – Editar Conta](US025–Editar-Conta)
-- [US034 - Avaliar após a viagem o motorista](US034-Avaliar-após-a-viagem-o-motorista)
-- [US038 - Visualizar o local do Passageiro](US038-Visualizar-o-local-do-Passageiro)
-- [US039 - Visualizar o melhor trajeto](US039-Visualizar-o-melhor-trajeto)
+- [US18 – Visualizar Perfil / Motorista](#US18–Visualizar-Perfil-/-Motorista)
+- [US19 – Sistema de Conquistas / Motorista](#US19–Sistema-de-Conquistas-/-Motorista)
+- [US23 – Receber Ajuda / Passageiro](#US23–Receber-Ajuda-/-Passageiro)
+- [US24 – Alterar configurações de privacidade / Passageiro
+](#US24–Alterar-configurações-de-privacidade-/-Passageiro)
+- [US25 – Editar Conta](#US25–Editar-Conta)
+- [US34 - Avaliar após a viagem o motorista](#US34-Avaliar-após-a-viagem-o-motorista)
+- [US38 - Visualizar o local do Passageiro](#US38-Visualizar-o-local-do-Passageiro)
+- [US39 - Visualizar o melhor trajeto](#US39-Visualizar-o-melhor-trajeto)
 - []()
 - []()
 - []()
@@ -36,24 +36,24 @@ Recursos Adicionais  | Local Salvo | US054 | Passageiro | Salvar local | Selecio
 - []()
 - []()
 
-## US018 – Visualizar Perfil / Motorista
+## US18 – Visualizar Perfil / Motorista
 
 - [ ] O usuário deve ter acesso ao perfil a partir do menu lateral.
 
-## US019 – Sistema de Conquistas / Motorista
+## US19 – Sistema de Conquistas / Motorista
 
 - [ ] O usuário deve receber uma conquista quando o requisito para cumpri-la for terminado.
 - [ ] O usuário pode visualizar suas conquistas no seu perfil.
 
-## US023 – Receber Ajuda / Passageiro
+## US23 – Receber Ajuda / Passageiro
 
 - [ ] O usuário pode entrar em contato com a empresa por e-mail.
 
-## US024 – Alterar configurações de privacidade / Passageiro
+## US24 – Alterar configurações de privacidade / Passageiro
 
 Não tem critério de aceitação.
 
-## US025 – Editar Conta
+## US25 – Editar Conta
 
 - [ ] O usuário pode mudar seu nome.
 - [ ] O usuário pode mudar seu sobrenome.
@@ -61,18 +61,18 @@ Não tem critério de aceitação.
 - [ ] O usuário pode mudar seu e-mail.
 - [ ] O usuário pode mudar sua senha.
 
-## US034 - Avaliar após a viagem o motorista
+## US34 - Avaliar após a viagem o motorista
 - [ ] O passageiro tem que ter acesso as informaçẽos da corrida e na mesma tela poder avaliar de 1 a 5 estrelas o rendimento do motorista naquela corrida.
 - [ ] O passageiro tem que conseguir ver todas as informações na tela sem ter que dar scroll na página para isso;
 - [ ] As informações devem ser de fácil entendimento e de fácil leitura.
 - [ ] A informações não podem constrastar muito com a paleta de cores do app.
 - [ ] Caso a corrida tenha tido uma avaliação muito baixo tem aparecer uma tela para que o passageiro possa falar o porque daquela avaliação.
 
-## US038 - Visualizar o local do Passageiro
+## US38 - Visualizar o local do Passageiro
 
 - [ ] Deve-se ser possível, via GPS, localizar o local em que o Passageiro esteja na hora que for buscá-lo.
 - [ ] Só deve ser possível a localização do passageiro se caso o Motorista aceite a viagem
 
-## US039 - Visualizar o melhor trajeto
+## US39 - Visualizar o melhor trajeto
 - [ ] Via GPS, deve-se recomendar o melhor trajeto da viagem, como menor tempo de viagem, menos trânsito e etc.
 
