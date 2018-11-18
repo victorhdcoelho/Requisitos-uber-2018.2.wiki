@@ -56,7 +56,7 @@
 * Motorista é notificado sobre nova corrida
 * Motorista aceita nova corrida
 
-## Pós-Condições:
+### Pós-Condições:
 * Passageiro recebe as informações do motorista
 * Motorista se desloca até a localização do passageiro
 
