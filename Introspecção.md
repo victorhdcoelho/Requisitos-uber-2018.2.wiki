@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|17/10/2018|1.0|Adição de introspecção sobre pagamento | Luciano Santos |
-|17/10/2018|1.1|Adição de introspecção sobre perspectiva do passageiro | Rômulo Souza |
+|18/11/2018|1.0|Adição de introspecção sobre pagamento | Luciano Santos |
+|18/11/2018|1.1|Adição de introspecção sobre perspectiva do passageiro | Rômulo Souza |
 
 ## INT01 - Pagamento
 
