@@ -24,25 +24,25 @@
 
 2. [Usabilidade](#2-Usabilidade)
 
-* 2.1. [RU01](#2.1-RU01)
+    2.1. [RU01](#2.1-RU01)
 
-* 2.2. [RU02](#2.2-RU02)
+    2.2. [RU02](#2.2-RU02)
 
-* 2.3. [RU03](#2.3-RU03)
+    2.3. [RU03](#2.3-RU03)
 
 3. [Confiabilidade](#3-Confiabilidade)
 
-* 3.1. [RC01](#3.1-RC01)
+    3.1. [RC01](#3.1-RC01)
 
-* 3.2. [RC02](#3.2-RC02)
+    3.2. [RC02](#3.2-RC02)
 
 4. [Desempenho](#4-Desempenho)
 
-* 4.1. [RD01](#4.1-RD01)
+    4.1. [RD01](#4.1-RD01)
 
-* 4.2. [RD02](#4.2-RD02)
+    4.2. [RD02](#4.2-RD02)
 
-* 4.3. [RD03](#4.3-RD03)
+    4.3. [RD03](#4.3-RD03)
 
 5. [Suportabilidade](#5-Suportabilidade)
 
@@ -54,13 +54,13 @@
 
 9. [Interfaces](#9-Interfaces)
 
-* 9.1. [Usuário](#9.1-Usuário)
+    9.1. [Usuário](#9.1-Usuário)
 
-* 9.2. [Hardware](#9.2-Hardware)
+    9.2. [Hardware](#9.2-Hardware)
 
-* 9.3. [Software](#9.3-Software)
+    9.3. [Software](#9.3-Software)
 
-* 9.4. [Comunicação](#9.4-Comunicação)
+    9.4. [Comunicação](#9.4-Comunicação)
 
 10. [Observações Legais de Direitos Autorais](#10-Observações-Legais-de-Direitos-Autorais)
 
