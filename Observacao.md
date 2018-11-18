@@ -1,3 +1,14 @@
+## 1. Introdução
+Esse documento tem como finalidade apresentar os requisitos levantados, através da técnica de observação realizada pelos integrantes do grupo.
+## 2. Objetivos
+Identificar requisitos que não foram elicitados anteriormente, através das técnicas já apresentadas na disciplina.
+
+## 3. Metodologia
+A técnica de observação foi realizada através do uso do aplicativo do uber, onde foram analisadas a interação com o usuário normal, visão técnica dos integrantes do grupo. Onde cada integrante ficou responsável por uma parte do aplicativo e pela análise da mesma.
+
+## 4. Observação
+
+
 |**ID**|**Requisitos Gerais**|**Prioridade**|**Rastro (min:seg)**|
 |------------| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------| ----------------| ----------------------|
 |RF065|É necessário que a localização do smartphone esteja ligada para fazer uso da funcionalidade principal do aplicativo.|Must|00:05
@@ -42,3 +53,13 @@
 |RF092|O menu “Configurações” deve conter uma opção para configurar perfil familiar.|Could|01:27
 |RF093|O menu “Configurações” deve conter uma opção para gerenciar privacidade.|Could|01:27
 |RF094|O menu “Configurações” deve conter um botão para se deslogar do aplicativo.|Must|01:27
+
+
+
+## 5. Conclusão
+Foram elicitado uma quantidade grande de requisitos em relação aos levantamentos anteriores, onde a interação dos integrantes do grupo entre o aplicativo facilitou a identificação dos requisitos.
+
+
+## 6. Referências
+
+SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
