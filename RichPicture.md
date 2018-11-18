@@ -56,4 +56,4 @@ O principal objetivo de realizar esses richpictures é identificar:
 
 ## 6. Referências
 
-Slides da aula 4.
+* SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 04. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
