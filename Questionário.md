@@ -3,6 +3,7 @@
 |13/11/2018|1.0|Adição do questionário 1|João Lucas|
 |16/11/2018|2.0|Adição do questionário 2|João Vítor|
 |18/11/2018|3.0|Adição dos resultados do questionário 1|João Lucas|
+|18/11/2018|4.0|Adição de introdução, metodologia, conclusão e objetivos|João Lucas|
 
 ### Sumário 
 
