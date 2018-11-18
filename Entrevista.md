@@ -29,7 +29,7 @@ O principal objetivo da entrevista é aproxima o engenheiro de requisitos com o 
 
 Os alunos João Lucas e João Vítor foram os únicos que participaram dessa técnica por conhecer Motoristas da Uber. Os estudantes elaboram em conjunto 11 questões para serem respondidas aos motoristas Élvis de Paula e Diego Lemos.
 
-## 4. Casos de Uso
+## 4. Entrevistas
 
 ### [ENT01 - Élvis de Paula](entrevista1)
 
