@@ -26,7 +26,7 @@
 ![](https://image.ibb.co/eU3ruf/avaliacao.png)
 
 ## 6 - Uber é pedido pelo passageiro
-![](https://image.ibb.co/e3RpiA/Carros-Uber.png)
+![](https://preview.ibb.co/e92y70/index.png)
 
 ## 7 - SD - Motorista 
 ![](https://image.ibb.co/dBEvqq/SD.png)
