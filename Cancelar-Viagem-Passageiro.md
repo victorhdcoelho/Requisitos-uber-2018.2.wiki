@@ -68,8 +68,6 @@ https://help.uber.com/h/56270015-1d1d-4c08-a460-3b94a090de23
 * [Motorista](motorista) está apto a [receber novas viagens]((léxico)-receber-viagem)
 
 ### Restrições: 
-* O [passageiro]((léxico)-passageiro) deve ter [solicitado a viagem]((léxico)-chamar-um-uber)
-* O [motorista](motorista) deve ter [confirmado a viagem]((léxico)-confirmar-viagem) 
 * A [taxa de cancelamento]((léxico)-taxa-de-cancelamento) deve ser aplicada quando o [passageiro]((léxico)-passageiro) [cancela a viagem](cancelar-viagem) mais de 5 minutos depois de chamá-la
 * A [taxa de cancelamento]((léxico)-taxa-de-cancelamento) não deve ser aplicada ao [passageiro]((léxico)-passageiro), caso o [motorista](motorista) esteja mais de 5 minutos atrasado
 * A [taxa de cancelamento]((léxico)-taxa-de-cancelamento) não deve ser aplicada ao [passageiro]((léxico)-passageiro), caso o [aplicativo](aplicativo) detecte que o [motorista](motorista) não está se deslocando ao [local partida]((léxico)-local-de-partida)
@@ -80,6 +78,7 @@ https://help.uber.com/h/56270015-1d1d-4c08-a460-3b94a090de23
 * [Aplicativo trava](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
 * Falha na recepção de informações por parte do [motorista](motorista)
+* Passageiro não confirma cancelamento
 
 ### Referências:
 https://help.uber.com/h/56270015-1d1d-4c08-a460-3b94a090de23
