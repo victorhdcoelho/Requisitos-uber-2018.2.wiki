@@ -23,7 +23,7 @@
 ![](https://image.ibb.co/eXMSZf/index.png)
 
 ## 5 - SR - Avaliação do Passageiro
-![](https://ibb.co/cYJPEf)
+![](https://image.ibb.co/eU3ruf/avaliacao.png)
 
 ## 6 - Uber é pedido pelo passageiro
 ![](https://image.ibb.co/e3RpiA/Carros-Uber.png)
