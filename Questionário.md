@@ -19,14 +19,15 @@
 6. [Referências](#6-Referências)
 
 ## 1. Introdução
-A entrevista é um dos recursos fundamentais, com ela é possível encontrar requisitos do sistema. Trata-se de uma técnica de elicitação mais flexível, permitindo adquirir informações de caráter subjetivos.
+Questionários é a técnica de elicitação inflexível, pois impossibilita a análise das questões subjetivas. Apesar de ser uma técnica mais abrangente pois é a capaz de lidar com várias pessoas para encontrar os requisitos do sistema.
 
 ## 2. Objetivos
-O principal objetivo da entrevista é aproxima o engenheiro de requisitos com o usuário do sistema pois através dela é possível conferir a atuação do sistema.
+
+O questionário se usa quando há necessidade de levantamento estático de informações. Serve para identificação de problemas e propor melhorias no sistema.
 
 ## 3. Metodologia
 
-Os alunos João Lucas e João Vítor foram os únicos que participaram dessa técnica por conhecer Motoristas da Uber. Os estudantes elaboram em conjunto 11 questões para serem respondidas aos motoristas Élvis de Paula e Diego Lemos.
+Os alunos João Lucas e João Vítor realizam questionários com perguntas distintas. O questionário 1 realizado por João Lucas foi criado no sábado 08 de setembro e publicado no grupo oficial da FGA do Facebook em um tempo de 24 horas obtendo no total 81 respostas com perguntas referentes ao uso do Uber e de formas de pagamento.
 
 ## 4. Questionários
 
@@ -48,7 +49,7 @@ Os alunos João Lucas e João Vítor foram os únicos que participaram dessa té
 
 ## 5. Conclusão
 
-Com as entrevistas dos motoristas, pode-se perceber uma outra visão em relação a Uber e o Aplicativo do Motorista (Uber Driver). Com isso, a base de informações da Uber acaba ficando mais ampla pois agora pode-se elicitar os requisitos "do outro lado da moeda".
+Com os resultados obtidos, o questionário serviu na demostração da quantidade de usuários e o impacto que os serviços de transportes via aplicativos têm no mundo de hoje, mas a utilização desses resultados não foram muito prático no recolhimento de requisitos funcionais e não-funcionais. 
 
 ## 6. Referências
 
