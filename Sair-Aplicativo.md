@@ -3,8 +3,9 @@
 
 ## Descrição
 O usuário deseja ser deslogado de uma conta do aplicativo na qual ele tinha entrado anteriormente.
+
 ## Atores
-* **Usuário –** O passageiro é o “cliente” da Uber, ele utiliza o aplicativo para ser levado de um local inicial até um destino final.
+* Usuário
 
 ## Pré-Condições
 * O usuário deve estar conectado a internet;
@@ -12,18 +13,12 @@ O usuário deseja ser deslogado de uma conta do aplicativo na qual ele tinha ent
 * O usuário deve estar logado.
 * O usuário deve conseguir acessar o menu.
 
-
 ## Fluxo Básico
 1. O caso se inicia quando o usuário incia o aplicativo estando logado.
 2. O usuário realiza o caso de uso “UC007 – Abrir configurações.”
 3. O usuário aperta onde está escrito Sair.
 4. O usuário agora está deslogado de sua conta.
 5. O caso de uso termina.
-
-
-## Fluxo Alternativo
-
-## Fluxo de Exceção
 
 ## Pós-Condições
 * O usuário deve ir para a página de login depois de se deslogar do aplicativo.
