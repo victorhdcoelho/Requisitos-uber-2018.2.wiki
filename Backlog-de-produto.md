@@ -74,7 +74,7 @@ Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... 
 Ajuda | Pós-viagem | US057 | Passageiro | Visualizar histórico de viagem | Verificar viagens passadas | ... |  | Must | [Cenário 44](Visualizar-Historico-de-Viagens) |
 
 ## 5. Conclusão
-Foi possível realizar o levantamento das principais funcionalidades que podem ser implementadas na primeira sprint, que são funcionalidades relacionadas ao funcionamento básico do aplicativo, como pagamento, cadastro do motorista/passageiro, cadastro de automóveis e viagem no geral. 
+Foi possível realizar o levantamento das principais funcionalidades que podem ser implementadas na primeira sprint, que são funcionalidades relacionadas ao funcionamento básico do aplicativo, como pagamento, cadastro do motorista/passageiro, cadastro de automóveis e viagem no geral, gerando um total de 57 histórias do usuário. 
 ## 6. Referências
 SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 17. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
