@@ -1,4 +1,4 @@
-# Cenário 002 - Cancelar Viagem (Motorista)
+# Cenário 002 - Cancelar Viagem (Motorista) - V1.0
 
 ### Objetivo:
 * Descrever as etapas do [cancelamento de viagem](cancelar-viagem) por parte do [motorista](motorista).
@@ -34,4 +34,46 @@
 * Falha na recepção de informações por parte do [passageiro]((léxico)-passageiro)
 
 ### Fonte:
+https://help.uber.com/h/053be67d-5404-40ba-a54e-9d5c864fe1c8
+
+---
+
+# Cenário 002 - Cancelar Viagem (Motorista) - V1.1
+
+### Objetivo:
+* Descrever as etapas do [cancelamento de viagem](cancelar-viagem) por parte do [motorista](motorista).
+
+### Contexto / Pré-Condições: 
+* C010 - Solicitar Viagem
+* [Motorista](motorista) deseja [cancelar a viagem](cancelar-viagem)
+* [Passageiro]((léxico)-passageiro) ainda não entrou no carro do [motorista](motorista)
+
+### Atores: 
+* [Passageiro]((léxico)-passageiro) e [Motorista](motorista)
+
+### Recursos: 
+* [Carro]((léxico)carro), [Celular](smartphone), [Corrida](viagem), [Aplicativo](aplicativo), Conexão com a Internet
+
+### Episódios: 
+* [Motorista](motorista) solicita cancelamento
+* [Motorista](motorista) recebe informações acerca do cancelamento
+* [Motorista](motorista) informa motivo do cancelamento
+* [Motorista](motorista) confirma cancelamento
+
+### Pós-Condições:
+* [Motorista](motorista) está apto a [receber nova viagem]((léxico)-receber-viagem)
+* [Passageiro]((léxico)-passageiro) recebe a informação da viagem cancelada
+* [Passageiro]((léxico)-passageiro) está apto a [solicitar novas viagens]((léxico)-chamar-um-uber)
+
+### Restrições:
+* O índice de viagens canceladas do [motorista](motorista) deve subir
+
+### Exceções:
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Travamento do aplicativo](aplicativo-não-funciona)
+* Falha na transmissão de informações para a central de processamento Uber
+* Falha na recepção de informações por parte do [passageiro]((léxico)-passageiro)
+* Motorista não confirma cancelamento
+
+### Referências:
 https://help.uber.com/h/053be67d-5404-40ba-a54e-9d5c864fe1c8
