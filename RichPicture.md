@@ -4,7 +4,8 @@
 |11/09/2018|1.1|Adição de conteúdo introdutório|João Pedro|
 |18/09/2018|1.1.1|Organização da versão 1.0|Davi Alves|
 |16/11/2018|1.2|Criação da estrutura da página|João Vítor|
-|17/11/2018|1.3|Adição dos itens Introdução, Objetivo, Metodologia e Conclusão|João Vítor| 
+|17/11/2018|1.3|Adição dos itens Introdução, Objetivo, Metodologia e Conclusão|João Vítor|
+|17/11/2018|2.0|Adição do item Referências|João Vítor|
 
 # Sumário
 [1. Introdução](#1-Introdução)
@@ -56,4 +57,4 @@ O principal objetivo de realizar esses richpictures é identificar:
 
 ## 6. Referências
 
-* SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 04. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 04. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
