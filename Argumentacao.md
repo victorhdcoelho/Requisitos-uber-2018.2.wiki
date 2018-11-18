@@ -6,20 +6,20 @@
 |16/11/2018|1.3|Criando a página de versão 1.2|João Vítor|
 |17/11/2018|1.3|Adição dos itens Introdução, Objetivo, Metodologia e Conclusão|João Vítor|
 |17/11/2018|2.0|Adição do item Referências|João Vítor| 
+|18/11/2018|2.1|Pequenas Correções|João Lucas|
 
 # Sumário
-[1. Introdução](#1-Introdução)
+1. [Introdução](#1-Introdução)
 
-[2. Objetivo](#2-Objetivo)
+2. [Objetivo](#2-Objetivo)
 
-[3. Metodologia](#3-Metodologia)
+3. [Metodologia](#3-Metodologia)
 
-[4. Argumentação](#4-Argumentação)
+4. [Argumentação](#4-Argumentação)
+ 
+5. [Conclusão](#5-Conclusão)
 
-[5. Conclusão](#5-Conclusão)
-
-[6. Referências](#6-Referências)
-
+6. [Referências](#6-Referências)
 
 ## 1. Introdução
 
