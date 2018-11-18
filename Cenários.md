@@ -22,7 +22,7 @@
 ### Objetivo:
 * Mostrar o processo de cadastro no [aplicativo](aplicativo) de [passageiros](Passageiro)
 
-### Contexto: 
+### Contexto / Pré-Condições: 
 * [Passageiro](Passageiro) não tem uma conta Uber
 * [Passageiro](Passageiro) deseja utilizar os serviços providos pela Uber
 
@@ -103,7 +103,45 @@ https://help.uber.com/pt-BR/riders/article/como-crio-uma-conta-uber?nodeId=fdfc0
 
 ### Referências:
 
+## C043 - Realizar Viagem - V1.1 
 
+### Objetivo: 
+* Realizar uma viagem no [aplicativo da Uber](aplicativo).
+
+### Contexto / Pré-Condições: 
+* C010 - Solicitar Viagem
+
+### Atores: 
+* [Passageiro]((léxico)-passageiro)
+
+### Recursos: 
+* Celular,  [Aplicativo](aplicativo), Conexão com a Internet, Localização
+
+### Episódios: 
+* Passageiro acompanha localização do motorista até chegar ao local de partida
+* Passageiro é notificado da chegada do motorista
+* Passageiro entra no carro
+* Passageiro é entregue em seu destino escolhido
+
+### Pós-Condições:
+* Passageiro paga a viagem com o método de pagamento selecionado anteriormente
+* Motorista está apto a buscar novos passageiros
+* Passageiro pode solicitar novas viagens
+
+### Restrições: 
+* Passageiro pode acompanhar o trajeto com a viagem em andamento 
+
+### Exceções: 
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Aplicativo trava](aplicativo-não-funciona)
+* Falha na transmissão de informações para a central de processamento Uber
+* [Passageiro]((léxico)-passageiro) não está no local de partida
+* Motorista não busca passageiro
+
+### Versões Anteriores:
+* [C043 - Realizar viagem - V1.0](Realizar-viagem)
+
+### Referências:
 
 * [Cenário 001 - Cancelar Viagem (Passageiro)](cancelar-viagem-passageiro)
 * [Cenário 002 - Cancelar Viagem (Motorista)](cancelar-viagem-motorista)
