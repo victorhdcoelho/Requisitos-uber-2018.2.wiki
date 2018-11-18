@@ -1,16 +1,16 @@
 # Introdução
-Uma das mais importantes partes em uma baseline de requisitos é a parte de priorização. Essa parte é responsável não apenas por eliminar requisitos menos significativos mas também por estabelecer e dar embassamento para a escolha daquele requisitos que irão para o processo de desenvolvimento de alguma funcionalidade e/ou melhoria de algum processo dentro do problema em questão. Então, graças a isso foi visto a necessidade de escolher um dos muitos métodos de priorização. Dentre esses métodos um dos mais conhecidos e que vai ser usado nesse modulo da disciplina é o MoSCoW.   
-O MoSCoW é uma técnica para ajuda de priorização de itens, escopo, requisitos, classificação de mudanças.    
+Uma das mais importantes partes em uma baseline de requisitos é a parte de priorização. Essa parte é responsável não apenas por eliminar requisitos menos significativos mas também por estabelecer e dar embassamento para a escolha daquele requisitos que irão para o processo de desenvolvimento de alguma funcionalidade e/ou melhoria de algum processo dentro do problema em questão. Então, graças a isso foi visto a necessidade de escolher um dos muitos métodos de priorização. Dentre esses métodos um dos mais conhecidos e que vai ser usado nesse modulo da disciplina é o __MoSCoW__.   
+O __MoSCoW__ é uma técnica para ajuda de priorização de itens, escopo, requisitos, classificação de mudanças.    
 
-O MoSCoW é dividido em 4 partes:   
+O __MoSCoW__ é dividido em 4 partes:   
 
 * __Must:__ Que consiste em tudo que é imprencidível para o escopo do projeto. Que sejam funcionalidades __bases__ do seu projeto.
 * __Should:__ Tudo que é importante para o escopo do projeto mas caso não tenha o produto não perderá seu valor de negócio.
 * __Could:__ Itens opcionais para a aplicação que são muito das vezes usado para agradar o cliente com funcionalidades extras.
 * __Won't:__ Tudo aquilo que será descartado da aplicação, ou seja, não será desenvolvido.
 
-## Vantagens de se utilizar MoSCoW:
-* Os requisitos que são priorizados com MoSCoW podem ser facilmente "traduzida" para user stories no caso de uma metodologia ágil como o SCRUM, em queu requisitos com priorização como MUST ou SHOULD tem que ser entregues durante a sprint.   
+## Vantagens de se utilizar __MoSCoW__:
+* Os requisitos que são priorizados com __MoSCoW__ podem ser facilmente "traduzida" para user stories no caso de uma metodologia ágil como o SCRUM, em queu requisitos com priorização como MUST ou SHOULD tem que ser entregues durante a sprint.   
 * Aumenta a interação com o cliente uma vez que esse tipo de métodologia pode facilmente ser entendida por clientes que não sabem muito a respeito de requisitos de software, assim aumentando a interação desenvolvedor cliente fácilitando a entrega de um produto final que seja condizente com o que o cliente queria.
 * Requisitos que são classificados como Won't podem ser cortados do projeto fazendo reduções de custo de produção com isso.
     
