@@ -1,3 +1,8 @@
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|17/10/2018|1.0|Adição de introspecção sobre pagamento | Luciano Santos |
+|17/10/2018|1.1|Adição de introspecção sobre perspectiva do passageiro | Rômulo Souza |
+
 ## INT01 - Pagamento
 
 ![INT01](https://image.ibb.co/f1DfQL/Introspec-o-Formas-de-Pagamento.png)
