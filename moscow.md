@@ -53,7 +53,7 @@ Essa metodologia é muito rápida na hora da priorização do requistos e possui
 |RF016|A aplicação tem que solicitar ao usuário um ponto de partida da corrida.|Must|Story Telling
 |RF017|A aplicação tem que validar se o endereço do usuário existe|Must|Story Telling
 |RF018|A aplicação tem que avaliar endereços com o nome ou posição próximos ao que ele digitou e mostrar ao usuário.|Should|Story Telling
-|RF019|O usuário tem que receber dicas de lugares para que ele possa ir caso tenha digitado metade do endereço ou o endereço errado.|Would|Story Telling
+|RF019|O usuário tem que receber dicas de lugares para que ele possa ir caso tenha digitado metade do endereço ou o endereço errado.|Won't|Story Telling
 |RF020|A aplicação tem que solicitar ao usuário que ele possa pedir a viagem ou não.|Must|Story Telling
 |RF021|O usuário tem que ser capaz antes de confirmar a viagem ver o preço por tipo de carro.|Must|Story Telling
 |RF022|A aplicação tem que calcular a trajetória do usuário para cada tipo de carro disponível. E mostrar o preço ao usuário.|Must|Story Telling
