@@ -6,10 +6,11 @@
 
 # Versão 2.0
 
-![https://image.ibb.co/gtTx0L/us4.png]
+![](https://image.ibb.co/gtTx0L/us4.png)
 
 ## Descrição
 Este caso de uso relata como é feito o cancelamento de viagem por parte do motorista, no aplicativo da Uber.
+
 ## Atores
 * Passageiro
 * Motorista
