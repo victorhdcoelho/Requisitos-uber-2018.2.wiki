@@ -148,7 +148,7 @@ Vídeo:**[*https://vimeo.com/290390538*](https://vimeo.com/290390538)
 |RF093|O menu “Configurações” deve conter uma opção para gerenciar privacidade.|Could|01:27
 |RF094|O menu “Configurações” deve conter um botão para se deslogar do aplicativo.|Must|01:27
 
-# INT3
+# INT1
 
 |**ID** |**Requisito**|**Prioridade**|**Rastro**|
 |-------|-------------|--------------|-------   |
