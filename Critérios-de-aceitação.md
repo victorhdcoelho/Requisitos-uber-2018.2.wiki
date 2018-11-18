@@ -9,7 +9,7 @@
 
 ## US002 - Re-centralizar meu mapa
 - [ ] O botão para re-centralizar o mapa deve se localizar na lateral direita na parte inferior da tela
-- [ ] Animação de re-centralizar
+- [ ] Deve executar uma animação ao clicar no botão de re-centralizar
 
 ## US003 - Inserir o meu local de destino
 - [ ] O campo para escrever o local de destino deve se localizar na parte superior da tela
@@ -18,20 +18,23 @@
 
 ## US004 - Visualizar meu histórico de destinos
 - [ ] O histórico deve aparecer abaixo do campo de digitar endereço
-- [ ] Cada destino do histórico é clicável
-- [ ] Ao selecionar um destino do histórico, é mostrado o caminho da localização do usuário até esse destino
+- [ ] Cada destino do histórico deve ser clicável
+- [ ] Ao selecionar um destino do histórico, deve ser mostrado o caminho da localização do usuário até esse destino
 
 ## US005 - Ser informado sobre o valor da corrida
 - [ ] O valor mostrado deve ser em reais
-- [ ] O valor estimado deve ser calculado com base no caminho, horário e quantia de motoristas nas redondezas
+- [ ] O valor estimado deve ser calculado com base na distância, horário e quantia de motoristas nas redondezas
+- [ ] Deve ser mostrado o valor da mesma corrida para os outros tipos de veículo
 
 ## US006 - Ser informado sobre o tempo estimado da corrida
 - [ ] O tempo estimado deve ser mostrado no formato "Tempo estimado da viagem é de 40 minutos"
-- [ ] O tempo estimado é calculado com base na distância do motorista até o passageiro, distância do passageiro até seu destino final e o trânsito que incide sobre o caminho
+- [ ] O tempo estimado deve ser calculado com base na distância do motorista até o passageiro, distância do passageiro até seu destino final e o trânsito que incide sobre o caminho
+- [ ] Deve ser mostrado o tempo de chegada do motorista à localização do passageiro
 
 ## US007 - Ser informado sobre meu método de pagamento padrão
 - [ ] O método de pagamento padrão deve aparecer na parte inferior esquerda da tela
-- [ ] O formato para cartões é (****9999) contendo os últimos 4 dígitos do cartão
+- [ ] Deve haver a opção de selecionar outro método de pagamento
+- [ ] O formato para cartões a ser utilizado deve ser (****9999) contendo os últimos 4 dígitos do cartão
 - [ ] Um ícone deve aparecer ilustrando o método de pagamento
 
 ## US008 - Receber avisos de valores de corrida diferentes do normal
