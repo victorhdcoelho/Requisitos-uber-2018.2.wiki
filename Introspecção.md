@@ -1,3 +1,81 @@
 ## INT01 - Pagamento
 
 ![INT01](https://image.ibb.co/f1DfQL/Introspec-o-Formas-de-Pagamento.png)
+
+## INT02 - Perspectiva do Passageiro
+Quanto ao passageiro
+
+GPS:
+- Deve haver um sistema posição global
+- Deve ser possível navegar pelo GPS 
+- Deve ser possível ver minha localização atual no gps do aplicativo 
+- Deve ser possível retornar para minha localização atual com apenas um clique 
+- Deve ser possível ver, no gps do aplicativo, os veículos de ubers disponíveis, em tempo real 
+
+Solicitar viagem:
+- Deve ser possível solicitar uma viagem para uma localização específica 
+- Deve ser possível selecionar localizações de viagens recentes, para agilizar o processo 
+- Deve ser possível olhar o preço da viagem antes de aceitá-la 
+- Deve ser possível escolher o tipo do veículo em que se quer viajar 
+- Deve ser possível analisar os dados do motorista e do carro solicitado pelo aplicativo 
+- Deve ser possível escolher o modo de pagamento antes de confirmar a viagem 
+- Deve ser possível ver o tempo estimado e a distancia até o destino 
+
+Enquanto espera o motorista:
+- Deve ser possível me comunicar com o motorista pelo aplicativo 
+- Deve ser possível  ver a localização do carro do motorista em tempo real 
+
+Após encerrada a viagem:
+- Deve ser possível avaliar o motorista de 1 a 5 estrelas 
+- Deve ser possível dar o feedback sobre o motorista para a uber 
+- Deve ser possível fazer um elogio ao motorista 
+- Deve ser possível dar uma gorjeta ao motorista 
+
+Menu lateral:
+- Deve haver um menu lateral com as demais informações do aplicativo 
+- Deve ser possível ver a média das avaliações no menu lateral 
+- Deve aparecer a foto de perfil no menu lateral 
+- Deve haver uma mensagem incentivando o cliente a se tornar um motorista de uber 
+- Deve haver titulos direcionando para o historico de viagens, para o guia de ajuda, para a configuração das formas de pagamento, para o guia de viagens com desconto e para as configurações em geral 
+- Deve haver um título direcionando para uma propaganda do uber eats 
+- Deve haver um título direcionando para as informações legais do aplicativo 
+
+Menu lateral – Historico de viagens:
+- Deve ser possível ver todas viagens já feitas 
+- Deve ser possível selecionar uma viagem para ver os detalhes desta 
+- Nos detalhes da viagem deve ser possível ver o caminho percorrido, data, horário, valor da viagem, avaliação dada ao motorista, uma aba de ajuda e um recibo com todos os valores cobrados pela uber 
+- Deve ser possível ver todas as viagens agendadas 
+- Deve ser possível ver as viagens feitas com perfil familiar 
+
+Menu lateral – Ajuda
+- Deve ser possível relatar um problema sobre a última viagem 
+- Deve redirecionar para problemas específicos: revisão do valor de viagens, opções de conta e pagamento, o guia da uber, cadastrando, outros problemas, acessibilidade 
+
+Menu lateral – Pagamento
+
+- Deve ser possível escolher as formas de pagamento, entre cartão de crédito ou débito, dinheiro, paypal, uber pré-pago 
+- Deve ser possível cadastrar mais de uma forma de pagamento 
+- Deve ser possível criar perfis de usuários com preferências de pagamento para cada perfil 
+- Deve ser possível adicionar códigos promocionais 
+
+Menu lateral – Viagens com desconto
+
+- Deve ser possível compartilhar o código promocional do usuário em diversas plataformas para ganhar cupons de desconto 
+- Deve ser possível compartilhar o código promocional do usuário diretamente com o what’s app 
+
+Menu lateral – Configurações
+
+- Deve ser possível editar o perfil de usuário 
+- Deve ser possível salvar localizações específicas para facilitar seu acesso 
+- Deve ser possível adicionar contatos de segurança, para que estes acompanhem suas viagens com a Uber 
+- Deve ser possível configurar o perfil familiar 
+- Deve ser possível configurar a privacidade das informações compartilhadas com a Uber 
+- Deve ser possível realizar o logout da aplicação 
+
+Menu lateral – Configurações – privacidade
+- Deve ser possível permitir ou não o compartilhamento da localização com a Uber
+- Deve ser possível permitir ou não o compartilhanento da localização em tempo real com o motorista
+- Deve ser possível permitir ou não a sincronização dos contatos do telefone com o aplicativo (não existe mais)
+- Deve ser possível alterar as preferências das notificações 
+- Deve ser possível sincronizar o calendário do celular com o aplicativo (não existe mais) 
+- Deve ser possível exluir a conta do usuário 
