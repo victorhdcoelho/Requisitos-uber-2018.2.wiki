@@ -20,10 +20,10 @@
 ![](http://i63.tinypic.com/512gpy.png)
 
 ## 4 - SR - Cancelamento de Viagem - Passageiro
-![](https://i.imgur.com/YCTYX6j.png)
+![](https://image.ibb.co/eXMSZf/index.png)
 
 ## 5 - SR - Avaliação do Passageiro
-![](http://i68.tinypic.com/2yl6ya8.png)
+![](https://ibb.co/cYJPEf)
 
 ## 6 - Uber é pedido pelo passageiro
 ![](https://image.ibb.co/e3RpiA/Carros-Uber.png)
