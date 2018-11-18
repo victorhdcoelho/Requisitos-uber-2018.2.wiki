@@ -11,9 +11,9 @@ A forma que foi feito nosso brainstorming se consiste em 15 min de debate de ide
 Esse método de elicitação é muito bom para elicitar novas ideias mas para ideias que já existem mostra que não consegue explorar muito bem o dominio.
 
 # Referências
-[https://brunobrum.wordpress.com/2011/04/27/principais-tecnicas-de-levantamento-de-requisitos-de-sistemas/ ](https://brunobrum.wordpress.com/2011/04/27/principais-tecnicas-de-levantamento-de-requisitos-de-sistemas/)
-[https://engenhariasoftware.wordpress.com/2010/12/01/tecnicas-para-desenvolver-um-brainstorm/ ](https://engenhariasoftware.wordpress.com/2010/12/01/tecnicas-para-desenvolver-um-brainstorm/ )
-[https://treinamentowaei.wordpress.com/tecnicas-de-levantamento-de-requisitos/ ](https://treinamentowaei.wordpress.com/tecnicas-de-levantamento-de-requisitos/ )
+[https://brunobrum.wordpress.com/2011/04/27/principais-tecnicas-de-levantamento-de-requisitos-de-sistemas/ ](https://brunobrum.wordpress.com/2011/04/27/principais-tecnicas-de-levantamento-de-requisitos-de-sistemas/)   
+[https://engenhariasoftware.wordpress.com/2010/12/01/tecnicas-para-desenvolver-um-brainstorm/ ](https://engenhariasoftware.wordpress.com/2010/12/01/tecnicas-para-desenvolver-um-brainstorm/ )   
+[https://treinamentowaei.wordpress.com/tecnicas-de-levantamento-de-requisitos/ ](https://treinamentowaei.wordpress.com/tecnicas-de-levantamento-de-requisitos/ )   
 
 ## [Versão 1.0](Brainstorming-1.0)
 ## [Versão 2.0](Brainstorming-2.0)
