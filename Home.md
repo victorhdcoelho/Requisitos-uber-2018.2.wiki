@@ -35,7 +35,7 @@ Telegram foi o principal meio de contato dos membros do grupo, pelo aplicativo e
 
 ## Dinâmicas
 
-Após o fim de cada aula, o grupo dividia o que fazer para a seguinte aula que era de dinâmica. Antes de cada dinâmica, o grupo se encontrava por volta das 12:00 no 2º do UED, para debater qual os melhores resultados que obtiveram com as práticas feitas antes em casa e explicar. 
+Após o fim de cada aula, o grupo dividia o que fazer para a seguinte aula que era de dinâmica. Antes de cada dinâmica, o grupo se encontrava por volta das 12:00 no 2º do UED, para debater qual os melhores resultados que obtiveram com as práticas feitas antes em casa e apresenta-las. 
 
 ## Contribuição no Repositório
 
