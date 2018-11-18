@@ -1,4 +1,10 @@
-# ST1
+# StoryTelling
+ 1. [Introdução](#Introdução)
+ 2. [Objetivo](#Objetivo)
+ 3. [Metodologia](#Metodologia)
+ 4. [Conclusão](#Conclusão)
+ 5. [Referências](#Referências)
+ 6. [ST1](#ST1)
 # Instrodução
 Em requisitos são vistos muitos métodos de elicitação como questionário, protocolo e etc. Porém, há um desses métodos que é utilizado por ser simples e rápido de fazer, e se bem feito, esse método acaba retirando muitos requisitos relacionados a experiências de usuários que já utilizaram o app em questão. Então, utilizamos nessa parte do modulo o Story Telling para ,de uma forma parecida com a introspecção, retirar requisitos relacionados a experiência de usuário do uber.
 
@@ -16,7 +22,7 @@ Apesar de ser um método bem subestimado o storytelling mostra que se bem feito 
 [http://blog.kudoos.com.br/scrum/storytelling-estorias-aplicadas-no-scrum/](http://blog.kudoos.com.br/scrum/storytelling-estorias-aplicadas-no-scrum/ )   
 [http://www2.uniriotec.br/ppgi/banco-de-dissertacoes-ppgi-unirio/ano-2010/story-mining-elicitacao-de-processos-de-negocio-a-partir-de-group-storytelling-e-tecnicas-de-mineracao-de-texto-1/view ](http://www2.uniriotec.br/ppgi/banco-de-dissertacoes-ppgi-unirio/ano-2010/story-mining-elicitacao-de-processos-de-negocio-a-partir-de-group-storytelling-e-tecnicas-de-mineracao-de-texto-1/view)    
 
-## ST1   
+# ST1   
 |**ID**	| **Requisito**	| **Prioridade**| **Rastro** |
 |--- |--- |--- |--- |   
 |RF001|Empacotar a aplicação e disponibilizar em repositórios confiáveis como AppleStore e PlayStore.|Must|Story Telling
