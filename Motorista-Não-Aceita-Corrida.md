@@ -39,20 +39,20 @@
 
 ### Contexto: 
 * [C010 - Solicitar Viagem](solicitar-viagem)
-* [Motorista]((léxico)-motorista) não está disposto a ir ao local de encontro
+* [Motorista]((léxico)-motorista) não está disposto a ir ao [local de partida]((léxico)-local-de-partida)
 
 ### Atores: 
 * [Passageiro]((léxico)-passageiro), [Motorista]((léxico)-motorista)
 
 ### Recursos: 
-* Internet, celular, [carro]((léxico)-carro) 
+* Internet, [celular](smartphone), [carro]((léxico)-carro) 
 
 ### Episódios: 
-* [Motorista]((léxico)-motorista) é notificado sobre nova corrida
-* [Motorista]((léxico)-motorista) não aceita nova corrida
+* [Motorista]((léxico)-motorista) é [notificado sobre nova corrida]((léxico)-receber-viagem)
+* [Motorista]((léxico)-motorista) não aceita nova [corrida](viagem)
 
 ### Pós-Condições:
-* [Motorista]((léxico)-motorista) está apto a receber novas solicitações de corrida
+* [Motorista]((léxico)-motorista) está apto a [receber novas solicitações de corrida]((léxico)-receber-viagem)
 
 ### Restrições: 
 * Ter conexão com a internet
@@ -61,5 +61,5 @@
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Travamento do aplicativo](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
 * Falha na recepção de informações por parte do [Motorista]((Léxico)-Motorista)
