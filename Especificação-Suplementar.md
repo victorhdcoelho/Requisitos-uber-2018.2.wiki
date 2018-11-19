@@ -18,31 +18,31 @@
 
     1.1. [Finalidade](#11-Finalidade)
 
-    1.2. [Escopo](#1.2-Escopo)
+    1.2. [Escopo](#12-Escopo)
 
-    1.3. [Definições, Acrônimos e Abreviações](#1.3-Definições,-Acrônimos-e-Abreviações)
+    1.3. [Definições, Acrônimos e Abreviações](#13-Definições,-Acrônimos-e-Abreviações)
 
 2. [Usabilidade](#2-Usabilidade)
 
-    2.1. [RU01](#2.1-RU01)
+    2.1. [RU01](#21-RU01)
 
-    2.2. [RU02](#2.2-RU02)
+    2.2. [RU02](#22-RU02)
 
-    2.3. [RU03](#2.3-RU03)
+    2.3. [RU03](#23-RU03)
 
 3. [Confiabilidade](#3-Confiabilidade)
 
-    3.1. [RC01](#3.1-RC01)
+    3.1. [RC01](#31-RC01)
 
-    3.2. [RC02](#3.2-RC02)
+    3.2. [RC02](#32-RC02)
 
 4. [Desempenho](#4-Desempenho)
 
-    4.1. [RD01](#4.1-RD01)
+    4.1. [RD01](#41-RD01)
 
-    4.2. [RD02](#4.2-RD02)
+    4.2. [RD02](#42-RD02)
 
-    4.3. [RD03](#4.3-RD03)
+    4.3. [RD03](#43-RD03)
 
 5. [Suportabilidade](#5-Suportabilidade)
 
@@ -54,13 +54,13 @@
 
 9. [Interfaces](#9-Interfaces)
 
-    9.1. [Usuário](#9.1-Usuário)
+    9.1. [Usuário](#91-Usuário)
 
-    9.2. [Hardware](#9.2-Hardware)
+    9.2. [Hardware](#92-Hardware)
 
-    9.3. [Software](#9.3-Software)
+    9.3. [Software](#93-Software)
 
-    9.4. [Comunicação](#9.4-Comunicação)
+    9.4. [Comunicação](#94-Comunicação)
 
 10. [Observações Legais de Direitos Autorais](#10-Observações-Legais-de-Direitos-Autorais)
 
