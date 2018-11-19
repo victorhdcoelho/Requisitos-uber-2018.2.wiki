@@ -17,13 +17,13 @@
 |  **RF008** | **Exibir valor do trajeto para outros tipos de carro** | [RP009](RichPicture)<br/>[RP013](RichPicture)<br/>[RP014](RichPicture)<br/>[RP016](RichPicture)<br/>[RP017](RichPicture)<br/>[RP019](RichPicture) | [ST1](StoryTelling)<br/>[OBS1](Observacao) | C038 |  |  | US005 |  |  |
 |  **RF009** | **Exibir tempo estimado do trajeto** |  | [OBS1](Observacao)<br/> |  |  |  | US041 |  |  |
 |  **RF010** | **Selecionar tipo de carro** | RP013<br/>[RP014](RichPicture)<br/>[RP016](RichPicture)<br/>[RP017](RichPicture) | [ST1](StoryTelling)<br/>RF070 | C035 | L011 | UC12 | US055 |  |  |
-|  **RF011** | **Escolher entre formas de pagamento** | [RP019](RichPicture) | QST1.2<br/>[ST1](StoryTelling) | C038 | L22 | UC03 | US049<br/>US050<br/>US051<br/>US052 |  | I*09<br/>I*10 |
+|  **RF011** | **Escolher entre formas de pagamento** | [RP019](RichPicture) | [QST1.2](Questionário)<br/>[ST1](StoryTelling) | C038 | L22 | UC03 | US049<br/>US050<br/>US051<br/>US052 |  | I*09<br/>I*10 |
 |  **RF012** | **Exibir valor do trajeto** | [RP015](RichPicture) | [ST1](StoryTelling)<br/>[OBS1](Observacao)<br/>[INT3](Introspecção) | C010 | L39 | UC14 <br/>UC15 | US005 |  |  |
 |  **RF013** | **Notificar motorista da forma de pagamento utilizada** |  | [INT3](Introspecção) | C026 | L27 |  | US032 |  |  |
 |  **RF014** | **Notificar motoristas próximos sobre uma nova corrida** | [RP013](RichPicture)          [RP014](RichPicture)              [RP015](RichPicture)           [RP016](RichPicture)           [RP017](RichPicture)  | [OBS1](Observacao)<br/> | C010 | L13 | UC02                | US030 |  |  |
 |  **RF015** | **Confirmar corrida** | [RP013](RichPicture)          [RP014](RichPicture)              [RP015](RichPicture)           [RP016](RichPicture)           [RP017](RichPicture)  | [ST1](StoryTelling)<br/>[OBS1](Observacao)<br/>[INT3](Introspecção) | C026 | L15 |  | US030 |  | I*01 |
 |  **RF016** | **Exibir dados do motorista** | [RP013](RichPicture)          [RP014](RichPicture)              [RP015](RichPicture)           [RP016](RichPicture)           [RP017](RichPicture)  | [INT3](Introspecção) |  |  |  | US033 |  |  |
-|  **RF017** | **Cancelar corrida antes do motorista chegar ao local de partida** | [RP022](RichPicture) | ST1<br/>[OBS1](Observacao)<br/>[INT3](Introspecção) | C001<br/>C002 | L12 | UC04            UC05 | US031 | NFR03 | I*03<br/>I*04 |
+|  **RF017** | **Cancelar corrida antes do motorista chegar ao local de partida** | [RP022](RichPicture) | [ST1](StoryTelling)<br/>[OBS1](Observacao)<br/>[INT3](Introspecção) | C001<br/>C002 | L12 | UC04            UC05 | US031 | NFR03 | I*03<br/>I*04 |
 |  **RF018** | **Mostrar opções de embarque em locais de muito movimento** |  | [OBS1](Observacao) |  |  |  |  |  |  |
 |  **RF019** | **Cancelar corrida em andamento** |  | [OBS1](Observacao) | C003 | L12                L48 | UC04            UC05 | US031 | NFR03 | I*03<br/>I*04 |
 |  **RF020** | **Notificar cancelamento** | [RP022](RichPicture) | [ST1](StoryTelling)<br/>[OBS1](Observacao)<br/>[INT3](Introspecção) | C001<br/>C002<br/>C003 | L27 | UC04            UC05 | US031 | NFR03 | I*03<br/>I*04 |
@@ -36,8 +36,8 @@
 |  **RF027** | **Editar perfil do passageiro** | [RP018](RichPicture) | [ST1](StoryTelling)<br/>[OBS1](Observacao)<br/>[INT2](Introspecção)<br/>[INT3](Introspecção)<br/><br/> | C033 | L16 | UC28 | US034<br/>US025 |  |  |
 |  **RF028** | **Editar perfil do motorista** | [RP018](RichPicture) | [ST1](StoryTelling)<br/>[OBS1](Observacao)<br/>[INT2](Introspecção)<br/>[INT3](Introspecção)<br/><br/> |  | L16 | UC28 | US034<br/>US025 |  |  |
 |  **RF029** | **Visualizar histórico de viagens** | [RP018](RichPicture) | [ST1](StoryTelling)<br/>[OBS1](Observacao)<br/>[INT2](Introspecção)<br/>[INT3](Introspecção)<br/> |  | L44 |  | US004<br/>US009<br/>US034 |  |  |
-|  **RF030** | **Inserir plano de carreira** | [RP006](RichPicture)<br/>[RP010](RichPicture)<br/> | [ST1](StoryTelling)<br/>ENT01 | C025 |  |  | US037 |  |  |
-|  **RF031** | **Recalcular plano de carreira a cada corrida** | [RP006](RichPicture)<br/>[RP010](RichPicture)<br/> | [ST1](StoryTelling)<br/>ENT01 | C025 |  |  | US037 |  |  |
+|  **RF030** | **Inserir plano de carreira** | [RP006](RichPicture)<br/>[RP010](RichPicture)<br/> | [ST1](StoryTelling)<br/>[ENT01](Entrevista) | C025 |  |  | US037 |  |  |
+|  **RF031** | **Recalcular plano de carreira a cada corrida** | [RP006](RichPicture)<br/>[RP010](RichPicture)<br/> | [ST1](StoryTelling)<br/>[ENT01](Entrevista) | C025 |  |  | US037 |  |  |
 |  **RF032** | **Resgatar cupom de desconto** |  | [ST1](StoryTelling)<br/>[OBS1](Observacao)<br/>[INT1](Introspecção)<br/>[INT3](Introspecção) | C018 |  |  | US056<br/>US039 |  | I*09<br/>I*10 |
 |  **RF033** | **Validar cupom de desconto** |  | [ST1](StoryTelling) | C018 | L14 |  | US039 |  | I*10 |
 |  **RF034** | **Validar as informações do motorista** |  | [ST1](StoryTelling)<br/>[OBS1](Observacao) |  |  |  | US020 | NFR05 |  |
