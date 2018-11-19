@@ -16,6 +16,11 @@
 ## Sumário
 
 1. [Indrodução](#1-Introdução)
+2. [Objetivos](#2-Objetivos)
+3. [Metodologia](#3-Metodologia)
+4. [NFRs](#4-NFRs)
+5. [Conclusão](#5-Conclusão)
+6. [Referências](#6-Referências)
 
 ## 1. Introdução
 
@@ -113,6 +118,7 @@ Inicialmente, o grupo se dividiu, para possibilitar uma abordagem de mais requis
 ## 5. Conclusão
 
 A partir dos modelos feitos, pôde-se concluir como os critérios de qualidade são cumpridos no aplicativo da Uber. A partir dessa modelagem, pudemos obter 14 requisitos não funcionais, que não foram elicitados por outras técnicas de modelagem.
+
 Conforme o esperado de uma empresa com o valor mercadológico da Uber, os requisitos não funcionais elicitados são cumpridos através de uma série de ações e posições adotadas pela empresa.
 
 ## 6. Referências
