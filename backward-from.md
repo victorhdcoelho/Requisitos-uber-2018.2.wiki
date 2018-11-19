@@ -6,7 +6,7 @@
 |19/11/2018|1.3|Linkagem dos Cenários e Léxicos|João Vítor|
 |19/11/2018|1.4|Linkagem do Backlog de Produto|João Vítor|
 |19/11/2018|1.5|Linkagem dos NFR Softgoal|João Vítor|
-|19/11/2018|1.5|Linkagem dos IStar|João Vítor|
+|19/11/2018|1.6|Linkagem dos IStar|João Vítor|
 
 ## BFR01 - Requisitos Funcionais
 
