@@ -39,7 +39,7 @@
 ## Cenário 039 - Realizar Pagamento com Crédito/Débito - V1.1
 
 ### Objetivo: 
-* Pagar a (corrida)[viagem] com Crédito/Débito
+* Pagar a [corrida](viagem) com Crédito/Débito
 
 ### Contexto: 
 * O [Passageiro]((léxico)-passageiro) após solicitar o [carro]((léxico)-carro) tem em sua disposição Cartões de Crédito/Débito como forma de pagamento
