@@ -75,7 +75,7 @@ https://help.uber.com/pt_BR/h/eb8c3d1b-a604-41df-a0dc-2f45d8a2d5e9
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber((léxico)-uber)
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
 * [Passageiro]((léxico)-passageiro) seleciona os contatos errados
 
 ### Referências:
