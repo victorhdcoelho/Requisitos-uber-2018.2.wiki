@@ -60,7 +60,7 @@
 * [Passageiro]((léxico)-Passageiro) pode [solicitar novas viagens]((léxico)-chamar-um-uber)
 
 ### Restrições: 
-* [Passageiro]((léxico)-Passageiro) pode acompanhar o trajeto com a [viagem em andamento](viagem-em-andamento)
+* [Passageiro]((léxico)-Passageiro) pode acompanhar o trajeto com a [viagem em andamento]((léxico)-viagem-em-andamento)
 
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
