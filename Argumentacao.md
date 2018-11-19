@@ -7,6 +7,7 @@
 |17/11/2018|1.3|Adição dos itens Introdução, Objetivo, Metodologia e Conclusão|João Vítor|
 |17/11/2018|2.0|Adição do item Referências|João Vítor| 
 |18/11/2018|2.1|Pequenas Correções|João Lucas|
+|19/11/2018|2.2|Mudança de versionamento|João Vítor|
 
 # Sumário
 1. [Introdução](#1-Introdução)
@@ -43,9 +44,7 @@
 
 ### [Versão 1.0](argumentacao-versao1.0)
 
-### [Versão 1.1](argumentacao-versao1.1)
-
-### [Versão 1.2](argumentacao-versao1.2)
+### [Versão 2.0](argumentacao-versao1.2)
 
 ## 5. Conclusão
 
