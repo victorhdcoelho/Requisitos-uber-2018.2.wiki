@@ -1,4 +1,4 @@
-# Cenário 012 - Solicitar Uber Pool - v1.0
+## Cenário 012 - Solicitar Uber Pool - v1.0
 
 ### Objetivo: 
 * Efetuar a viagem compartilhada 
@@ -19,7 +19,7 @@
 * [Passageiro](Passageiro) não se incomoda em compartilhar viagem
 * Não mudar o local de destino no meio da viagem (Pós-condição) 
 
-# Cenário 012 - Solicitar Uber Pool - v1.1 
+## Cenário 012 - Solicitar Uber Pool - v1.1 
 
 ### Objetivo: 
 * Efetuar a viagem compartilhada 
