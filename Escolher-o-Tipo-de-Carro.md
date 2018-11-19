@@ -1,4 +1,4 @@
-# Cenário 035 - Escolher o Tipo de Carro
+## Cenário 035 - Escolher o Tipo de Carro - V1.0
 
 ### Objetivo: 
 * Descrever as etapas para escolher o tipo de carro que deseja
@@ -24,6 +24,39 @@
 * O [passageiro]((léxico)-passageiro) deve confirmar o tipo de carro
 * O [passageiro]((léxico)-passageiro) deve ter conexão com a internet
 
+### Exceções: 
+* Celular deixa de funcionar
+* Aplicativo trava
+* Falha na transmissão de informações para a central de processamento Uber
+* [Passageiro]((léxico)-passageiro) não seleciona nenhuma opção de carro
+
+## Cenário 035 - Escolher o Tipo de Carro - V1.1
+
+### Objetivo: 
+* Escolher o tipo de carro desejado
+
+### Contexto: 
+* [C031 - Fazer Login](fazer-login-no-aplicativo-de-passageiros)
+* [Passageiro]((léxico)-passageiro) já escolheu seu destino
+* [Passageiro]((léxico)-passageiro) está com o aplicativo aberto na tela de opção de escolha de carro
+
+### Atores: 
+* [Passageiro]((léxico)-passageiro)
+
+### Recursos: 
+* Celular, [Aplicativo](aplicativo), Conexão com a Internet
+
+### Episódios:
+* [Passageiro]((léxico)-passageiro) visualiza o preço de cada uma das opções de Uber
+* [Passageiro]((léxico)-passageiro) escolhe entre Uber Black, Uber Pool, Uber X, Uber Select e Uber SUV
+
+### Pós-Condições:
+* [Passageiro]((léxico)-passageiro) entra automaticamente na tela de escolher o local de partida 
+
+### Restrições: 
+* O [passageiro]((léxico)-passageiro) deve escolher entre as opções existentes
+* O [passageiro]((léxico)-passageiro) deve confirmar o tipo de carro
+* O [passageiro]((léxico)-passageiro) deve ter conexão com a internet
 
 ### Exceções: 
 * Celular deixa de funcionar
