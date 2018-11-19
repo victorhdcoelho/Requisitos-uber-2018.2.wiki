@@ -33,8 +33,6 @@
 * Falha na transmissão de informações para a central de processamento Uber
 * [Passageiro]((léxico)-passageiro) seleciona a localização errada
 
------
-
 ## Cenário 043 - Realizar Viagem - V1.1 
 
 ### Objetivo: 
@@ -62,7 +60,7 @@
 * [Passageiro]((léxico)-Passageiro) pode solicitar novas viagens
 
 ### Restrições: 
-* Passageiro pode acompanhar o trajeto com a viagem em andamento 
+* [Passageiro]((léxico)-Passageiro) pode acompanhar o trajeto com a viagem em andamento 
 
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
