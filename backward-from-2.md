@@ -4,6 +4,7 @@
 |19/11/2018|1.1|Linkagem dos NFR Softgoal|João Vítor|
 |19/11/2018|1.2|Linkagem dos IStar|João Vítor|
 |19/11/2018|1.3|Consertando algumas linkagens|João Lucas|
+|19/11/2018|1.4|Adicionando linkagem Especificação Suplementar|Rômulo Souza|
 
 # Backward-From: Requisitos Não Funcionais
 
