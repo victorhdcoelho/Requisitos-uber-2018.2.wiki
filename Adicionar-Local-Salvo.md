@@ -11,7 +11,7 @@
 * [Passageiro]((léxico)-passageiro)
 
 ### Recursos: 
-* [Celular](smartphone), [Aplicativo](aplicativo), Conexão com a Internet, Localização.
+* [Celular](smartphone), [Aplicativo](aplicativo), Conexão com a Internet, Localização
 
 ### Episódios: 
 * [Passageiro]((léxico)-passageiro) abre [menu lateral]((léxico)-menu)
@@ -46,7 +46,7 @@ https://help.uber.com/pt_BR/h/b5349d6c-2b6b-4065-b250-c2d56192b42c
 ### Contexto / Pré-Condições: 
 * [Passageiro]((léxico)-passageiro) deseja [salvar um local]((léxico)-local-salvo)
 * [Passageiro]((léxico)-passageiro) está com o [aplicativo](aplicativo) aberto na tela inicial
-* C031 - Fazer Login
+* [C031 - Fazer Login](Fazer-Login-no-Aplicativo-de-Passageiros)
 
 ### Atores: 
 * [Passageiro]((léxico)-passageiro)
@@ -72,7 +72,7 @@ https://help.uber.com/pt_BR/h/b5349d6c-2b6b-4065-b250-c2d56192b42c
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
 * [Passageiro]((léxico)-passageiro) seleciona a localização errada
 
 ### Referências:
