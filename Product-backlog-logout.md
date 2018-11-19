@@ -4,8 +4,8 @@ Logout | Configurações | US026 | Passageiro | Realizar o logout | Sair da minh
 
 
 ## Logout
-- [US026 – Logout / Passageiro](#US026–Logout-/-Passageiro)
+- [US26 – Realizar logout / Passageiro](#US26–Realizar-logout-/-Passageiro)
 
-## US026 – Logout / Passageiro
-
+## US26 – Realizar logout / Passageiro
 - [ ] O usuário vai ser direcionado para a tela de login após realizar o logout.
+- [ ] A opção deve estar disponível em "Configurações", no menu lateral do aplicativo.
