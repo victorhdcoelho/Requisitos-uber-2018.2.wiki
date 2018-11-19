@@ -7,16 +7,16 @@
 * [Passageiro]((Léxico)-Passageiro) sente necessidade de ter uma [viagem](Viagem) em um [veiculo](Carro) preto de luxo.
 * [Passageiro]((Léxico)-Passageiro) opta por [veiculo](Carro) com conforto interno.
 * [Motorista]((Léxico)-Motorista) é profissional.
-* [Carro](Carro) com máximo três anos de fabricação
-* [Carro](Carro) ter bancos de couro.
-* [Carro](Carro) possuir ar condicionado e ter cor preta.
+* [carro]((Léxico)-carro) com máximo três anos de fabricação
+* [carro]((Léxico)-carro) ter bancos de couro.
+* [carro]((Léxico)-carro) possuir ar condicionado e ter cor preta.
 * [Passageiro]((Léxico)-Passageiro) decide ultilizar o [serviço](Servico).
 
 ### Atores: 
 * [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
 
 ### Recursos: 
-* [Carro](Carro) preto de luxo, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet.
+* [carro]((Léxico)-carro) preto de luxo, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet.
 
 ### Episódios: 
 * [Passageiro]((Léxico)-Passageiro) executivo necessita ir a uma [viagem](Viagem) para trabalho
@@ -40,7 +40,7 @@
 * [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
 
 ### Recursos: 
-* [Carro](Carro) de luxo, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet.
+* [carro]((Léxico)-carro) de luxo, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet.
 
 ### Episódios: 
 * [Passageiro]((Léxico)-Passageiro) insere o local de partida e destino
@@ -53,9 +53,9 @@
 * Motoristas do serviço Uber Black ao redor são notificados
 
 ### Restrições:
-* [Carro](Carro) com máximo três anos de fabricação
-* [Carro](Carro) ter bancos de couro
-* [Carro](Carro) possuir ar condicionado e ter cor preta
+* [carro]((Léxico)-carro) com máximo três anos de fabricação
+* [carro]((Léxico)-carro) ter bancos de couro
+* [carro]((Léxico)-carro) possuir ar condicionado e ter cor preta
 
 ### Exceções:
 * [Celular deixa de funcionar](problemas-com-o-smartphone)

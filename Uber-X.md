@@ -10,7 +10,7 @@
 * [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
 
 ### Recursos: 
-* [Carro](Carro) comum com 4 lugares, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet.
+* [carro]((Léxico)-carro) comum com 4 lugares, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet.
 
 ### Episódios: 
 * [Passageiro]((Léxico)-Passageiro) opta por viagem comum 
@@ -29,7 +29,7 @@
 * [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
 
 ### Recursos: 
-* [Carro](Carro), [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com internet
+* [carro]((Léxico)-carro), [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com internet
 
 ### Episódios: 
 
