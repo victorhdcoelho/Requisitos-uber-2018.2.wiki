@@ -42,7 +42,7 @@ https://help.uber.com/h/56270015-1d1d-4c08-a460-3b94a090de23
 ## Cenário 001 - Cancelar Viagem (Passageiro) - V1.1
 
 ### Objetivo: 
-* Descrever as etapas do [cancelamento de viagem](cancelar-viagem) por parte do passageiro
+* Descrever as etapas do [cancelamento de viagem](cancelar-viagem) por parte do [passageiro]((léxico)-passageiro)
 
 ### Contexto / Pré-Condições: 
 * [C010 - Solicitar Viagem](solicitar-viagem)
@@ -76,9 +76,9 @@ https://help.uber.com/h/56270015-1d1d-4c08-a460-3b94a090de23
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber((léxico)-Uber)
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-Uber)
 * Falha na recepção de informações por parte do [Motorista]((Léxico)-Motorista)
-* Passageiro não confirma [cancelamento](cancelar-viagem)
+* [Passageiro]((léxico)-passageiro) não confirma [cancelamento](cancelar-viagem)
 
 ### Referências:
 https://help.uber.com/h/56270015-1d1d-4c08-a460-3b94a090de23
