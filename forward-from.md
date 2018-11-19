@@ -1,13 +1,13 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |18/11/2018|1.0|Transferência da tabela do Drive para a Wiki|João Vítor|
+|19/11/2018|1.1|Atualização da Tabela|João Lucas|
 
-## FFR01 - Requisitos Funcionais
+# Forward-From - Requisitos Funcionais
 
-|  FORWARD FROM UBER |  |  |
-|  :------: | ------ | ------ |
 |  **ID** | **Requisitos** | **Tela do Aplicativo** |
-|  **RF001** | Realizar cadastro | https://i.imgur.com/Sku37c9.jpg  https://i.imgur.com/zJG2IfA.jpg |
+|  :------: | ------ | ------ |
+|  **RF001** | Realizar cadastro | https://i.imgur.com/Sku37c9.jpg<br/>https://i.imgur.com/zJG2IfA.jpg |
 |  **RF002** | Efetuar login | https://i.imgur.com/pmYFdfK.jpg<br/>https://i.imgur.com/FYD1l8S.jpg |
 |  **RF003** | Editar o perfil de usuário | https://i.imgur.com/BAM4Jws.jpg |
 |  **RF004** | Excluir a conta do usuário | https://i.imgur.com/ZyvzbPj.jpg |
