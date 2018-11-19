@@ -60,4 +60,4 @@
 ### Exceções:
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber((léxico)-uber)
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
