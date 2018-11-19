@@ -41,7 +41,7 @@
 ## Cenário 019 - Realizar Pagamento com Dinheiro - V1.1
 
 ### Objetivo: 
-* Pagar a corrida com dinheiro
+* Pagar a [corrida](viagem) com dinheiro
 
 ### Contexto / Pré-Condições: 
 * [C046 - Realizar Viagem](realizar-viagem)
@@ -50,27 +50,27 @@
 * [Passageiro]((léxico)-passageiro)
 
 ### Recursos: 
-* Celular, Aplicativo, Conexão com a Internet, Dinheiro físico
+* [Celular](smartphone), [Aplicativo](aplicativo), Conexão com a Internet, Dinheiro físico
 
 ### Episódios:
 * [Passageiro]((léxico)-passageiro) é apresentado à tela de Pagamento
 * [Passageiro]((léxico)-passageiro) seleciona Forma de Pagamento em dinheiro
-* [Passageiro]((léxico)-passageiro) aguarda até à chegada no destino final
-* [Passageiro]((léxico)-passageiro) aguarda retorno do sistema Uber com o valor da corrida
+* [Passageiro]((léxico)-passageiro) aguarda até à chegada no [destino final]((léxico)-destino-final)
+* [Passageiro]((léxico)-passageiro) aguarda retorno do sistema [Uber]((léxico)-uber) com o valor da [corrida](viagem)
 * [Passageiro]((léxico)-passageiro) [realiza pagamento em dinheiro]((léxico)-pagamento-com-dinheiro-realizado)
 
 ### Pós-Condições:
-* Após o passageiro realizar o pagamento, ele aguarda o troco, caso este exista
+* Após o [passageiro]((léxico)-passageiro) realizar o pagamento, ele aguarda o troco, caso este exista
 
 ### Restrições: 
-* O [motorista]((léxico)-motorista) finaliza a viagem
+* O [motorista]((léxico)-motorista) [finaliza a viagem](viagem-finalizada)
 * O [passageiro]((léxico)-passageiro) deve ter dinheiro físico no momento
 * Método de pagamento selecionado anteriormente deve ter sido em dinheiro
 
 ### Exceções: 
-* Celular deixa de funcionar
-* Aplicativo trava
-* Falha na transmissão de informações para a central de processamento Uber
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Aplicativo trava](aplicativo-não-funciona)
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
 * Falta de dinheiro do passageiro
 
 ### Referências:
