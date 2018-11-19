@@ -44,21 +44,21 @@
 
 ### Contexto: 
 * [C010 - Solicitar Viagem](solicitar-viagem)
-* [Motorista]((léxico)-motorista) está disposto a ir ao local de encontro
+* [Motorista]((léxico)-motorista) está disposto a ir ao [local de partida]((léxico)-local-de-partida)
 
 ### Atores: 
 * [Passageiro]((léxico)-passageiro), [Motorista]((léxico)-motorista)
 
 ### Recursos: 
-* Internet, celular, [carro]((léxico)-carro) 
+* Internet, [celular](smartphone), [carro]((léxico)-carro) 
 
 ### Episódios: 
-* Motorista é notificado sobre nova corrida
-* Motorista aceita nova corrida
+* [Motorista]((léxico)-motorista) é notificado sobre nova [corrida](viagem)
+* [Motorista]((léxico)-motorista) aceita nova [corrida](viagem)
 
 ### Pós-Condições:
-* Passageiro recebe as informações do motorista
-* Motorista se desloca até a localização do passageiro
+* [Passageiro]((léxico)-passageiro) recebe as informações do [motorista]((léxico)-motorista)
+* [Motorista]((léxico)-motorista) se desloca até a [localização]((léxico)-local-de-partida) do [passageiro]((léxico)-passageiro)
 
 ### Restrições: 
 * Ter conexão com a internet
@@ -67,7 +67,5 @@
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Travamento do aplicativo](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber
-* Falha na recepção de informações por parte do [Motorista]((Léxico)-Motorista)
-
-### Referências:
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
+* Falha na recepção de informações por parte do [motorista]((Léxico)-Motorista)
