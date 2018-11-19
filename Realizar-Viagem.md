@@ -41,8 +41,8 @@
 * Realizar uma viagem no [aplicativo da Uber](aplicativo).
 
 ### Contexto / Pré-Condições: 
-* C010 - Solicitar Viagem
-* Passageiro está com o aplicativo aberto
+* [C010 - Solicitar Viagem](solicitar-viagem)
+* [Passageiro]((léxico)-Passageiro) está com o aplicativo aberto
 
 ### Atores: 
 * [Passageiro]((léxico)-passageiro)
@@ -51,15 +51,15 @@
 * Celular,  [Aplicativo](aplicativo), Conexão com a Internet, Localização
 
 ### Episódios: 
-* Passageiro acompanha localização do motorista até chegar ao local de partida
-* Passageiro é notificado da chegada do motorista
-* Passageiro entra no carro
-* Passageiro é entregue em seu destino escolhido
+* [Passageiro]((léxico)-Passageiro) acompanha localização do motorista até chegar ao local de partida
+* [Passageiro]((léxico)-Passageiro) é notificado da chegada do motorista
+* [Passageiro]((léxico)-Passageiro) entra no carro
+* [Passageiro]((léxico)-Passageiro) é entregue em seu destino escolhido
 
 ### Pós-Condições:
-* Passageiro paga a viagem com o método de pagamento selecionado anteriormente
-* Motorista está apto a buscar novos passageiros
-* Passageiro pode solicitar novas viagens
+* [Passageiro]((léxico)-Passageiro) paga a viagem com o método de pagamento selecionado anteriormente
+* [Motorista]((léxico)-Motorista) está apto a buscar novos [passageiros]((léxico)-Passageiro)
+* [Passageiro]((léxico)-Passageiro) pode solicitar novas viagens
 
 ### Restrições: 
 * Passageiro pode acompanhar o trajeto com a viagem em andamento 
@@ -69,6 +69,4 @@
 * [Aplicativo trava](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
 * [Passageiro]((léxico)-passageiro) não está no local de partida
-* Motorista não busca passageiro
-
-### Referências:
+* [Motorista]((léxico)-Motorista) não busca [passageiro]((léxico)-passageiro)
