@@ -5,21 +5,28 @@ Tema | Épico | ID | Eu, como | Desejo | Para que eu possa| Sprint | Pontos | Pr
 | Cadastro | Perfil | US046 | Motorista | Cadastrar uma conta da UBER como Motorista | Realizar uma conta para começar a trabalhar como Motorista UBER | ... | 5 | Must | [Cenário 021](Criar-Perfil-de-Motoristas) |
 
 ## Cadastro
-- [US42 - Visualizar o número de viagens semanais](#US42-Visualizar-o-número-de-viagens-semanais)
-- [US43 - Visualizar os destaques dos melhores motoristas](#US43-Visualizar-os-destaques-dos-melhores-motoristas)
-- [US46 -  Adicionar uma forma de pagamento](#US46-Adicionar-uma-forma-de-pagamento)
+- [US42 - Cadastrar Veículo](#US42-Cadastrar-Veículo)
+- [US43 - Cadastrar mais veículos](#US43-Cadastrar-mais-veículos)
+- [US46 - Cadastrar um conta da UBER como Motorista](#US46-Cadastrar-um-conta-da-UBER-como-Motorista)
 
-## US42 - Visualizar o número de viagens semanais
-- [ ] Através do Menu Principal, deve-se ter um atalho que possa demostrar o número de viagens semanais do motorista.
+## US42 - Cadastrar Veículo
+- [ ] Cadastrar o veículo do Motorista preenchendo os critérios: Fabricante, Modelo, Ano, Placa, Cor
+- [ ] Todos os critérios devem ser preenchidos para realização do cadastro
 
-## US43 - Visualizar os destaques dos melhores motoristas
-### Deve-se visualizar quais foram os melhores motoristas destacando por:
-- [ ] Semana
-- [ ] Mês
-- [ ] Geral
-- [ ] Por cidade
+## US43 - Cadastrar mais veículos
+### Cadastrar mais veículos do Motorista preenchendo os critérios:
+- [ ] Fabricante
+- [ ] Modelo
+- [ ] Ano
+- [ ] Placa
+- [ ] Cor
+- [ ] Todos os critérios devem ser preenchidos para realização do cadastro
 
-## US46 -  Adicionar uma forma de pagamento
-- [ ] O usuário deve clicar em Adicionar forma de pagamento
-- [ ] Deve ser exibida uma tela com opções de formas de pagamento
-- [ ] O usuário deve poder selecionar uma das formas apresentadas
+
+## US46 - Cadastrar um conta da UBER como Motorista
+### Deve-se cadastrar o motorista via uma conta do UBER com os critérios:
+- [ ] E-mail
+- [ ] Senha
+- [ ] Confirmar senha
+- [ ] Número de telefone
+- [ ] Todos os campos devem ser preenchidos.
