@@ -1,8 +1,8 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |18/11/2018|1.0|Transferência da tabela do Drive para a Wiki|João Vítor|
-|19/11/2018|1.5|Linkagem dos NFR Softgoal|João Vítor|
-|19/11/2018|1.5|Linkagem dos IStar|João Vítor|
+|19/11/2018|1.1|Linkagem dos NFR Softgoal|João Vítor|
+|19/11/2018|2.0|Linkagem dos IStar|João Vítor|
 
 |   |  | BACKWARD FROM REQUISITOS NÃO FUNCIONAIS |  |  |  |  |  | E |
 |  ------ | :------: | :------: | ------ | ------ | ------ | :------: | ------ | ------ |
