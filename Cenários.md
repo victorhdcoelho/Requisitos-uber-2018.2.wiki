@@ -11,12 +11,22 @@
 |19/09/2018|1.8|Adição de léxicos relacionados a Cancelamento de Viagem|Renan Schadt|
 |25/09/2018|1.9|Adição de cenários relacionados a Formas de Pagamento|Luciano Santos|
 |19/11/2018|2.0|Adição de nova versão dos 46 cenários existentes| Renan Schadt e Rômulo Souza|
-
+|19/11/2018|2.1|Adição da estrutura da página| Renan Schadt e Rômulo Souza|
 
 ***
+## 1. Introdução
 
+Os cenários são uma técnica de modelagem, com foco em requisitos funcionais, que descreve processos em forma de episódios, ele se divide em: objetivo, contexto/pré-condição, atores, recursos, episódios,pós-condições, restrições e exceções.
 
-## Cenários
+## 2. Objetivos
+
+Este documento tem por finalidade apresentar os cenários identificados no aplicativo da Uber.
+
+## 3. Metodologia
+
+O grupo dividiu o aplicativo em setores e cada membro ficou responsável por um setor. Entre eles, podemos destacar os setores: passageiro, motorista, avaliação, cancelamento de viagem e pagamento. Antes da entrega final, todos os cenários foram refatorados, adotando um novo padrão de modelagem e com linkagem completa. Nessa refatoração, foram encontrados alguns cenários repetidos e, portanto, não foram evoluídos. Esses cenários estão representados nos seus respectivos links. Ressalta-se que essa repetição ocorre devido a setores com intersecção.
+
+## 4. Cenários
 
 * [Cenário 001 - Cancelar Viagem (Passageiro)](cancelar-viagem-passageiro)
 * [Cenário 002 - Cancelar Viagem (Motorista)](cancelar-viagem-motorista)
@@ -64,3 +74,7 @@
 * [Cenário 044 - Visualizar histórico de viagens](visualizar-historico-de-viagens)
 * [Cenário 045 - Reportar item perdido](reportar-item-perdido)
 * [Cenário 046 - Realizar cadastro](realizar-cadastro)
+
+## 5. Conclusões
+
+Com os cenários, foi possível ter o fluxo de diversos processos dentro do aplicativo da Uber. Através destes, também foi possível criar e validar requisitos funcionais.
