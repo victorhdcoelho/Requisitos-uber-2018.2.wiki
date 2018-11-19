@@ -41,7 +41,7 @@
 * [Passageiro]((léxico)-passageiro)
 
 ### Recursos: 
-* Celular, [Aplicativo](aplicativo), Conexão com a Internet
+* [Celular](smartphone), [Aplicativo](aplicativo), Conexão com a Internet
 
 ### Episódios: 
 * O [passageiro]((léxico)-passageiro) pode escolher entre ir a um lugar já registrado no histórico de pesquisa ou então digitar um novo lugar
@@ -53,7 +53,7 @@
 * O [passageiro]((léxico)-passageiro) deve ter conexão com a internet
 
 ### Exceções: 
-* Celular deixa de funcionar
-* Aplicativo trava
-* Falha na transmissão de informações para a central de processamento Uber
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Aplicativo trava](aplicativo-não-funciona)
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
 * [Passageiro]((léxico)-passageiro) digita lugar que não existe
