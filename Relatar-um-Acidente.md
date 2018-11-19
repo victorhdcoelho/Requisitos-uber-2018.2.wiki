@@ -43,19 +43,19 @@
 * [Passageiro]((Léxico)-Passageiro)/[Motorista]((Léxico)-Motorista) envolvidos em um acidente 
 
 ### Atores: 
-* [Passageiro]((Léxico)-Passageiro), [Motorista]((Léxico)-Motorista) e suporte Uber
+* [Passageiro]((Léxico)-Passageiro), [Motorista]((Léxico)-Motorista) e suporte [Uber]((léxico)-uber)
 
 ### Recursos: 
-* [Smartphone](smartphone), [aplicativo](aplicativo) da Uber, conexão com internet
+* [Smartphone](smartphone), [aplicativo](aplicativo), conexão com internet
 
 ### Episódios: 
-* [Passageiro]((Léxico)-Passageiro) abre o aplicativo
-* [Passageiro]((Léxico)-Passageiro) consulta viagem já realizada
+* [Passageiro]((Léxico)-Passageiro) abre o [aplicativo](aplicativo)
+* [Passageiro]((Léxico)-Passageiro) [consulta viagem já realizada]((léxicos)-Suas-viagens)
 * [Passageiro]((Léxico)-Passageiro) acessa [Ajuda]((Léxico)-Ajuda)
 * [Passageiro]((Léxico)-Passageiro) relata o acidente 
 
 ### Pós-Condições:
-* Suporte da Uber entra em contato com o [Passageiro]((Léxico)-Passageiro) no aplicativo 
+* Suporte da [Uber]((léxico)-uber) entra em contato com o [Passageiro]((Léxico)-Passageiro) no aplicativo 
 
 ### Restrições:
 * Em qualquer localização
@@ -63,7 +63,7 @@
 * [Passageiro]((Léxico)-Passageiro)/[Motorista]((Léxico)-Motorista) devem estar envolvidos no acidente
 
 ### Exceções:
-* Problemas com o [smartphone](smartphone)
-* [Aplicativo](aplicativo) deixa de funcionar
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Aplicativo trava](aplicativo-não-funciona)
 * [Passageiro]((Léxico)-Passageiro) não envolvido no acidente
 * Acidente não ocorreu
