@@ -37,7 +37,7 @@
 * Mostrar o processo de login no [aplicativo](aplicativo) de [passageiros](Passageiro)
 
 ### Contexto / Pré-Condições: 
-* C045 - Realizar Cadastro
+* [C046 - Realizar Cadastro](realizar-cadastro)
 * [Passageiro]((Léxico)-Passageiro) está com o aplicativo aberto na tela de login
 
 ### Atores: 
@@ -53,7 +53,7 @@
 * O [passageiro]((léxico)-Passageiro) deve digitar sua senha anteriormente cadastrada
 
 ### Pós-Condições:
-* Login efetuado
+* Efetuar login
 * Passageiro é direcionado a tela inicial do aplicativo
 
 ### Restrições: 
@@ -66,5 +66,3 @@
 * [Passageiro]((léxico)-Passageiro) insere um número de telefone não cadastrado na Uber
 * [Passageiro]((léxico)-Passageiro) seleciona uma rede social na qual ele não tem conta
 * [Passageiro]((léxico)-Passageiro) digita a senha incorretamente
-
-### Referências:
