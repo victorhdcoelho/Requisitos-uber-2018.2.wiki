@@ -42,9 +42,9 @@
 
 ## 4. Argumentação
 
-### [Versão 1.0](argumentacao-versao1.0)
-
-### [Versão 2.0](argumentacao-versao1.2)
+### [Versão 1.0](Argumentação---Versão-2.0)
+(argumentacao-versao1.0)
+### [Versão 2.0](Argumentação---Versão-2.0)
 
 ## 5. Conclusão
 
