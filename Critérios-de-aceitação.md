@@ -63,9 +63,9 @@
 - [ ] Caso a corrida tenha tido uma avaliação muito baixa, deve ser mostrada uma tela para que o passageiro possa explicar o motivo. 
 
 ## US011 - Avaliar o passageiro
-- [ ] O motorista tem que ter acesso as informações da corrida após seu termino bem como uma barra de 1 a 5 estrelas para avaliar o rendimento do passageiro no seu carro durante a corrida.
+- [ ] O motorista tem que ter acesso as informações da corrida após seu término, bem como uma barra de 1 a 5 estrelas para avaliar o rendimento do passageiro no seu carro durante a corrida.
 - [ ] O motorista tem que ver as infromações na tela de forma de fácil compreensão sem que haja a necessidade de links ou scroll na página para acessar essas informações.
-- [ ] As informações tem que está de fácil entendimento e de fácil leitura.
+- [ ] As informações devem ser de fácil entendimento e leitura.
 - [ ] A informações não podem constrastar muito com a paleta de cores do app.
 - [ ] Caso a corrida tenha tido uma avaliação muito baixa, deve ser mostrada uma tela para que o motorista posssa explicar o motivo.
 
@@ -81,27 +81,27 @@
 - [ ] A avaliação média deve ser escrita no formato (9,99)
 - [ ] A avaliação média deve estar no intervalo de 0,00 a 5,00.
 
-## US018 – Visualizar Perfil / Motorista
+## US018 – Visualizar meu perfil / Motorista
 - [ ] Deve ser possível visualizar elogios feitos por passageiros.
 - [ ] Devem ser mostrados os comentários feitos pelos passageiros.
 - [ ] Devem ser mostradas as conquistas alcançadas pelo motorista.
 
-## US019 – Sistema de Conquistas / Motorista
+## US019 – Interagir com o sistema de conquistas / Motorista
 - [ ] O usuário deve receber uma conquista quando o requisito para cumpri-la for terminado.
 - [ ] O usuário pode visualizar suas conquistas no seu perfil.
 - [ ] As conquistas devem estar dispoíveis para visualização dos passageiros.
 
-## US020 -  Identificação por foto / Motorista
+## US020 - Confirmar minha identidade por foto / Motorista
 - [ ] Deve ser pedido ao motorista uma foto de perfil ao se cadastrar no aplicativo.
 - [ ] Deve ser uma foto apenas do motorista, sem nenhuma outra pessoa no enquadramento, bem iluminada, com foco e boa resolução.
 
-## US021 – Login por telefone / Passageiro
+## US021 – Realizar login pelo número de telefone / Passageiro
 - [ ] O sistema deve validar o número e a senha inseridos pelo usuário.
 - [ ] O sistema deve enviar um SMS com o código de verificação a ser inserido no momento do cadastro.
 - [ ] Deve haver a opção de receber o código de verificação através de ligação telefônica (sem custos).
 - [ ] O sistema deve mandar uma mensagem de erro caso o número ou a senha estejam incorretos.
 
-## US022 – Login por rede social / Passageiro
+## US022 – Realizar login por rede social / Passageiro
 - [ ] O sistema deve validar o login na rede social e a senha inseridos pelo usuário.
 - [ ] O sistema deve mandar uma mensagem de erro caso o login da rede social ou a senha estejam incorretos.
 
@@ -117,7 +117,7 @@
 ## US024 – Alterar configurações de privacidade / Passageiro
 Não tem critério de aceitação.
 
-## US025 – Editar Conta
+## US025 – Editar minha conta
 - [ ] O usuário pode mudar seu nome.
 - [ ] O usuário pode mudar seu sobrenome.
 - [ ] O usuário pode mudar seu telefone.
@@ -125,7 +125,7 @@ Não tem critério de aceitação.
 - [ ] O usuário pode mudar sua senha.
 - [ ] O usuário pode mudar sua foto de perfil
 
-## US026 – Logout / Passageiro
+## US026 – Realizar logout / Passageiro
 - [ ] O usuário vai ser direcionado para a tela de login após realizar o logout.
 - [ ] A opção deve estar disponível em "Configurações", no menu lateral do aplicativo.
 
@@ -138,7 +138,7 @@ Não tem critério de aceitação.
 - [ ] O aplicativo deve validar a existência do endereço no momento em que este for pesquisado.
 - [ ] Deve ser apresentada uma mensagem de erro caso o endereço não seja encontrado ou seja inexistente.
 
-## US029 - Deve ser possível mostrar endereços e pontos de paradas próximos ao local escolhido
+## US029 - Mostrar endereços e pontos de paradas próximos ao local escolhido
 - [ ] Ao pesquisar o local de destino, o mapa deve apresentar todos os estabelecimentos que sejam perto daquele escolhido.
 - [ ] Os pontos próximos devem estar destacados no mapa do aplicativo.
 - [ ] Devem ser mostrados os locais de parada mais utilizados e estes devem estar destacados.
@@ -168,35 +168,53 @@ Não tem critério de aceitação.
 - [ ] O passageiro deve ter acesso ao perfil do motorista antes do início da viagem
 - [ ] As informações devem estar coesas na tela.
 - [ ] As informações devem ser apresentadas na tela respeitando o limite da tela do celular (sem opção de scroll). 
-- [ ] Todas as informações devem estar em uma forma confortavél com a leitura, com pouco contraste com o restante das cores da tela;
+- [ ] Todas as informações devem estar em uma forma confortavél com a leitura, com pouco contraste com o restante das cores da tela.
 
-## US034 - Avaliar após a viagem o motorista
-- [ ] O passageiro tem que ter acesso as informaçẽos da corrida e na mesma tela poder avaliar de 1 a 5 estrelas o rendimento do motorista naquela corrida.
-- [ ] O passageiro tem que conseguir ver todas as informações na tela sem ter que dar scroll na página para isso;
-- [ ] As informações devem ser de fácil entendimento e de fácil leitura.
-- [ ] A informações não podem constrastar muito com a paleta de cores do app.
-- [ ] Caso a corrida tenha tido uma avaliação muito baixo tem aparecer uma tela para que o passageiro possa falar o porque daquela avaliação.
+## US034 -Criar um perfil familiar
+- [ ] O usuário deve poder escolher uma forma de pagamento padrão.
+- [ ] Deve ser mostrada a lista de contatos do usuário. 
+- [ ] O usuário deve poder convidar seus familiares que possuem uma conta no aplicativo.
+- [ ] O perfil familiar pode suportar até 5 usuários.
+- [ ] Os familiares convidados devem receber um e-mail e uma notificação push ou SMS.
+- [ ] A opção "criar um perfil familiar" deve estar em "Configurações".
 
-## US035 - Avaliar o passageiro após uma viagem
-- [ ] O motorista tem que ter acesso as informações da corrida após seu termino bem como uma barra de 1 a 5 estrelas para avaliar o rendimento do passageiro no seu carro durante a corrida.
-- [ ] O motorista tem que ver as infromações na tela de forma de fácil compreensão sem que haja a necessidade de links ou scroll na página para acessar essas informações.
-- [ ] As informações tem que está de fácil entendimento e de fácil leitura.
-- [ ] A informações não podem constrastar muito com a paleta de cores do app.
-- [ ] Caso a corrida tenha tido uma avaliação muito baixo tem aparecer uma tela para que o motorista possa falar o porque daquela avaliação.
+## US035 - Salvar local
+- [ ] A opção deve estar disponível quando o usuário for selecionar o endereço de partida e destino.
+- [ ] A opção deve estar disponível após finalizar uma viagem.
+- [ ] Deve haver um campo para o usuário escolher um nome para o endereço a ser salvo.
 
-## US038 - Visualizar o local do Passageiro
+## US036 - Justificar o motivo do cancelamento
+- [ ] A opção deve estar disponível em "Suas viagens".
+- [ ] Devem haver opções usuais/frequentes sobre o motivo do cancelamento.
 
-- [ ] Deve-se ser possível, via GPS, localizar o local em que o Passageiro esteja na hora que for buscá-lo.
-- [ ] Só deve ser possível a localização do passageiro se caso o Motorista aceite a viagem
+## US037 - Colocar plano de trabalho
 
-## US039 - Visualizar o melhor trajeto
+## US038 - Adicionar mais formas de pagamento
+- [ ] A opção deve ser exibida no botão "Pagamento", no menu lateral do aplicativo.
+- [ ] A opção deve ser exibida ao selecionar uma forma de pagamento para a viagem.
+- [ ] Deve ser exibida uma tela com opções de formas de pagamento.
+- [ ] O usuário deve poder selecionar uma das formas apresentadas.
+
+## US039 - Adicionar código promocional
+- [ ] O usuário deve clicar em "adicionar código promocional".
+- [ ] Deve ser exibida uma tela de adicionar código promocional.
+- [ ] Dever ser apresentado ao usuário um campo para o usuário inserir o código promocional.
+- [ ] O sistema deve validar o código promocional.
+- [ ] O sistema deve retornar mensagem do status da operação ao usuário.
+
+## US040 - Visualizar o local do meu passageiro 
+- [ ] A localização do passageiro deve ser mostrada no mapa no momento em que a viagem for oferecida ao motorista.
+- [ ] Deve ser mostrado no mapa o trajeto até o passageiro.
+- [ ] 
+
+## US041 - Visualizar o melhor trajeto
 - [ ] Via GPS, deve-se recomendar o melhor trajeto da viagem, como menor tempo de viagem, menos trânsito e etc.
 
-## US040 - Cadastrar Veículo
+## US042 - Cadastrar Veículo
 - [ ] Cadastrar o veículo do Motorista preenchendo os critérios: Fabricante, Modelo, Ano, Placa, Cor
 - [ ] Todos os critérios devem ser preenchidos para realização do cadastro
 
-## US041 - Cadastrar mais veículos
+## US043 - Cadastrar mais veículos
 ### Cadastrar mais veículos do Motorista preenchendo os critérios:
 - [ ] Fabricante
 - [ ] Modelo
@@ -205,65 +223,52 @@ Não tem critério de aceitação.
 - [ ] Cor
 - [ ] Todos os critérios devem ser preenchidos para realização do cadastro
 
-## US042 - Visualizar o número de viagens semanais
+## US044 - Visualizar o número de viagens semanais
 - [ ] Através do Menu Principal, deve-se ter um atalho que possa demostrar o número de viagens semanais do motorista.
 
-## US043 - Visualizar os destaques dos melhores motoristas
+## US045 - Visualizar os destaques dos melhores motoristas
 ### Deve-se visualizar quais foram os melhores motoristas destacando por:
 - [ ] Semana
 - [ ] Mês
 - [ ] Geral
 - [ ] Por cidade
 
-## US044 - Cadastrar um conta da UBER como Motorista
+## US046 - Cadastrar um conta da UBER como Motorista
 ### Deve-se cadastrar o motorista via uma conta do UBER com os critérios:
 - [ ] E-mail
 - [ ] Senha
-- [ ] Repiti senha
-- [ ] telefone
+- [ ] Confirmar senha
+- [ ] Número de telefone
 - [ ] Todos os campos devem ser preenchidos.
 
-## US045 - Fazer login a uma conta da UBER como Motorista
+## US047 - Fazer login a uma conta da UBER como Motorista
 ### Para login, deve-se fazer o login pelo celular ou computador
 - [ ] Preencher corretamente o campo de e-mail ou telefone
 - [ ] Preencher corretamente o campo de senha
 
-## US046 -  Adicionar uma forma de pagamento
-- [ ] O usuário deve clicar em Adicionar forma de pagamento
-- [ ] Deve ser exibida uma tela com opções de formas de pagamento
-- [ ] O usuário deve poder selecionar uma das formas apresentadas
-
-## US047 -  Realizar pagamento com dinheiro
+## US049 -  Realizar pagamento com dinheiro
 - [ ]  O usuário deve solicitar viagem.
 - [ ]  Deve ser exibida tela com a seleção dos tipos de carros e formas de pagamento.
 - [ ]  Usuário deve selecionar a forma de pagamento como dinheiro, se não deve clicar em adicionar forma de pagamento e selecionar dinheiro.
 - [ ]  Usuário deve clicar em confirmar uber.
 
-## US048 -  Realizar pagamento com crédito/débito
+## US050 -  Realizar pagamento com crédito/débito
 - [ ] O usuário deve solicitar viagem.
 - [ ] Deve ser exibida tela com a seleção dos tipos de carros e formas de pagamento.
 - [ ] Usuário deve selecionar a forma de pagamento como crédito/débito caso já tenha adicionado essa forma de pagamento, se não deve clicar em adicionar forma de pagamento crédito/débito.
 - [ ] Usuário deve clicar em confirmar uber.
 
-## US049 -  Realizar pagamento com PayPal
+## US051 -  Realizar pagamento com PayPal
 - [ ] O usuário deve solicitar viagem.
 - [ ] Deve ser exibida tela com a seleção dos tipos de carros e formas de pagamento.
 - [ ] Usuário deve selecionar a forma de pagamento como crédito/débito caso já tenha adicionado essa forma de pagamento, se não deve clicar em adicionar forma de pagamento PayPal.
 - [ ] Usuário deve clicar em confirmar uber.
 
-## US050 -  Realizar pagamento com uber pré- pago
+## US052 -  Realizar pagamento com uber pré- pago
 - [ ] O usuário deve solicitar viagem.
 - [ ] Deve ser exibida tela com a seleção dos tipos de carros e formas de pagamento.
 - [ ] Usuário deve selecionar a forma de pagamento como uber pré- pago caso já tenha adicionado essa forma de pagamento, se não deve clicar em adicionar forma de pagamento uber pré- pago.
 - [ ] Usuário deve clicar em confirmar uber.
-
-## US051 - Adicionar código promocional
-- [ ] O usuário deve clicar em adicionar código promocional.
-- [ ] Deve ser exibida uma tela de adicionar código promocional.
-- [ ] Dever ser apresentado ao usuário um campo para o usuário inserir o código promocional.
-- [ ] O usuário deve clicar em adicionar.
-- [ ] O sistema deve validar o código promocional.
-- [ ] O sistema deve retornar mensagem do status da operação ao usuário.
 
 ## US054 - Me cadastrar com meu número de celular
 - [ ] O usuário deve inserir um número de celular
