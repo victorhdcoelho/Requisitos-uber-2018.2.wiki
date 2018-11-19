@@ -20,64 +20,84 @@ O *framework* NFR é usado para validação de requisitos não funcionais, atrav
 
 ## 2. Objetivos
 
+Este documento tem o propósito de mostrar como os critérios de qualidade da Uber são cumpridos, complementando as abordagens orientadas aos requisitos funcionais, que foram realizadas anteriormente.
+
 ## 3. Metodologia
+
+Inicialmente, o grupo se dividiu, para possibilitar uma abordagem de mais requisitos não funcionais, de diferentes temas. Alguns integrantes obtiveram uma base sólida nas primeiras versões do NFR, permitindo que estas fossem evoluídas para versões posteriores. Alguns modelos iniciais não alcançaram o objetivo de um NFR, o que resultou na inviabilidade de serem evoluídos.
 
 ## 4. NFRs
 
-### 4.1.0 - Pagamento
+### 4.1 - Pagamento - v1.0
 
 ![NFR1a](https://image.ibb.co/fVpdY0/nrf-pagamentos-1.png)
 
-### 4.1.1 - Pagamento
+### 4.1 - Pagamento - v1.1
 
 ![NFR1b](https://preview.ibb.co/hkqEYA/NFR-Framework-pagamento-Seguro-v2-1.png)
 
-### 4.2.0 Plataforma Segura
+### 4.2 Plataforma Segura - v1.0
 
 ![NFR2a](https://i.imgur.com/V1fuTR8.png)
 
-### 4.2.1 Plataforma Segura
+---
 
 ![NFR2b](https://i.imgur.com/FoA8mHx.png)
 
-## 4.3.0 - Usabilidade
+### 4.3 - Usabilidade - v1.0
 
 ![NFR3a](https://i.imgur.com/uRJn4Vz.png)
 
-### 4.3.1 - Usabilidade
+---
 
 ![NFR3b](https://i.imgur.com/nuL3Jr9.png)
 
-## 3.0 - Cancelamento de Viagem
+### 4.4 - Cancelamento de Viagem (modelo não evoluído) - v1.0
 
-![NFR02](https://image.ibb.co/jAGxRL/Requisitos-Nao-Funcionais.jpg)
+![NFR4a](https://image.ibb.co/jAGxRL/Requisitos-Nao-Funcionais.jpg)
 
-## 3.1 - Cancelamento de Viagem
+---
 
-![NFR03](https://image.ibb.co/noWLff/Requisitos-Nao-Funcionais1.jpg)
+![NFR4b](https://image.ibb.co/noWLff/Requisitos-Nao-Funcionais1.jpg)
 
-## 3.2 - Cancelamento de Viagem
+---
 
-![NFR04](https://image.ibb.co/dqwWmL/Requisitos-Nao-Funcionais2.jpg)
+![NFR4c](https://image.ibb.co/dqwWmL/Requisitos-Nao-Funcionais2.jpg)
 
-## 4.0 - Passageiro
+### 4.5 - Passageiro (modelo não evoluído) - v1.0
 
-![NFR05](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/27-artefatos-para-inserir-na-wiki/docs/NFR_Softgoal/NFR_Softgoal_versao2.jpg)
+![NFR5a](https://github.com/victorhdcoelho/Requisitos-uber-2018.2/blob/27-artefatos-para-inserir-na-wiki/docs/NFR_Softgoal/NFR_Softgoal_versao2.jpg)
 
-## 5.0 - Motorista
+### 4.6 - Motorista (modelo não evoluído) - v1.0
 
-![NFR06](https://image.ibb.co/kMFD0f/Modelagen-Intencional.png)
+![NFR6a](https://image.ibb.co/kMFD0f/Modelagen-Intencional.png)
 
-## 6.0 - Suporte
+### 4.7 - Suporte - v1.0
 
-![NFR07](https://image.ibb.co/jmh46L/NFRDOSATANAS.jpg)
+![NFR7a](https://image.ibb.co/jmh46L/NFRDOSATANAS.jpg)
 
-## 7.0 - Facilidade de uso
+### 4.7 Suporte - v1.1
 
-![NFR09](https://image.ibb.co/kj9vVf/RNF2.png)
+![NFR7b](https://i.imgur.com/MbV5sY5.png)
 
-## 8.0 - Manutenção
-![NFR10](https://image.ibb.co/c38rwV/Manuten-o-V-3-0.png)
+---
+
+![NFR7c](https://i.imgur.com/dJnHh5y.png)
+
+### 4.8 - Facilidade de uso - v1.0
+
+![NFR8a](https://image.ibb.co/kj9vVf/RNF2.png)
+
+### 4.9 - Manutenção - v1.0
+![NFR9a](https://image.ibb.co/c38rwV/Manuten-o-V-3-0.png)
+
+### 4.10 - Qualidade do Produto - v1.0
+
+![NFR10a](https://i.imgur.com/lYwScl8.png)
+
+---
+
+![NFR10b](https://i.imgur.com/AsmNhlF.png)
 
 ## 9.0 - Privacidade
 ![NFR11](http://i68.tinypic.com/2hmh91j.jpg)
