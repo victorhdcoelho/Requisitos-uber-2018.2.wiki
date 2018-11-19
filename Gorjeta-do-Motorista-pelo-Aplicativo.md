@@ -46,25 +46,25 @@
 * [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
 
 ### Recursos: 
-* Smartphone, aplicativo da Uber
+* [Smartphone](smartphone), [aplicativo](aplicativo)
 
 ### Episódios: 
 * [Passageiro]((Léxico)-Passageiro) chega ao seu [destino]((Léxico)-Destino-Final)
-* [Motorista]((Léxico)-Motorista) finaliza a viagem
+* [Motorista]((Léxico)-Motorista) [finaliza a viagem](viagem-finalizada)
 * [Passageiro]((Léxico)-Passageiro) está apto para dar gorjeta e [avaliar o motorista](Avaliação-do-Motorista)
-* [Passageiro]((Léxico)-Passageiro) abre o aplicativo
+* [Passageiro]((Léxico)-Passageiro) abre o [aplicativo](aplicativo)
 * [Passageiro]((Léxico)-Passageiro) opta por dar gorjeta
 
 ### Pós-Condições:
-* Uber repassa a gorjeta, em sua totalidade, para o [motorista]((Léxico)-Motorista)
+* [Uber]((léxico)-uber) repassa a gorjeta, em sua totalidade, para o [motorista]((Léxico)-Motorista)
 
 ### Restrições:
 * Sem restrição de local
-* A viagem deve ter sido finalizada
+* [A viagem deve ter sido finalizada](viagem-finalizada)
 * Deve haver conexão com internet
 
 ### Exceções:
 * Acidente de trânsito
 * Assalto/furto
-* Problemas com o smartphone
-* Aplicativo deixa de funcionar
+* [Problemas com o smartphone](problemas-com-o-smartphone)
+* [Aplicativo deixa de funcionar](aplicativo-não-funciona)
