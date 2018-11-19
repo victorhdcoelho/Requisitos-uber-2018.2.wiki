@@ -40,6 +40,7 @@
 ### Contexto / Pré-Condições: 
 * [Motorista]((léxico)-motorista) cadastrar mais [carro]((léxico)-carro)
 * Para adição de mais veículos o usuário deve entrar no [Aplicativo do Motorista]((léxico)-aplicativo-motorista) ou [site]((léxico)-site) e logar em seu perfil
+* [C022 - Fazer Login (Motorista)](fazer-login-motorista)
 
 ### Atores: 
 * [Motorista]((léxico)-motorista)
