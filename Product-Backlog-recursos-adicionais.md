@@ -11,11 +11,11 @@ Recursos Adicionais | Configurações | US024 | Passageiro | Alterar minhas conf
 Recursos Adicionais | Configurações | US025 | Passageiro | Editar minha conta | Alterar algum dado meu que eu desejar | ... | 3 | Must | [US 19](AbrirConfig) |
 Recursos Adicionais| Perfil Familiar| US034| Passageiro| Criar um perfil familiar| Monitorar as viagens da minha família | ...| 8| Must| [ST01](StoryTelling)|
 Recursos Adicionais| Plano de Trabalho| US037| Motorista| O motorista tem que ser capaz de colocar seu plano de trabalho no aplicativo e assim o aplicativo fazer os calculos em cima de todas as corridas que ele fez| Para que ele possa ter controle melhor sobre aquilo que tem que fazer na uber para alcançar seus objetivos| ...|13|Should| [ST01](StoryTelling) |
-Recursos Adiconais| Forma de Pagamento| US038| Passageiro| Adicionar mais formas de pagamento| Para que haja mais flexibilidade na hora de pagar as corridas| ...| 13 |Should| [ST01](StoryTelling) |
+Recursos Adicionais| Forma de Pagamento| US038| Passageiro| Adicionar mais formas de pagamento| Para que haja mais flexibilidade na hora de pagar as corridas| ...| 13 |Should| [ST01](StoryTelling) |
 Recursos Adicionais| Cupom de Desconto| US039| Passageiro| Adicionar cupom para desconto em corridas| Para que tenha mais atrativos para os clientes que usam uber| ...|5| Could| [ST01](StoryTelling) |
 | Recursos Adicionais | Atalho | US044 | Motorista | Visualizar o número de viagens semanais | Ter um destaque para futuras viagens | ... | 3 | Could | [BS01](Brainstorming) |
 | Recursos Adicionais | Extras | US045 | Motorista | Visualizar os destaques dos melhores motoristas | saber se a UBER irá recompensa-los pelo bom serviço | ... | 8 | Could | [BS01](Brainstorming) |
-Recursos Adicionais  | Local Salvo | US054 | Passageiro | Salvar local | Selecioná-lo facilmente ao fazer uma nova viagem | ... | 5 | Could | [Cenário 004](Adicionar-Local-Salvo)|
+Recursos Adicionais  | Local Salvo | US035 | Passageiro | Salvar local | Selecioná-lo facilmente ao fazer uma nova viagem | ... | 5 | Could | [Cenário 004](Adicionar-Local-Salvo)|
 
 ## Recursos Adicionais
 - [US18 – Visualizar Perfil / Motorista](#US18–Visualizar-Perfil-/-Motorista)
@@ -24,55 +24,77 @@ Recursos Adicionais  | Local Salvo | US054 | Passageiro | Salvar local | Selecio
 - [US24 – Alterar configurações de privacidade / Passageiro
 ](#US24–Alterar-configurações-de-privacidade-/-Passageiro)
 - [US25 – Editar Conta](#US25–Editar-Conta)
-- [US34 - Avaliar após a viagem o motorista](#US34-Avaliar-após-a-viagem-o-motorista)
-- [US38 - Visualizar o local do Passageiro](#US38-Visualizar-o-local-do-Passageiro)
-- [US39 - Visualizar o melhor trajeto](#US39-Visualizar-o-melhor-trajeto)
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
+- [US34 -Criar um perfil familiar](#US34-Criar-um-perfil-familiar)
+- [US35 - Salvar local](#US35-Salvar-local)
+- [US38 - Adicionar mais formas de pagamento](#US38-Adicionar-mais-formas-de-pagamento)
+- [US39 - Adicionar código promocional](#US39-Adicionar-código-promocional)
+- [US44 - Visualizar o número de viagens semanais](#US44-Visualizar-o-número-de-viagens-semanais)
+- [US45 - Visualizar os destaques dos melhores motoristas](#US45-Visualizar-os-destaques-dos-melhores-motoristas)
 
-## US18 – Visualizar Perfil / Motorista
+## US18 – Visualizar meu perfil / Motorista
+- [ ] Deve ser possível visualizar elogios feitos por passageiros.
+- [ ] Devem ser mostrados os comentários feitos pelos passageiros.
+- [ ] Devem ser mostradas as conquistas alcançadas pelo motorista.
 
-- [ ] O usuário deve ter acesso ao perfil a partir do menu lateral.
-
-## US19 – Sistema de Conquistas / Motorista
-
+## US19 – Interagir com o sistema de conquistas / Motorista
 - [ ] O usuário deve receber uma conquista quando o requisito para cumpri-la for terminado.
 - [ ] O usuário pode visualizar suas conquistas no seu perfil.
+- [ ] As conquistas devem estar dispoíveis para visualização dos passageiros.
 
 ## US23 – Receber Ajuda / Passageiro
+- [ ] A opção "Ajuda" deve estar no menu lateral do aplicativo. 
+- [ ] Deve ser mostrada a última viagem realizada.
+- [ ] Deve mostrar a opção de revisão do valor de viagens
+- [ ] Deve mostrar a opção de dúvidas sobre a conta e pagamento.
+- [ ] Deve mostrar a opção de acessibilidade.
+- [ ] Deve mostrar o guia do aplicativo, com tutoriais.
+- [ ] Deve mostrar a opção de visualizar o histórico de mensagens do suporte.
 
-- [ ] O usuário pode entrar em contato com a empresa por e-mail.
 
 ## US24 – Alterar configurações de privacidade / Passageiro
-
 Não tem critério de aceitação.
 
-## US25 – Editar Conta
-
+## US25 – Editar minha conta
 - [ ] O usuário pode mudar seu nome.
 - [ ] O usuário pode mudar seu sobrenome.
 - [ ] O usuário pode mudar seu telefone.
 - [ ] O usuário pode mudar seu e-mail.
 - [ ] O usuário pode mudar sua senha.
+- [ ] O usuário pode mudar sua foto de perfil
 
-## US34 - Avaliar após a viagem o motorista
-- [ ] O passageiro tem que ter acesso as informaçẽos da corrida e na mesma tela poder avaliar de 1 a 5 estrelas o rendimento do motorista naquela corrida.
-- [ ] O passageiro tem que conseguir ver todas as informações na tela sem ter que dar scroll na página para isso;
-- [ ] As informações devem ser de fácil entendimento e de fácil leitura.
-- [ ] A informações não podem constrastar muito com a paleta de cores do app.
-- [ ] Caso a corrida tenha tido uma avaliação muito baixo tem aparecer uma tela para que o passageiro possa falar o porque daquela avaliação.
+## US34 -Criar um perfil familiar
+- [ ] O usuário deve poder escolher uma forma de pagamento padrão.
+- [ ] Deve ser mostrada a lista de contatos do usuário. 
+- [ ] O usuário deve poder convidar seus familiares que possuem uma conta no aplicativo.
+- [ ] O perfil familiar pode suportar até 5 usuários.
+- [ ] Os familiares convidados devem receber um e-mail e uma notificação push ou SMS.
+- [ ] A opção "criar um perfil familiar" deve estar em "Configurações".
 
-## US38 - Visualizar o local do Passageiro
+## US35 - Salvar local
+- [ ] A opção deve estar disponível quando o usuário for selecionar o endereço de partida e destino.
+- [ ] A opção deve estar disponível após finalizar uma viagem.
+- [ ] Deve haver um campo para o usuário escolher um nome para o endereço a ser salvo.
 
-- [ ] Deve-se ser possível, via GPS, localizar o local em que o Passageiro esteja na hora que for buscá-lo.
-- [ ] Só deve ser possível a localização do passageiro se caso o Motorista aceite a viagem
+## US38 - Adicionar mais formas de pagamento
+- [ ] A opção deve ser exibida no botão "Pagamento", no menu lateral do aplicativo.
+- [ ] A opção deve ser exibida ao selecionar uma forma de pagamento para a viagem.
+- [ ] Deve ser exibida uma tela com opções de formas de pagamento.
+- [ ] O usuário deve poder selecionar uma das formas apresentadas.
 
-## US39 - Visualizar o melhor trajeto
-- [ ] Via GPS, deve-se recomendar o melhor trajeto da viagem, como menor tempo de viagem, menos trânsito e etc.
+## US39 - Adicionar código promocional
+- [ ] O usuário deve clicar em "adicionar código promocional".
+- [ ] Deve ser exibida uma tela de adicionar código promocional.
+- [ ] Dever ser apresentado ao usuário um campo para o usuário inserir o código promocional.
+- [ ] O sistema deve validar o código promocional.
+- [ ] O sistema deve retornar mensagem do status da operação ao usuário.
+
+## US44 - Visualizar o número de viagens semanais
+- [ ] Através do Menu Principal, deve-se ter um atalho que possa demostrar o número de viagens semanais do motorista.
+
+## US45 - Visualizar os destaques dos melhores motoristas
+### Deve-se visualizar quais foram os melhores motoristas destacando por:
+- [ ] Semana
+- [ ] Mês
+- [ ] Geral
+- [ ] Por cidade
 
