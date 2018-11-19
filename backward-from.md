@@ -10,6 +10,7 @@
 |19/11/2018|1.8|Linkagem dos Casos de Uso|João Lucas|
 |19/11/2018|1.9|Arrumando as linkagens de Richpictures|João Lucas|
 |19/11/2018|1.10|Arrumando as linkagens de Cenários|João Lucas|
+|19/11/2018|1.11|Arrumando as linkagens de Léxicos|João Lucas|
 
 ## Backward-From: Requisitos Funcionais
 
