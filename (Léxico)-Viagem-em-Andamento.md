@@ -19,7 +19,7 @@
 * Estado
 
 ### Noção
-* Estado que começa quando o [passageiro]((léxico)-passageiro) entra no carro Uber e termina quando ele sai deste
+* Estado que começa quando o [passageiro]((léxico)-passageiro) entra no [carro]((léxico)-carro) [Uber]((léxico)-uber) e termina quando ele sai deste
 
 ### Impacto
 * Estar em uma [viagem em andamento]((léxico)-viagem-em-andamento) impede [passageiro]((léxico)-passageiro) e [motorista]((léxico)-motorista) de [solicitarem]((léxico)-chamar-um-uber)/[receberem novas viagens]((léxico)-receber-viagem)
