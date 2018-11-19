@@ -1,3 +1,13 @@
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+| 10/10/2018 | 1.0 |Criação do Documento| Luciano dos Santos|
+| 10/10/2018 | 1.1 |Atualização dos critérios de aceitação| Luciano dos Santos|
+| 10/10/2018 | 1.2 |Adição de critérios de aceitação| João Pedro |
+| 18/11/2018 | 1.1 |Correção de critérios de aceitação| João Pedro |
+| 19/11/2018 | 1.6 |Atualização e correção dos critérios de aceitação| João Pedro | 
+| 19/11/2018 | 2.0 |Adição de introdução| João Pedro|
+***
+
 # Sumário
 [1. Introdução](#1-Introdução)
 
@@ -20,12 +30,7 @@ Aplicar a modelagem de requisitos para o levantamento dos critérios de aceitaç
 
 ## 3. Metodologia
 Cada integrante do grupo ficou responsável por uma parte das funcionalidades já levantadas anteriormente com a utilização da metodologia de priorização MoScoW, junto à modelagem por Cenários e Casos de Uso. A escolha das funcionalidades chaves para implementação na primeira sprint, se deu pelas necessidades básicas já notadas para a execução do aplicativo.
-
-
-
-
-
-
+***
 
 ## US001 - Visualizar mapa da minha redondeza
 - [ ] O mapa deve utilizar a API do serviço de mapa do Google.
