@@ -49,7 +49,7 @@
 * [Passageiro]((léxico)-passageiro)
 
 ### Recursos: 
-* Celular, Corrida, Aplicativo, Conexão com internet
+* [Celular](smartphone), [Corrida](viagem), [Aplicativo](aplicativo), Conexão com internet
 
 ### Episódios: 
 * [Passageiro]((léxico)-passageiro) inicia o app da Uber
@@ -66,9 +66,9 @@
 * O código deve ser válido
 
 ### Exceções:
-* Celular deixa de funcionar
-* Travamento do aplicativo
-* Falha na transmissão de informações para a central de processamento Uber
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Aplicativo trava](aplicativo-não-funciona)
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
 * Código inválido
 
 ### Referências: 
