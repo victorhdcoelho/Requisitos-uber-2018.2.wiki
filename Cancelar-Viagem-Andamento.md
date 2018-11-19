@@ -49,8 +49,8 @@ https://help.uber.com/h/6bec690f-ee35-40ba-96ee-c38a8ae796e0
 * Descrever as etapas do [cancelamento de uma viagem](cancelar-viagem) que já foi iniciada.
 
 ### Contexto / Pré-Condições: 
-* C010 - Solicitar Viagem
-* C026 - Motorista Aceita Corrida
+* [C010 - Solicitar Viagem](solicitar-viagem)
+* [C026 - Motorista Aceita Corrida](motorista-aceita-corrida)
 * [Passageiro]((léxico)-passageiro) deseja [cancelar a viagem](cancelar-viagem)
 
 ### Atores: 
@@ -60,10 +60,10 @@ https://help.uber.com/h/6bec690f-ee35-40ba-96ee-c38a8ae796e0
 * [Carro]((léxico)carro), [Celular](smartphone), [Corrida](viagem), [Aplicativo](aplicativo), Conexão com a Internet.
 
 ### Episódios: 
-* [Passageiro]((léxico)-passageiro) solicita cancelamento
-* [Passageiro]((léxico)-passageiro) recebe informações acerca do cancelamento
-* [Passageiro]((léxico)-passageiro) confirma cancelamento
-* [Motorista]((Léxico)-Motorista) é informado do cancelamento pelo [passageiro]((léxico)-passageiro) ou [aplicativo](aplicativo)
+* [Passageiro]((léxico)-passageiro) solicita [cancelamento](cancelar-viagem)
+* [Passageiro]((léxico)-passageiro) recebe informações acerca do [cancelamento](cancelar-viagem)
+* [Passageiro]((léxico)-passageiro) confirma [cancelamento](cancelar-viagem)
+* [Motorista]((Léxico)-Motorista) é informado do [cancelamento](cancelar-viagem) pelo [passageiro]((léxico)-passageiro) ou [aplicativo](aplicativo)
 
 ### Pós-Condições:
 * [Passageiro]((léxico)-passageiro) para de ser cobrado a partir daquele ponto
@@ -77,9 +77,9 @@ https://help.uber.com/h/6bec690f-ee35-40ba-96ee-c38a8ae796e0
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Travamento do aplicativo](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber
-* Falha na recepção de informações por parte do [Motorista]((Léxico)-Motorista)
-* Caso o [passageiro]((léxico)-passageiro) [cancele a viagem](cancelar-viagem) por acidente, o [Motorista]((Léxico)-Motorista) poderá deixá-lo no [destino final]((léxico)-destino-final) e solicitar um reajuste de valor a Uber
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-Uber)
+* Falha na recepção de informações por parte do [motorista]((Léxico)-Motorista)
+* Caso o [passageiro]((léxico)-passageiro) [cancele a viagem](cancelar-viagem) por acidente, o [Motorista]((Léxico)-Motorista) poderá deixá-lo no [destino final]((léxico)-destino-final) e solicitar um reajuste de valor a [Uber]((léxico)-Uber)
 
 ### Referências:
 https://help.uber.com/h/6bec690f-ee35-40ba-96ee-c38a8ae796e0
