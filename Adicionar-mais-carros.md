@@ -64,5 +64,5 @@
 * [Site]((léxico)-site) está fora do ar
 * [Celular deixar de funcionar](problemas-com-o-smartphone)
 * [Aplicativo travar](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento [UBER]((léxico)-uber)
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
 * [Motorista]((léxico)-motorista) cadastrar alguma informação incorreta
