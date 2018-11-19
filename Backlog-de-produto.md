@@ -95,7 +95,7 @@ Cadastro | Perfil | US054 | Passageiro | Me cadastrar com meu número de celular
 Ajuda | Viagem | US055| Passageiro | Relatar um acidente | Relatar a ocorrência de um acidente que envolveu um uber | ... | 8 | Must |  |
 Ajuda| Viagem | US056 | Passageiro | Solicitar revisão de valores ou taxas | Solicitar a revisão dos valores ou taxas cobrados durante uma corrida| ... | 5 | Could| |
 Viagem | Pré-viagem | US057 | Passageiro | Agendar viagem | Me programar | ... | 5 | Could | [UC02](Caso_de_uso_passageiro_agenda_viagem) | 
-Ajuda | Pós-viagem | US058 | Passageiro | Visualizar histórico de viagem | Verificar viagens passadas | ... | 8 | Could | [Cenário 44](Visualizar-Historico-de-Viagens) |
+
 
 ## 5. Conclusão
 Foi possível realizar o levantamento das principais funcionalidades que podem ser implementadas na primeira sprint, que são funcionalidades relacionadas ao funcionamento básico do aplicativo, como pagamento, cadastro do motorista/passageiro, cadastro de automóveis e viagem no geral, gerando um total de 57 histórias do usuário. 
