@@ -44,7 +44,7 @@
 
 ### Pós-Condições:
 
-*[Motoristas]((léxicos)-motorista) ao redor são notificados
+* [Motoristas]((léxicos)-motorista) ao redor são notificados
 
 ### Restrições:
 
@@ -55,4 +55,4 @@
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
-* Falha na recepção de informações por parte do [Motorista]((Léxico)-Motorista)
+* Falha na recepção de informações por parte do [motorista]((Léxico)-Motorista)
