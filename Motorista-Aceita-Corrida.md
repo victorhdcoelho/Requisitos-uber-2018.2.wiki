@@ -43,7 +43,7 @@
 * [Motorista]((léxico)-motorista) [aceita]((léxico)-aceitar) a [corrida]((léxico)-corrida) do [passageiro]((léxico)-passageiro) para levá-lo ao [destino]((léxico)-destino-final)
 
 ### Contexto: 
-* C010 - Solicitar Viagem
+* [C010 - Solicitar Viagem](solicitar-viagem)
 * [Motorista]((léxico)-motorista) está disposto a ir ao local de encontro
 
 ### Atores: 
