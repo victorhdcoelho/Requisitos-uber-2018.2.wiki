@@ -1,4 +1,4 @@
-# Cenário 042 - Dar feedback ao motorista
+## Cenário 042 - Dar feedback ao motorista - V1.0
 
 ### Objetivo:
 * Avaliar o motorista através de um texto, ajudando-o a melhorar seu serviço
@@ -23,6 +23,39 @@
 * Motorista recebe feedback (pós-condição)
 
 ### Restrições:
+* A viagem deve ter sido finalizada
+* Deve haver conexão com internet
+
+### Exceções:
+* Problemas com o smartphone
+* Aplicativo deixa de funcionar
+
+## Cenário 042 - Dar feedback ao motorista - V1.0
+
+### Objetivo:
+* Avaliar o motorista através de um texto, ajudando-o a melhorar seu serviço
+
+### Contexto / Pré-Condições: 
+* [C043 - Realizar Viagem](realizar-viagem)
+* Motorista está apto a [avaliar o passageiro](Avaliação-do-Passageiro)
+
+### Atores: 
+* [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
+
+### Recursos: 
+* Smartphone, aplicativo da Uber, conexão com internet
+
+### Episódios: 
+* [Passageiro]((Léxico)-Passageiro) abre o aplicativo
+* [Passageiro]((Léxico)-Passageiro) visualiza pop-up de avaliação
+* [Passageiro]((Léxico)-Passageiro) seleciona escrever nota
+* [Passageiro]((Léxico)-Passageiro) escreve nota de avaliação
+
+### Pós-Condições:
+* Motorista recebe feedback
+
+### Restrições:
+* Sem restrição de local
 * A viagem deve ter sido finalizada
 * Deve haver conexão com internet
 
