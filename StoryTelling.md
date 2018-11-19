@@ -21,7 +21,9 @@ Apesar de ser um método bem subestimado o storytelling mostra que se bem feito 
 Alves. Vinicius Cunha, Storytelling – O que é e como criar uma boa história para a sua empresa, Disponível em: < 
  [https://migreseunegocio.com.br/storytelling/](https://migreseunegocio.com.br/storytelling/) >   
 Burzon. Rafael, Storytelling – Estórias aplicadas no Scrum, Disponível em: < [http://blog.kudoos.com.br/scrum/storytelling-estorias-aplicadas-no-scrum/](http://blog.kudoos.com.br/scrum/storytelling-estorias-aplicadas-no-scrum/ ) >   
-[http://www2.uniriotec.br/ppgi/banco-de-dissertacoes-ppgi-unirio/ano-2010/story-mining-elicitacao-de-processos-de-negocio-a-partir-de-group-storytelling-e-tecnicas-de-mineracao-de-texto-1/view ](http://www2.uniriotec.br/ppgi/banco-de-dissertacoes-ppgi-unirio/ano-2010/story-mining-elicitacao-de-processos-de-negocio-a-partir-de-group-storytelling-e-tecnicas-de-mineracao-de-texto-1/view)    
+Gonçalves. João Carlos de Almeida Rodrigues, Story Mining: Elicitação de Processos de Negócio a partir de Group
+Storytelling e Técnicas de Mineração de Texto, Disponível em: <
+[http://www2.uniriotec.br/ppgi/banco-de-dissertacoes-ppgi-unirio/ano-2010/story-mining-elicitacao-de-processos-de-negocio-a-partir-de-group-storytelling-e-tecnicas-de-mineracao-de-texto-1/view ](http://www2.uniriotec.br/ppgi/banco-de-dissertacoes-ppgi-unirio/ano-2010/story-mining-elicitacao-de-processos-de-negocio-a-partir-de-group-storytelling-e-tecnicas-de-mineracao-de-texto-1/view) >    
 
 # ST1   
 |**ID**	| **Requisito**	| **Prioridade**| **Rastro** |
