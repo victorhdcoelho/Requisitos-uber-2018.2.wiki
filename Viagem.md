@@ -21,13 +21,13 @@
 * Objeto
 
 ### Noção
-* Deslocamento entre dois locais distintos, escolhidos pelo passageiro, feito através de um carro Uber
+* Deslocamento entre dois locais distintos, escolhidos pelo [passageiro]((léxico)-passageiro), feito através de um [carro]((léxico)-carro) [Uber]((léxico)-uber)
 
 ### Impacto
-* Ao chamar um Uber e embarcar no carro é feita a corrida até o destino final
-* A viagem tem seu valor definido previamente
-* A viagem tem um tempo estimado
-* A viagem varia de valor conforme o tipo de carro, trajeto, trânsito e disponibilidade de motoristas nas redondezas
+* Ao [chamar um Uber]((léxico)-chamar-um-uber) e embarcar no carro é feita a [viagem](viagem) até o [destino final]((léxico)-destino-final)
+* A [viagem](viagem) tem seu valor definido previamente
+* A [viagem](viagem) tem um tempo estimado
+* A [viagem](viagem) varia de valor conforme o tipo de [carro]((léxico)-carro), trajeto, trânsito e disponibilidade de [motoristas]((léxico)-motorista) nas redondezas
 
 ### Sinônimos 
 * Viagem, viagens, corridas 
