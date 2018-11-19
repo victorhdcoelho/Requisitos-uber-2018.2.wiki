@@ -39,24 +39,24 @@
 ### Contexto / Pré-Condições: 
 * [C043 - Realizar Viagem](realizar-viagem)
 * [C06 - Avaliação do Passageiro](avaliação-dos-passageiros)
-* [Aplicativo][aplicativo] deve estar aberto na aba Ajuda
+* [Aplicativo](aplicativo) deve estar aberto na aba Ajuda
 * [Passageiro]((Léxico)-Passageiro) está apto a fazer a crítica
 
 ### Atores: 
-* [Passageiro]((Léxico)-Passageiro) e suporte Uber
+* [Passageiro]((Léxico)-Passageiro) e suporte [Uber]((léxico)-uber)
 
 ### Recursos: 
-* [Smartphone](smartphone), [aplicativo](avaliação-do-motorista) da Uber, conexão com internet
+* [Smartphone](smartphone), [aplicativo](avaliação-do-motorista) da [Uber]((léxico)-uber), conexão com internet
 
 ### Episódios: 
 * [Passageiro]((Léxico)-Passageiro) emite opinião sobre o motorista
 
 ### Pós-Condições:
-* Suporte da Uber entra em contato com o [Passageiro]((Léxico)-Passageiro) no [aplicativo](aplicativo) 
+* Suporte da [Uber]((léxico)-uber) entra em contato com o [Passageiro]((Léxico)-Passageiro) no [aplicativo](aplicativo) 
 
 ### Restrições:
 * Deve haver conexão com internet
 
 ### Exceções:
-* Problemas com o [smartphone](smartphone)
-* [Aplicativo](aplicativo) deixa de funcionar
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Aplicativo trava](aplicativo-não-funciona)
