@@ -50,7 +50,7 @@
 
 ### Episódios: 
 * [Passageiro]((Léxico)-Passageiro) abre o [aplicativo](aplicativo)
-* [Passageiro]((Léxico)-Passageiro) [consulta viagem já realizada]((léxicos)-Suas-viagens)
+* [Passageiro]((Léxico)-Passageiro) [consulta viagem já realizada]((léxico)-Suas-viagens)
 * [Passageiro]((Léxico)-Passageiro) acessa [Ajuda]((Léxico)-Ajuda)
 * [Passageiro]((Léxico)-Passageiro) relata o acidente 
 
