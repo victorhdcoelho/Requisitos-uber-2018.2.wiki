@@ -73,7 +73,7 @@
 * Falha na transmissão de informações para a central de processamento Uber
 * Falta de dinheiro do passageiro
 
-### Referêncoas:
+### Referências:
 * Aplicativo Uber
 * Uber Blog - https://www.uber.com/pt-BR/blog/todas-formas-pagamento-uber/
 * Formas de Pagamento na uber - https://www.youtube.com/watch?v=PbYaIOI2doY
