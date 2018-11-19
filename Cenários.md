@@ -10,6 +10,7 @@
 |19/09/2018|1.7|Adição de cenários relacionados a Formas de Pagamento|Luciano Santos|
 |19/09/2018|1.8|Adição de léxicos relacionados a Cancelamento de Viagem|Renan Schadt|
 |25/09/2018|1.9|Adição de cenários relacionados a Formas de Pagamento|Luciano Santos|
+|19/11/2018|2.0|Adição de nova versão a TODOS cenários existentes| Renan Schadt e Rômulo Souza|
 
 
 ***
@@ -44,9 +45,9 @@
 * [Cenário 025 - Planejamento do Motorista](planejamento-do-motorista)
 * [Cenário 026 - Motorista Aceita Corrida](motorista-aceita-corrida)
 * [Cenário 027 - Motorista Não Aceita Corrida](motorista-não-aceita-corrida)
-* [Cenário 028 - Passageiro SUV e Bag Pega Carona](passageiro-suv-e-bag-pega-carona)
-* [Cenário 029 - Passageiro Uber Pegar Carona](passageiro-uber-pegar-carona)
-* [Cenário 030 - Passageiro Uber Pool Pega Carona](passageiro-uber-pool-pega-carona)
+* [Cenário 028 - Passageiro SUV e Bag Pega Carona (Cenário Repetido e Não Evoluído)](passageiro-suv-e-bag-pega-carona)
+* [Cenário 029 - Passageiro Uber Pegar Carona (Cenário Repetido e Não Evoluído)](passageiro-uber-pegar-carona)
+* [Cenário 030 - Passageiro Uber Pool Pega Carona (Cenário Repetido e Não Evoluído)](passageiro-uber-pool-pega-carona)
 * [Cenário 031 - Fazer login no Aplicativo de Passageiros](fazer-login-no-aplicativo-de-passageiros)
 * [Cenário 032 - Abrir menu do Aplicativo de Passageiros](abrir-menu-do-aplicativo-de-passageiros)
 * [Cenário 033 - Editar conta no Aplicativo de Passageiros](editar-conta-no-aplicativo-de-passageiros)
