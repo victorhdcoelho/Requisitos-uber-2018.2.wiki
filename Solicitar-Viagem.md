@@ -39,30 +39,30 @@
 ## Cenário 010 - Solicitar Viagem - V1.1
 
 ### Objetivo: 
-* [Solicitar uma viagem]((léxico)-chamar-um-uber) no [aplicativo da Uber](aplicativo).
+* [Solicitar uma viagem]((léxico)-chamar-um-uber) no [aplicativo da Uber](aplicativo)
 
 ### Contexto / Pré-Condições: 
 * [Passageiro]((léxico)-passageiro) deseja fazer uma [viagem](viagem)
 * [Passageiro]((léxico)-passageiro) está com o [aplicativo](aplicativo) aberto na tela inicial
-* C031 - Fazer login
+* [C031 - Fazer login](fazer-login-no-aplicativo-de-passageiros)
 
 ### Atores: 
-* [Passageiro]((léxico)-passageiro) e Motorista
+* [Passageiro]((léxico)-passageiro) e [Motorista]((léxico)-motorista)
 
 ### Recursos: 
-* Celular,  [Aplicativo](aplicativo), Conexão com a Internet, Localização.
+* [Celular](smartphone),  [Aplicativo](aplicativo), Conexão com a Internet, Localização
 
 ### Episódios: 
 * [Passageiro]((léxico)-passageiro) escolhe o [destino final]((léxico)-destino-final)
 * [Passageiro]((léxico)-passageiro) escolhe [local de partida]((léxico)-local-de-partida)
 * [Passageiro]((léxico)-passageiro) escolhe tipo de carro
-* [Passageiro]((léxico)-passageiro) verifica valor da corrida
-* [Passageiro]((léxico)-passageiro) verifica tempo estimado da corrida
-* [Passageiro]((léxico)-passageiro) confirma solicitação
+* [Passageiro]((léxico)-passageiro) verifica valor da [viagem](viagem)
+* [Passageiro]((léxico)-passageiro) verifica tempo estimado da [viagem](viagem)
+* [Passageiro]((léxico)-passageiro) confirma [solicitação]((léxico)-chamar-um-uber)
 
 ### Pós-Condições:
-* Solicitação é enviada aos [motoristas](motorista) próximos
-* [Passageiro]((léxico)-passageiro) recebe dados do motorista quando a viagem é confirmada
+* [Solicitação]((léxico)-chamar-um-uber) é enviada aos [motoristas]((léxico)-motorista) próximos
+* [Passageiro]((léxico)-passageiro) recebe dados do [motorista]((léxico)-motorista) quando a [viagem](viagem) é confirmada
 
 ### Restrições: 
 * Deve haver [motoristas](motorista) próximos para que o [passageiro]((léxico)-passageiro) consiga fazer a [solicitação de viagem]((léxico)-chamar-um-uber)
@@ -73,6 +73,6 @@
 * [Aplicativo trava](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
 * [Passageiro]((léxico)-passageiro) seleciona a localização errada
-* [Passageiro]((léxico)-passageiro) não confirma solicitação
+* [Passageiro]((léxico)-passageiro) não confirma [solicitação]((léxico)-chamar-um-uber)
 
 ### Referências:
