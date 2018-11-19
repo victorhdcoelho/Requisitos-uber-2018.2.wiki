@@ -16,7 +16,7 @@
 |  **RF007** | **Salvar locais recentes** |  | [OBS1](Observacao)<br/>[INT3](Introspecção) | C004 |  | UC06 | US054 | NFR02 |  |
 |  **RF008** | **Exibir valor do trajeto para outros tipos de carro** | [RP009](RichPicture)<br/>[RP013](RichPicture)<br/>[RP014](RichPicture)<br/>[RP016](RichPicture)<br/>[RP017](RichPicture)<br/>[RP019](RichPicture) | [ST1](StoryTelling)<br/>[OBS1](Observacao) | C038 |  |  | US005 |  |  |
 |  **RF009** | **Exibir tempo estimado do trajeto** |  | [OBS1](Observacao)<br/> |  |  |  | US041 |  |  |
-|  **RF010** | **Selecionar tipo de carro** | RP013<br/>[RP014](RichPicture)<br/>[RP016](RichPicture)<br/>[RP017](RichPicture) | [ST1](StoryTelling)<br/>RF070 | C035 | L011 | UC12 | US055 |  |  |
+|  **RF010** | **Selecionar tipo de carro** | RP013<br/>[RP014](RichPicture)<br/>[RP016](RichPicture)<br/>[RP017](RichPicture) | [ST1](StoryTelling)<br/> | C035 | L011 | UC12 | US055 |  |  |
 |  **RF011** | **Escolher entre formas de pagamento** | [RP019](RichPicture) | [QST1.2](Questionário)<br/>[ST1](StoryTelling) | C038 | L22 | UC03 | US049<br/>US050<br/>US051<br/>US052 |  | I*09<br/>I*10 |
 |  **RF012** | **Exibir valor do trajeto** | [RP015](RichPicture) | [ST1](StoryTelling)<br/>[OBS1](Observacao)<br/>[INT3](Introspecção) | C010 | L39 | UC14 <br/>UC15 | US005 |  |  |
 |  **RF013** | **Notificar motorista da forma de pagamento utilizada** |  | [INT3](Introspecção) | C026 | L27 |  | US032 |  |  |
