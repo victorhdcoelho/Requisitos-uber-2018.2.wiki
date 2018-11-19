@@ -36,7 +36,7 @@
 ### Contexto / Pré-Condições: 
 
 * Ainda no veículo do [motorista]((Léxico)-Motorista)
-* [C046 - Realizar Viagem](realizar-viagem)
+* [C043 - Realizar Viagem](realizar-viagem)
 * [Passageiro]((Léxico)-Passageiro) deseja dar gorjeta ao [motorista]((Léxico)-Motorista)
 
 ### Atores: 
@@ -47,15 +47,15 @@
 
 ### Episódios: 
 * [Passageiro]((Léxico)-Passageiro) chega ao seu [destino]((Léxico)-Destino-Final)
-* [Motorista]((Léxico)-Motorista) finaliza viagem
+* [Motorista]((Léxico)-Motorista) [finaliza viagem](viagem-finalizada)
 * [Passageiro]((Léxico)-Passageiro) opta por dar gorjeta ao [motorista]((Léxico)-Motorista)
 * [Passageiro]((Léxico)-Passageiro) entrega gorjeta ao [motorista]((Léxico)-Motorista)
 
 ### Pós-Condições:
-* Motorista recebe a gorjeta
+* [Motorista]((Léxico)-Motorista) recebe a gorjeta
 
 ### Restrições:
-* A viagem deve ter sido finalizada
+* [A viagem deve ter sido finalizada](viagem-finalizada)
 
 ### Exceções:
 * Acidente de trânsito
