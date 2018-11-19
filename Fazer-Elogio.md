@@ -1,4 +1,4 @@
-# Cenário 041 - Elogiar motorista
+## Cenário 041 - Elogiar Motorista - V1.0
 
 ### Objetivo:
 * Fazer elogio ao motorista
@@ -23,6 +23,39 @@
 * Elogio é computado no perfil do motorista (pós-condição)
 
 ### Restrições:
+* A viagem deve ter sido finalizada
+* Deve haver conexão com internet
+
+### Exceções:
+* Problemas com o smartphone
+* Aplicativo deixa de funcionar
+
+## Cenário 041 - Elogiar Motorista - V1.1
+
+### Objetivo:
+* Fazer elogio ao motorista
+
+### Contexto: 
+* [C043 - Realizar Viagem](realizar-viagem)
+* Motorista está apto a [avaliar o passageiro](Avaliação-do-Passageiro)
+
+### Atores: 
+* [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
+
+### Recursos: 
+* Smartphone, aplicativo da Uber, conexão com internet
+
+### Episódios: 
+* [Passageiro]((Léxico)-Passageiro) abre o aplicativo
+* [Passageiro]((Léxico)-Passageiro) visualiza pop-up de avaliação
+* [Passageiro]((Léxico)-Passageiro) seleciona um dos elogios padrões para o motorista
+* [Passageiro]((Léxico)-Passageiro) confirma elogio escolhido
+
+### Pós-Condições:
+* Elogio é computado no perfil do [motorista]((léxico)-motorista)
+
+### Restrições:
+* Sem restrição de local
 * A viagem deve ter sido finalizada
 * Deve haver conexão com internet
 
