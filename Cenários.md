@@ -10,7 +10,7 @@
 |19/09/2018|1.7|Adição de cenários relacionados a Formas de Pagamento|Luciano Santos|
 |19/09/2018|1.8|Adição de léxicos relacionados a Cancelamento de Viagem|Renan Schadt|
 |25/09/2018|1.9|Adição de cenários relacionados a Formas de Pagamento|Luciano Santos|
-|19/11/2018|2.0|Adição de nova versão a TODOS cenários existentes| Renan Schadt e Rômulo Souza|
+|19/11/2018|2.0|Adição de nova versão dos 46 cenários existentes| Renan Schadt e Rômulo Souza|
 
 
 ***
