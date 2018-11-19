@@ -14,6 +14,17 @@
 |04/11/2018|2.1|Enumerando léxicos| Luciano Santos|
 
 ***
+
+## 1. Introdução
+Léxicos são uma técnica de modelagem utilizada para tornar termos utilizados mais claros. Eles são compostos por classificação, noção, impacto e sinônimos.
+
+## 2. Objetivos
+Este documento tem por finalidade apresentar os léxicos mais importantes, presentes em todos os documentos da wiki.
+
+## 3. Metodologia
+Inicialmente, os integrantes do grupo fizeram os léxicos correspondentes a cada cenário por qual estavam responsáveis. Depois, foram verificados quais léxicos estavam se repetindo, juntando-os em apenas um léxico.
+
+## 4. Léxicos
 * [L01 - Aceitar]((léxico)-aceitar)
 * [L02 - Adicionar Forma de Pagamento]((léxico)-adicionar-forma-de-pagamento)
 * [L03 - Adicionar um código promocional]((léxico)-adicionar-um-código-promocional)
@@ -64,4 +75,7 @@
 * [L48 - Viagem em Andamento]((léxico)-viagem-em-andamento)
 * [L49 - Viagem Finalizada](viagem-finalizada)
 
+## 5. Conclusões
+
+Foram obtidos 49 léxicos distintos, mostrando o vocabulário particular usado no contexto do Uber.
 
