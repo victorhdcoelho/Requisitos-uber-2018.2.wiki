@@ -1,4 +1,4 @@
-## Cenário 037 - Relatar um acidente - V1.0
+## Cenário 037 - Relatar um Acidente - V1.0
 
 ### Objetivo:
 * Relatar um acidente sofrido pelo [Passageiro]((Léxico)-Passageiro) durante uma [viagem](viagem)
@@ -32,15 +32,14 @@
 * [Passageiro]((Léxico)-Passageiro) não envolvido no acidente
 * Acidente não ocorreu
 
-## Cenário 037 - Relatar um acidente - V1.0
+## Cenário 037 - Relatar um acidente - V1.1
 
 ### Objetivo:
 * Relatar um acidente sofrido pelo [Passageiro]((Léxico)-Passageiro) durante uma [viagem](viagem)
 
-### Contexto: 
+### Contexto / Pré-Condições: 
 
-* Após concluída a [viagem](viagem) e [avaliação](avaliação-do-motorista)
-* Em qualquer localização
+* [C043 - Realizar Viagem](realizar-viagem)
 * [Passageiro]((Léxico)-Passageiro)/[Motorista]((Léxico)-Motorista) envolvidos em um acidente 
 
 ### Atores: 
@@ -54,9 +53,12 @@
 * [Passageiro]((Léxico)-Passageiro) consulta viagem já realizada
 * [Passageiro]((Léxico)-Passageiro) acessa [Ajuda]((Léxico)-Ajuda)
 * [Passageiro]((Léxico)-Passageiro) relata o acidente 
+
+### Pós-Condições:
 * Suporte da Uber entra em contato com o [Passageiro]((Léxico)-Passageiro) no aplicativo 
 
 ### Restrições:
+* Em qualquer localização
 * Acidente deve ter ocorrido
 * [Passageiro]((Léxico)-Passageiro)/[Motorista]((Léxico)-Motorista) devem estar envolvidos no acidente
 
