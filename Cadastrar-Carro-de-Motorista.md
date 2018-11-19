@@ -39,7 +39,8 @@
 
 ### Contexto / Pré-Condições: 
 * [Motorista]((Léxico)-motorista) cadastrar um [carro]((léxico)-carro)
-* Para cadastro, o [Motorista]((Léxico)-motorista) deve entrar no [aplicativo]((Léxico)-aplicativo-motorista) ou [site]((léxico)-site) e logar seu perfil
+* Para cadastro, o [Motorista]((Léxico)-motorista) deve entrar no [aplicativo]((Léxico)-aplicativo-motorista) ou [site]((léxico)-site)
+* [C022 - Fazer Login (Motorista)](fazer-login-motorista)
 
 ### Atores: 
 * [Motorista]((Léxico)-motorista)
