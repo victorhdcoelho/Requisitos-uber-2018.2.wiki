@@ -1,4 +1,5 @@
-# Cenário 017 - Realizar um Pagamento
+## Cenário 017 - Realizar um Pagamento - V1.0
+
 ### Objetivo: 
 * Pagar corrida.
 ### Contexto: 
@@ -32,5 +33,45 @@
 * Aplicativo Uber.
 * Uber Blog - https://www.uber.com/pt-BR/blog/todas-formas-pagamento-uber/
 * Formas de Pagamento na Uber - https://www.youtube.com/watch?v=PbYaIOI2doY
+
+## Cenário 017 - Realizar um Pagamento - V1.1
+
+### Objetivo: 
+* Pagar viagem
+
+### Contexto: 
+* [C046 - Realizar Viagem](realizar-viagem)
+
+### Atores: 
+* [Passageiro]((léxico)-passageiro)
+
+### Recursos: 
+* Celular, Aplicativo, Conexão com internet
+
+### Episódios: 
+* [Passageiro]((léxico)-passageiro) concorda com o [método de pagamento definido]((léxico)-forma-de-pagamento-definida) como favorito
+* [Passageiro]((léxico)-passageiro) pode alterar método de pagamento
+* [Passageiro]((léxico)-passageiro) realiza pagamento
+
+### Pós-Condições:
+* [Passageiro]((léxico)-passageiro) aguarda retorno da operação
+* [Passageiro]((léxico)-passageiro) recebe confirmação de pagamento realizado
+
+### Restrições: 
+* O [passageiro]((léxico)-passageiro) deve estar logado no aplicativo
+* O [passageiro]((léxico)-passageiro) já deve ter selecionado alguma forma de pagamento, anteriormente
+
+### Exceções: 
+* Celular deixa de funcionar
+* Aplicativo trava
+* Falha na transmissão de informações para a central de processamento Uber
+* Pagamento recusado
+
+### Referências:
+* Aplicativo Uber
+* Uber Blog - https://www.uber.com/pt-BR/blog/todas-formas-pagamento-uber/
+* Formas de Pagamento na Uber - https://www.youtube.com/watch?v=PbYaIOI2doY
+
+
 
 
