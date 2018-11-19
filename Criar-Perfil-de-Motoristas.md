@@ -64,17 +64,17 @@
 * O [Motorista]((Léxico)-motorista) deve [cadastrar](Cadastrar-Carro-de-Motorista) também informações do [carro]((léxico)-carro)
 
 ### Pós-Condições:
-* Motorista é avaliado pela Uber
+* [Motorista]((Léxico)-motorista) é avaliado pela [Uber]((Léxico)-uber)
 
 ### Restrições: 
 * O [Motorista]((Léxico)-motorista) deve realizar o seu cadastro para começar o trabalho
 * O [Motorista]((Léxico)-motorista) deve ter conexão com a internet
 
 ### Exceções: 
-* [Site]((léxico)-problemas-com-site) está fora do ar
-* [Smartphone](problemas-com-o-smartphone) deixar de funcionar
+* [Site está fora do ar]((léxico)-problemas-com-site)
+* [Smartphone deixar de funcionar](problemas-com-o-smartphone)
 * Roubo
 * [Aplicativo não funciona](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento [UBER]((Léxico)-uber)
+* Falha na transmissão de informações para a central de processamento [Uber]((Léxico)-uber)
 * [Motorista]((Léxico)-motorista) cadastrar alguma informação incorreta
 * [Usuário]((Léxico)-motorista) cadastrar e-mail ou telefone incorretamente
