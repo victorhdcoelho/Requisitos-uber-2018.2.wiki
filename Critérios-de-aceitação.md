@@ -139,7 +139,7 @@ Não tem critério de aceitação.
 - [ ] Deve ser apresentada uma mensagem de erro caso o endereço não seja encontrado ou seja inexistente.
 
 ## US029 - Deve ser possível mostrar endereços e pontos de paradas próximos ao local escolhido
-- [ ] Ao pesquisar o local de destino, o mapa deve apresentar todos os pontos de restaurantes, bares que sejam perto daquele escolhido.
+- [ ] Ao pesquisar o local de destino, o mapa deve apresentar todos os estabelecimentos que sejam perto daquele escolhido.
 - [ ] Os pontos próximos devem estar destacados no mapa do aplicativo.
 - [ ] Devem ser mostrados os locais de parada mais utilizados e estes devem estar destacados.
 
@@ -162,13 +162,13 @@ Não tem critério de aceitação.
 - [ ] O aplicativo tem que notifcar o motorista da forma de pagamento que foi usada para solicitar a viagem.
 - [ ] O motorista deve ser capaz de trasferir o valor do troco via aplicativo caso não tenha troco físico no ato do pagamento.
 - [ ] O motorista deve ser capaz de notificar o passageiro acerca do valor de troco necessário para que não ocorram desavenças no ato do pagamento.
-- [ ] O passageiro tem que notificar via app a cédula(R$100,00; R$50,00 ; R$20,00; ...) que ele levará, caso a opção de pagamento selecionada seja dinheiro.
+- [ ] O passageiro tem que notificar, via app, a cédula(R$100,00; R$50,00 ; R$20,00; ...) que ele levará, caso a opção de pagamento selecionada seja dinheiro.
 
 ## US033 - Ver informações do motorista que aceitou a viagem
-- [ ] Antes da viagem começar o passageiro tem que ter acesso as informaçẽos do motorista que aceitou sua solicitaação, para que assim decida se vai continuar ou não aquela corrida.
-- [ ] As informações tem que está de forma coesa na tela sem que caiba qualquer tipo de dupla interpretação.
-- [ ] As informações tem que está todas na mesma tela de forma a não precisar nenhum tipo de scroll para visualizar todas as informaçoes;
-- [ ] Todas as informações tem que está em uma forma confortavél com a leitura sem muito contraste com o restante das cores da tela;
+- [ ] O passageiro deve ter acesso ao perfil do motorista antes do início da viagem
+- [ ] As informações devem estar coesas na tela.
+- [ ] As informações devem ser apresentadas na tela respeitando o limite da tela do celular (sem opção de scroll). 
+- [ ] Todas as informações devem estar em uma forma confortavél com a leitura, com pouco contraste com o restante das cores da tela;
 
 ## US034 - Avaliar após a viagem o motorista
 - [ ] O passageiro tem que ter acesso as informaçẽos da corrida e na mesma tela poder avaliar de 1 a 5 estrelas o rendimento do motorista naquela corrida.
