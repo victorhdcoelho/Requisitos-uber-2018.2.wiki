@@ -28,27 +28,27 @@
 * [C031 - Fazer Login](fazer-login-no-aplicativo-de-passageiros)
 
 ### Atores: 
-* [Passageiro]((Léxico)-Passageiro) e [motorista]((Léxico)-Motorista)
+* [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
 
 ### Recursos: 
-* [Carro]((Léxico)-carro) , [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com internet
+* [Carro]((Léxico)-carro), [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com internet
 
 ### Episódios: 
-* [Passageiro]((Léxico)-Passageiro) insere o local de partida e destino
+* [Passageiro]((Léxico)-Passageiro) insere o [local de partida]((léxico)-local-de-partida) e [destino]((léxico)-destino-final)
 * [Passageiro]((Léxico)-Passageiro) visualiza a descrição do serviço Uber Select
 * [Passageiro]((Léxico)-Passageiro) visualiza o preço cobrado pelo serviço
-* [Passageiro]((Léxico)-Passageiro) visualiza o tempo estimado da viagem
-* [Passageiro]((Léxico)-Passageiro) solicita viagem com Uber Select
+* [Passageiro]((Léxico)-Passageiro) visualiza o tempo estimado da [viagem](viagem)
+* [Passageiro]((Léxico)-Passageiro) [solicita viagem]((léxico)-chamar-um-uber) com Uber Select
 
 ### Pós-Condições:
-* Motoristas próximos são notificados
+* [Motoristas]((Léxico)-Motorista) próximos são notificados
 
 ### Restrições:
 * [Carro]((Léxico)-carro) superior ao ano de 2012
-* Deve haver [motoristas]((Léxico)-Motorista) próximos para que o passageiro consiga fazer a solicitação
+* Deve haver [motoristas]((Léxico)-Motorista) próximos para que o [passageiro]((Léxico)-Passageiro) consiga fazer a [solicitação]((léxico)-chamar-um-uber)
 
 ### Exceções:
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber
-* Falha na recepção de informações por parte do [Motorista]((Léxico)-Motorista)
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
+* Falha na recepção de informações por parte do [motorista]((Léxico)-Motorista)
