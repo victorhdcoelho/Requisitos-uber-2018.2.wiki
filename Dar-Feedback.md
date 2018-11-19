@@ -56,7 +56,7 @@
 
 ### Restrições:
 * Sem restrição de local
-* [A viagem deve ter sido finalizada]viagem-finalizada)
+* [A viagem deve ter sido finalizada](viagem-finalizada)
 * Deve haver conexão com internet
 
 ### Exceções:
