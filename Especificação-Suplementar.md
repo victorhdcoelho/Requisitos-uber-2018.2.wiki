@@ -20,7 +20,7 @@
 
     1.2. [Escopo](#12-Escopo)
 
-    1.3. [Definições, Acrônimos e Abreviações](#13-Definições,-Acrônimos-e-Abreviações)
+    1.3. [Definições, Acrônimos e Abreviações](#13-Definições-Acrônimos-e-Abreviações)
 
 2. [Usabilidade](#2-Usabilidade)
 
@@ -92,7 +92,7 @@ confiabilidade, desempenho e suportabilidade. Além disso, apresenta as interfac
 do sistema, restrições de design, requisitos de licenciamento, observações legais e
 padrões aplicáveis ao Uber.
 
-### 1.3. Definições, Acrônimos e Abreviações
+### 1.3. Definições Acrônimos e Abreviações
 
 Disponíveis em [Léxicos](Léxicos)
 
