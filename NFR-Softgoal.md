@@ -11,6 +11,7 @@
 |18/11/2018|1.8|Adição do Softgoal referente à Plataforma Segura | Rômulo Souza |
 |18/11/2018|1.9|Adição do Softgoal referente à Qualidade do Produto | Rômulo Souza |
 |18/11/2018|2.0|Evolução do Softgoal referente à Suporte | Rômulo Souza |
+|18/11/2018|2.1|Criação da estrutura do documento | Rômulo Souza e Renan Schadt|
 
 ## Sumário
 
@@ -101,10 +102,19 @@ Inicialmente, o grupo se dividiu, para possibilitar uma abordagem de mais requis
 
 ![NFR10b](https://i.imgur.com/AsmNhlF.png)
 
-## 4.11 - Privacidade - v1.0
+### 4.11 - Privacidade - v1.0
 
 ![NFR11](http://i68.tinypic.com/2hmh91j.jpg)
 
 ---
 
 ![NFR11](http://i67.tinypic.com/r0sb9c.jpg)
+
+## 5. Conclusão
+
+A partir dos modelos feitos, pôde-se concluir como os critérios de qualidade são cumpridos no aplicativo da Uber. A partir dessa modelagem, pudemos obter 14 requisitos não funcionais, que não foram elicitados por outras técnicas de modelagem.
+Conforme o esperado de uma empresa com o valor mercadológico da Uber, os requisitos não funcionais elicitados são cumpridos através de uma série de ações e posições adotadas pela empresa.
+
+## 6. Referências
+
+* SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 19. 2º/2018. 36 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
