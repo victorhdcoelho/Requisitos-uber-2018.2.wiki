@@ -18,8 +18,8 @@
 ### Episódios: 
 * [Passageiro]((Léxico)-Passageiro) chega ao seu [destino]((Léxico)-Destino-Final)
 * Viagem finalizada
-* [motorista]((Léxico)-Motorista) abre o aplicativo
-* [motorista]((Léxico)-Motorista) [avalia o passageiro](Avaliação-do-Passageiro)
+* [Motorista]((Léxico)-Motorista) abre o aplicativo
+* [Motorista]((Léxico)-Motorista) [avalia o passageiro](Avaliação-do-Passageiro)
 * Média das avaliações do passageiro é recalculada (pós-condição)
 
 ### Restrições:
@@ -51,8 +51,8 @@
 ### Episódios: 
 * [Passageiro]((Léxico)-Passageiro) chega ao seu [destino]((Léxico)-Destino-Final)
 * Viagem finalizada
-* [motorista]((Léxico)-Motorista) abre o aplicativo
-* [motorista]((Léxico)-Motorista) [avalia o passageiro](Avaliação-do-Passageiro)
+* [Motorista]((Léxico)-Motorista) abre o aplicativo
+* [Motorista]((Léxico)-Motorista) [avalia o passageiro](Avaliação-do-Passageiro)
 
 ### Pós-Condições:
 * Média das avaliações do passageiro é recalculada
