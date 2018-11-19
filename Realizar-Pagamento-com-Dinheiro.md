@@ -1,4 +1,5 @@
-# Cenário 019 - Realizar Pagamento com Dinheiro
+## Cenário 019 - Realizar Pagamento com Dinheiro - V1.0
+
 ### Objetivo: 
 * Pagar a corrida com dinheiro
 ### Contexto: 
@@ -37,6 +38,45 @@
 * Uber Blog - https://www.uber.com/pt-BR/blog/todas-formas-pagamento-uber/
 * Formas de Pagamento na uber - https://www.youtube.com/watch?v=PbYaIOI2doY
 
+## Cenário 019 - Realizar Pagamento com Dinheiro - V1.1
+
+### Objetivo: 
+* Pagar a corrida com dinheiro
+
+### Contexto / Pré-Condições: 
+* [C046 - Realizar Viagem](realizar-viagem)
+
+### Atores: 
+* [Passageiro]((léxico)-passageiro)
+
+### Recursos: 
+* Celular, Aplicativo, Conexão com a Internet, Dinheiro físico
+
+### Episódios:
+* [Passageiro]((léxico)-passageiro) é apresentado à tela de Pagamento
+* [Passageiro]((léxico)-passageiro) seleciona Forma de Pagamento em dinheiro
+* [Passageiro]((léxico)-passageiro) aguarda até à chegada no destino final
+* [Passageiro]((léxico)-passageiro) aguarda retorno do sistema Uber com o valor da corrida
+* [Passageiro]((léxico)-passageiro) [realiza pagamento em dinheiro]((léxico)-pagamento-com-dinheiro-realizado)
+
+### Pós-Condições:
+* Após o passageiro realizar o pagamento, ele aguarda o troco, caso este exista
+
+### Restrições: 
+* O [motorista]((léxico)-motorista) finaliza a viagem
+* O [passageiro]((léxico)-passageiro) deve ter dinheiro físico no momento
+* Método de pagamento selecionado anteriormente deve ter sido em dinheiro
+
+### Exceções: 
+* Celular deixa de funcionar
+* Aplicativo trava
+* Falha na transmissão de informações para a central de processamento Uber
+* Falta de dinheiro do passageiro
+
+### Referêncoas:
+* Aplicativo Uber
+* Uber Blog - https://www.uber.com/pt-BR/blog/todas-formas-pagamento-uber/
+* Formas de Pagamento na uber - https://www.youtube.com/watch?v=PbYaIOI2doY
 
 
 
