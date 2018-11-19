@@ -18,6 +18,10 @@ Recursos Adicionais| Cupom de Desconto| US039| Passageiro| Adicionar cupom para 
 Recursos Adicionais  | Local Salvo | US035 | Passageiro | Salvar local | Selecioná-lo facilmente ao fazer uma nova viagem | ... | 5 | Could | [Cenário 004](Adicionar-Local-Salvo)|
 
 ## Recursos Adicionais
+- [US014 - Receber avisos e notícias da Uber](US014-Receber-avisos-e-notícias-da-Uber)
+- [US15 - Ter um atalho para ativar o serviço de localização do celular](US15-Ter-um-atalho-para-ativar-o-serviço-de-localização-do-celular)
+- [US16 - Ter um menu de acesso rápido as principais funcões do aplicativo](US16-Ter-um-menu-de-acesso-rápido-as-principais-funcões-do-aplicativo)
+- [US17 - Exibir aos passageiros propagandas de outros serviços Uber](US17-Exibir-aos-passageiros-propagandas-de-outros-serviços-Uber)
 - [US18 – Visualizar Perfil / Motorista](#US18–Visualizar-Perfil-/-Motorista)
 - [US19 – Sistema de Conquistas / Motorista](#US19–Sistema-de-Conquistas-/-Motorista)
 - [US23 – Receber Ajuda / Passageiro](#US23–Receber-Ajuda-/-Passageiro)
@@ -30,6 +34,28 @@ Recursos Adicionais  | Local Salvo | US035 | Passageiro | Salvar local | Selecio
 - [US39 - Adicionar código promocional](#US39-Adicionar-código-promocional)
 - [US44 - Visualizar o número de viagens semanais](#US44-Visualizar-o-número-de-viagens-semanais)
 - [US45 - Visualizar os destaques dos melhores motoristas](#US45-Visualizar-os-destaques-dos-melhores-motoristas)
+
+
+## US14 - Receber avisos e notícias da Uber
+- [ ] Os avisos devem ser enviados durante a execução do aplicativo.
+- [ ] Os avisos devem ser enviados através de notificações push fora do aplicativo.
+
+## US15 - Ter um atalho para ativar o serviço de localização do celular
+- [ ] Deve haver um ícone no topo do aplicativo para ativação do serviço.
+- [ ] A opção deve redirecionar o usuário para as configurações do GPS do celular.
+- [ ] Após a confirmação, deve-se retornar ao funcionamento normal do aplicativo.
+
+## US16 - Ter um menu de acesso rápido as principais funcões do aplicativo
+- [ ] O menu deve estar no lado esquerdo da tela do aplicativo
+- [ ] A opção de visualizar o perfil deve estar disponível no topo do menu
+- [ ] A opção "Suas viagens" deve estar disponível
+- [ ] A opção "Ajuda" deve estar disponível
+- [ ] A opção "Pagamento" deve estar disponível
+- [ ] A opção "Configurações" deve estar disponível
+
+## US17 - Exibir aos passageiros propagandas de outros serviços Uber
+- [ ] As propagandas devem ser exibidas no menu lateral do aplicativo
+- [ ] As propagandas devem ser exibidas através de notificações push fora do aplicativo
 
 ## US18 – Visualizar meu perfil / Motorista
 - [ ] Deve ser possível visualizar elogios feitos por passageiros.
