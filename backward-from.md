@@ -54,7 +54,7 @@
 |  **RF037** | **Exibir carros da Uber disponíveis nas redondezas** | [RP018](Versao1-2) | [ST1](StoryTelling)<br/>[OBS1](Observacao) |  |  |  | [US001](Backlog-de-produto) |  |  |
 |  **RF038** | **Exibir a flutuação de preços** | [RP019](Versao1-2) | [OBS1](Observacao)<br/> |  |  |  | [US008](Backlog-de-produto) |  |  |
 |  **RF039** | **Exibir descrição do tipo de carro selecionado** | [RP018](Versao1-2) | [OBS1](Observacao) | [C035](Escolher-o-Tipo-de-Carro) |  | [UC12](SelecaoCarros) | [US055](Backlog-de-produto) |  |  |
-|  **RF040** | **Visualizar a média das avaliações** | [RP020](Versao1-2)<br/>[RP021](Versao1-2) | [ST1](StoryTelling)<br/>[OBS1](Observacao)<br/>[INT3](Introspecção) | [C006](Avaliação-dos-Passageiros)<br/>[C007](Avaliação-dos-Motoristas) | [L008](Avaliação-do-Motorista), [L009](Avaliação-do-Passageiro) |  | [US012](Backlog-de-produto)<br/>[US013](Backlog-de-produto) |  |  |
+|  **RF040** | **Visualizar a média das avaliações** | [RP020](Versao1-2)<br/>[RP021](Versao1-2) | [ST1](StoryTelling)<br/>[OBS1](Observacao)<br/>[INT3](Introspecção) | [C006](Avaliação-dos-Passageiros)<br/>[C007](Avaliação-dos-Motoristas) | [L008](Avaliação-do-Motorista)<br/> [L009](Avaliação-do-Passageiro) |  | [US012](Backlog-de-produto)<br/>[US013](Backlog-de-produto) |  |  |
 |  **RF041** | **Exibir tela de mensagens** |  | [OBS1](Observacao) |  |  |  |  | [NFR02](NFR-Softgoal) |  |
 |  **RF042** | **Compartilhar código promocional** |  | [OBS1](Observacao) |  |  |  |  |  |  |
 |  **RF043** | **Exibir menu lateral** | [RP018](Versao1-2) | [ST1](StoryTelling)<br/>[OBS1](Observacao)<br/>[INT3](Introspecção) | [C032](Abrir-Menu-do-Aplicativo-de-Passageiros) | [L025]((Léxico)-Menu) | [UC11](AbrirMenu) | [US016](Backlog-de-produto) |  |  |
