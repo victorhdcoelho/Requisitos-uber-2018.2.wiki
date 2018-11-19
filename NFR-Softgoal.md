@@ -10,28 +10,41 @@
 |04/11/2018|1.7|Correção do Softgoal referente à Usabilidade | Rômulo Souza |
 |18/11/2018|1.8|Evolução do Softgoal referente a Pagamentos para Plataforma Segura | Rômulo Souza |
 
-***
-## 1.0 - Pagamento
+## Sumário
+
+1. [Indrodução]()
+
+## 1. Introdução
+
+O *framework* NFR é usado para validação de requisitos não funcionais, através do uso de critérios de qualidade e requisitos funcionais.
+
+## 2. Objetivos
+
+## 3. Metodologia
+
+## 4. NFRs
+
+### 4.1.0 - Pagamento
 
 ![NFR1a](https://image.ibb.co/fVpdY0/nrf-pagamentos-1.png)
 
-## 1.1 - Pagamento
+### 4.1.1 - Pagamento
 
 ![NFR1b](https://preview.ibb.co/hkqEYA/NFR-Framework-pagamento-Seguro-v2-1.png)
 
-## 2.0 Plataforma Segura
+### 4.2.0 Plataforma Segura
 
 ![NFR2a](https://i.imgur.com/V1fuTR8.png)
 
-## 2.1 Plataforma Segura
+### 4.2.1 Plataforma Segura
 
 ![NFR2b](https://i.imgur.com/FoA8mHx.png)
 
-## 3.0 - Usabilidade
+## 4.3.0 - Usabilidade
 
 ![NFR3a](https://i.imgur.com/uRJn4Vz.png)
 
-## 3.1 - Usabilidade
+### 4.3.1 - Usabilidade
 
 ![NFR3b](https://i.imgur.com/nuL3Jr9.png)
 
