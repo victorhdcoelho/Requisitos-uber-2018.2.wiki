@@ -1,4 +1,4 @@
-# Cenário 027 - [Motorista]((léxico)-motorista) não aceita [corrida]((léxico)-corrida)
+## Cenário 027 - [Motorista]((léxico)-motorista) não aceita [corrida]((léxico)-corrida) - V1.0
 
 ### Objetivo: 
 * [Motorista]((léxico)-motorista) não aceita a [corrida]((léxico)-corrida) do [passageiro]((léxico)-passageiro) para leva-lo ao destino e segue viagem.
@@ -31,3 +31,35 @@
 * Sequestro.
 * Falta de internete.
 * [carro]((léxico)-carro) quebrar. 
+
+## Cenário 027 - Motorista não aceita corrida - V1.1
+
+### Objetivo: 
+* [Motorista]((léxico)-motorista) não aceita a [corrida]((léxico)-corrida)
+
+### Contexto: 
+* [C010 - Solicitar Viagem](solicitar-viagem)
+* [Motorista]((léxico)-motorista) não está disposto a ir ao local de encontro
+
+### Atores: 
+* [Passageiro]((léxico)-passageiro), [Motorista]((léxico)-motorista)
+
+### Recursos: 
+* Internet, celular, [carro]((léxico)-carro) 
+
+### Episódios: 
+* [Motorista]((léxico)-motorista) é notificado sobre nova corrida
+* [Motorista]((léxico)-motorista) não aceita nova corrida
+
+### Pós-Condições:
+* [Motorista]((léxico)-motorista) está apto a receber novas solicitações de corrida
+
+### Restrições: 
+* Ter conexão com a internet
+* Estar de acordo com as normas do aplicativo
+
+### Exceções: 
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Travamento do aplicativo](aplicativo-não-funciona)
+* Falha na transmissão de informações para a central de processamento Uber
+* Falha na recepção de informações por parte do [Motorista]((Léxico)-Motorista)
