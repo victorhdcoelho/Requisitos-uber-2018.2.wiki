@@ -50,7 +50,7 @@
 * O [Usuário]((Léxico)-motorista) digita sua senha anteriormente cadastrada
 
 ### Pós-Condições:
-* Motorista está apto a realizar viagens
+* [Motorista]((Léxico)-motorista) está apto a realizar [viagens](viagem)
 
 ### Restrições: 
 * [Motorista]((Léxico)-motorista) digitar e-mail ou telefone corretos
