@@ -36,7 +36,7 @@
 * [Passageiro]((Léxico)-Passageiro) e [motorista]((Léxico)-Motorista)
 
 ### Recursos: 
-* [carro]((Léxico)-carro) SUV, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com internet
+* [Carro]((Léxico)-carro) SUV, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com internet
 
 ### Episódios: 
 * [Passageiro]((Léxico)-Passageiro) insere o [local de partida]((léxico)-local-de-partida) e [destino]((léxico)-destino-final)
