@@ -45,7 +45,7 @@
 ## Cenário 020 - Realizar Pagamento com Paypal - V1.1
 
 ### Objetivo: 
-* Pagar a corrida com Paypal
+* Pagar a [corrida](viagem) com Paypal
 
 ### Contexto / Pré-Condições: 
 * [C046 - Realizar Viagem](realizar-viagem)
@@ -54,7 +54,7 @@
 * [Passageiro]((léxico)-passageiro)
 
 ### Recursos: 
-* Celular, Aplicativo, Conexão com a Internet, conta no Paypal
+* [Celular](smartphone), [Aplicativo](aplicativo), Conexão com a Internet, conta no Paypal
 
 ### Episódios:
 * [Passageiro]((léxico)-passageiro) é apresentado à tela de Pagamento
@@ -64,18 +64,18 @@
 * [Passageiro]((léxico)-passageiro) escolherá sua forma de pagamento disponível no Paypal
 
 ### Pós-Condições:
-* [Passageiro]((léxico)-passageiro) aguardará o processamento do pagamento pela Uber
+* [Passageiro]((léxico)-passageiro) aguardará o processamento do pagamento pela [Uber]((léxico)-uber)
 * [Passageiro]((léxico)-passageiro) recebe retorno dos sistema uber com o [pagamento com paypal realizado]((léxico)-pagamento-com-paypal-realizado)
 
 ### Restrições: 
 * O [passageiro]((léxico)-passageiro) deve ter logado no aplicativo
-* O [passageiro]((léxico)-passageiro) deve ter [solicitado uma viagem](Solicitar-Viagem)
+* O [passageiro]((léxico)-passageiro) deve ter [solicitado uma viagem]((léxico)-chamar-um-uber)
 * O [passageiro]((léxico)-passageiro) deve ter conta no Paypal
 
 ### Exceções: 
-* Celular deixa de funcionar
-* Aplicativo trava
-* Falha na transmissão de informações para a central de processamento Uber
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Aplicativo trava](aplicativo-não-funciona)
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
 * Pagamento recusado
 
 ### Referências:
