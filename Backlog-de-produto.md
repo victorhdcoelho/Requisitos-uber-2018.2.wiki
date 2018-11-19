@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 | 16/11/2018 | 1.0 |Adição de informações sobre a metodologia| Luciano dos Santos|
+| 18/11/2018 | 1.1 |Correção de informações do backlog| João Pedro |
 ***
 
 # Sumário
@@ -65,7 +66,7 @@ Recursos Adicionais | Configurações | US025 | Passageiro | Editar minha conta 
 Logout | Configurações | US026 | Passageiro | Realizar o logout | Sair da minha conta do aplicativo | ... | 1 | Must | [UC21](Sair-Aplicativo) |
 Portabilidade| Desenvolvimento | US027 | Desenvolvedor | Portabilizar o app para android e IOS | Fazer Download do app em qualquer plataforma|...| 13 |Must | [ST01](StoryTelling) |
 Viagem| Pré viagem | US028 | Empresa | Validar se as informações dos endereços realmente existem | Possa continuar a corrida para um lugar adequado| ...| 5| Must| [ST01](StoryTelling) |
-Viagem| Pré viagem| US029 | Empresa | Deve ser possível mostrar endereços e pontos de paradas próximos ao local escolhido| Para que o usuário possa ter mais opções de escolher para onde vai| ...| 5 | Should |[ST01](StoryTelling) |
+Viagem| Pré viagem| US029 | Empresa | Mostrar endereços e pontos de paradas próximos ao local escolhido| Para que o usuário possa ter mais opções de escolher para onde vai| ...| 5 | Should |[ST01](StoryTelling) |
 Viagem| Pré viagem| US030 | Passageiro| Solicitar um uber e fazer a viagem| Para que possa chegar ao local desejado| ...| 8 | Must| [ST01](StoryTelling) |
 Viagem| Pré viagem| US031 | Motorista| Cancelar viagem solicitada | Para que possa ficar mais na área que deseja e não pegue viagens inseguras| ...| 13 | Must| [ST01](StoryTelling) |
 Viagem| Pré viagem| US032 | Empresa| Notificar motorista da forma de pagamento escolhida pelo passageiro| Para que ele consiga troco no caso de dinheiro|...|2| Must| [ST01](StoryTelling) |
@@ -73,9 +74,9 @@ Viagem| Pré viagem| US033 | Passageiro| Ver informações do motorista que acei
 Recursos Adicionais| Perfil Familiar| US034| Passageiro| Criar um perfil familiar| Monitorar as viagens da minha família | ...| 8| Must| [ST01](StoryTelling) |
 Recursos Adicionais  | Local Salvo | US035 | Passageiro | Salvar local | Selecioná-lo facilmente ao fazer uma nova viagem | ... | 5 | Could | [Cenário 004](Adicionar-Local-Salvo)
 Viagem| Pré viagem/ Pós viagem| US036| Passageiro| Justificar motivo do cancelamento via app| Para que possa ou não ter o dinheiro devolvido| ...|8|Must| [ST01](StoryTelling) |
-Recursos Adicionais| Plano de Trabalho| US037| Motorista| O motorista tem que ser capaz de colocar seu plano de trabalho no aplicativo e assim o aplicativo fazer os calculos em cima de todas as corridas que ele fez| Para que ele possa ter controle melhor sobre aquilo que tem que fazer na uber para alcançar seus objetivos| ...|13|Should| [ST01](StoryTelling) |
+Recursos Adicionais| Plano de Trabalho| US037| Motorista| Colocar seu plano de trabalho | Para que ele possa ter controle melhor sobre aquilo que tem que fazer na uber para alcançar seus objetivos| ...|13|Should| [ST01](StoryTelling) |
 Recursos Adiconais| Forma de Pagamento| US038| Passageiro| Adicionar mais formas de pagamento| Para que haja mais flexibilidade na hora de pagar as corridas| ...| 13 |Should| [ST01](StoryTelling) |
-Recursos Adicionais| Cupom de Desconto| US039| Passageiro| Adicionar cupom para desconto em corridas| Para que tenha mais atrativos para os clientes que usam uber| ...|5| Could| [ST01](StoryTelling) |
+Recursos Adicionais| Cupom de Desconto| US039| Passageiro| Adicionar código promocional| Para que tenha mais atrativos para os clientes que usam uber| ...|5| Could| [ST01](StoryTelling) |
 | Viagem | Mapa | US040 | Motorista | Visualizar o local do meu Passageiro | Ter a localização ideal para buscá-lo | ... | 3 | Must | [QST01](Questionário) | |
 | Viagem | Mapa | US041 | Motorista | Visualizar o melhor trajeto | Realizar os trajetos de viagem rapidamente  | ... | 5 | Should | [QST01](Questionário) | |
 | Cadastro | Carro | US042 | Motorista | Cadastrar o meu veículo  | Trabalhar | ... | 5 | Must | [Cenário 023](Cadastrar-Carro-de-Motorista) |
