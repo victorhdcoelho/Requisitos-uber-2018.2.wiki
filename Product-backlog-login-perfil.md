@@ -5,13 +5,14 @@ Login/Perfil | Login | US022 | Passageiro | Realizar o login pela rede social | 
 | Login | Perfil | US047 | Motorista | Fazer login a uma conta da UBER como Motorista | Logar com a conta para começar a trabalhar como Motorista UBER | ... | 8 | Must |  [UC10](FazerLogin-Motorista)/[Cenário 022](fazer-login-motorista)  |
 
 ## Login/Perfil
-- [US21 – Login por telefone / Passageiro](#US21–Login-por-telefone-/-Passageiro)
+- [US21 – Realizar login pelo número de telefone / Passageiro](#US21–Realizar-login-pelo-número-de-telefone-/-Passageiro)
 - [US22 – Login por rede social / Passageiro](#US22–Login-por-rede-social-/-Passageiro)
-- [US47 -  Realizar pagamento com dinheiro](#US47-Realizar-pagamento-com-dinheiro)
+- [US47 - Fazer login a uma conta da UBER como Motorista](#US47-Fazer-login-a-uma-conta-da-UBER-como-Motorista)
 
-## US21 – Login por telefone / Passageiro
-
+## US21 – Realizar login pelo número de telefone / Passageiro
 - [ ] O sistema deve validar o número e a senha inseridos pelo usuário.
+- [ ] O sistema deve enviar um SMS com o código de verificação a ser inserido no momento do cadastro.
+- [ ] Deve haver a opção de receber o código de verificação através de ligação telefônica (sem custos).
 - [ ] O sistema deve mandar uma mensagem de erro caso o número ou a senha estejam incorretos.
 
 ## US22 – Login por rede social / Passageiro
@@ -19,8 +20,7 @@ Login/Perfil | Login | US022 | Passageiro | Realizar o login pela rede social | 
 - [ ] O sistema deve validar o login na rede social e a senha inseridos pelo usuário.
 - [ ] O sistema deve mandar uma mensagem de erro caso o login da rede social ou a senha estejam incorretos.
 
-## US47 -  Realizar pagamento com dinheiro
-- [ ]  O usuário deve solicitar viagem.
-- [ ]  Deve ser exibida tela com a seleção dos tipos de carros e formas de pagamento.
-- [ ]  Usuário deve selecionar a forma de pagamento como dinheiro, se não deve clicar em adicionar forma de pagamento e selecionar dinheiro.
-- [ ]  Usuário deve clicar em confirmar uber.
+## US47 - Fazer login a uma conta da UBER como Motorista
+### Para login, deve-se fazer o login pelo celular ou computador
+- [ ] Preencher corretamente o campo de e-mail ou telefone
+- [ ] Preencher corretamente o campo de senha
