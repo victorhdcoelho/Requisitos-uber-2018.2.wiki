@@ -55,7 +55,7 @@
 * [Cenário 035 - Escolher o Tipo de Carro](escolher-o-tipo-de-carro)
 * [Cenário 036 - Opiniões sobre o Motorista](opiniões-sobre-o-motorista)
 * [Cenário 037 - Relatar um acidente](relatar-um-acidente)
-* [Cenário 038 - Escolher forma de pagamento](Escolher-forma-de-pagamento)
+* [Cenário 038 - Escolher forma de pagamento (Cenário Repetido e Não Evoluído)](Escolher-forma-de-pagamento)
 * [Cenário 039 - Realizar pagamento com cartão crédito/débito](Realizar-pagamento-com-crédito-débito)
 * [Cenário 040 - Realizar pagamento com uber pré-pago](Realizar-pagamento-com-uber-pré-pago)
 * [Cenário 041 - Fazer elogio ao motorista](Fazer-elogio)
