@@ -1,4 +1,4 @@
-# Cenário 009 - Gorjeta do Motorista pelo aplicativo
+## Cenário 009 - Gorjeta do Motorista pelo aplicativo - V1.0
 
 ### Objetivo:
 * Conceder gorjeta ao [motorista]((Léxico)-Motorista)
@@ -24,6 +24,42 @@
 * Uber repassa a gorjeta, em sua totalidade, para o [motorista]((Léxico)-Motorista) (pós-condição)
 
 ### Restrições:
+* A viagem deve ter sido finalizada
+* Deve haver conexão com internet
+
+### Exceções:
+* Acidente de trânsito
+* Assalto/furto
+* Problemas com o smartphone
+* Aplicativo deixa de funcionar
+
+## Cenário 009 - Gorjeta do Motorista pelo aplicativo - V1.1
+
+### Objetivo:
+* Conceder gorjeta ao [motorista]((Léxico)-Motorista)
+
+### Contexto / Pré-Condições: 
+* [C046 - Realizar Viagem](realizar-viagem)
+* [Passageiro]((Léxico)-Passageiro) deseja dar gorjeta ao [motorista]((Léxico)-Motorista)
+
+### Atores: 
+* [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
+
+### Recursos: 
+* Smartphone, aplicativo da Uber
+
+### Episódios: 
+* [Passageiro]((Léxico)-Passageiro) chega ao seu [destino]((Léxico)-Destino-Final)
+* [Motorista]((Léxico)-Motorista) finaliza a viagem
+* [Passageiro]((Léxico)-Passageiro) está apto para dar gorjeta e [avaliar o motorista](Avaliação-do-Motorista)
+* [Passageiro]((Léxico)-Passageiro) abre o aplicativo
+* [Passageiro]((Léxico)-Passageiro) opta por dar gorjeta
+
+### Pós-Condições:
+* Uber repassa a gorjeta, em sua totalidade, para o [motorista]((Léxico)-Motorista)
+
+### Restrições:
+* Sem restrição de local
 * A viagem deve ter sido finalizada
 * Deve haver conexão com internet
 
