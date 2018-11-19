@@ -43,7 +43,7 @@
 ## 4. Argumentação
 
 ### [Versão 1.0](Argumentação---Versão-2.0)
-(argumentacao-versao1.0)
+[1](argumentacao-versao1.0)
 ### [Versão 2.0](Argumentação---Versão-2.0)
 
 ## 5. Conclusão
