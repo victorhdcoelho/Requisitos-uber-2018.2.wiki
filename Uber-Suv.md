@@ -39,11 +39,11 @@
 * [carro]((Léxico)-carro) SUV, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com internet
 
 ### Episódios: 
-* [Passageiro]((Léxico)-Passageiro) insere o local de partida e destino
+* [Passageiro]((Léxico)-Passageiro) insere o [local de partida]((léxico)-local-de-partida) e [destino]((léxico)-destino-final)
 * [Passageiro]((Léxico)-Passageiro) visualiza a descrição do serviço Uber SUV
 * [Passageiro]((Léxico)-Passageiro) visualiza o preço cobrado pelo serviço
-* [Passageiro]((Léxico)-Passageiro) visualiza o tempo estimado da viagem
-* [Passageiro]((Léxico)-Passageiro) solicita viagem com Uber SUV
+* [Passageiro]((Léxico)-Passageiro) visualiza o tempo estimado da [viagem](viagem)
+* [Passageiro]((Léxico)-Passageiro) [solicita viagem]((léxico)-chamar-um-uber) com Uber SUV
 
 ### Pós-Condições:
 * [Motoristas]((Léxico)-Motorista) próximos são notificados
@@ -51,10 +51,10 @@
 ### Restrições:
 * [Carro]((Léxico)-carro) deve possuir 6 lugares
 * [Carro]((Léxico)-carro) deve possuir porta-malas com alto volume
-* Deve haver [motoristas]((Léxico)-Motorista) próximos para que o passageiro consiga fazer a viagem
+* Deve haver [motoristas]((Léxico)-Motorista) próximos para que o [passageiro]((Léxico)-Passageiro) consiga fazer a [viagem](viagem)
 
 ### Exceções:
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber
-* Falha na recepção de informações por parte do [Motorista]((Léxico)-Motorista)
+* Falha na transmissão de informações para a central de processamento [Uber][Uber]((léxico)-uber)
+* Falha na recepção de informações por parte do [motorista]((Léxico)-Motorista)
