@@ -4,6 +4,7 @@
 |16/11/2018|2.0|Adição do questionário 2|João Vítor|
 |18/11/2018|3.0|Adição dos resultados do questionário 1|João Lucas|
 |18/11/2018|4.0|Adição de introdução, metodologia, conclusão e objetivos|João Lucas|
+|19/11/2018|5.0|Complementação com informações do Questionário 2|João Vítor|
 
 ### Sumário 
 
@@ -28,7 +29,7 @@ O questionário se usa quando há necessidade de levantamento estático de infor
 
 ## 3. Metodologia
 
-Os alunos João Lucas e João Vítor realizam questionários com perguntas distintas. O questionário 1 realizado por João Lucas foi criado no sábado 08 de setembro e publicado no grupo oficial da FGA do Facebook em um tempo de 24 horas obtendo no total 81 respostas com perguntas referentes ao uso do Uber e de formas de pagamento.
+Os alunos João Lucas e João Vítor realizam questionários com perguntas distintas. O questionário 1 realizado por João Lucas foi criado no sábado 08 de setembro e publicado no grupo oficial da FGA do Facebook em um tempo de 24 horas obtendo no total 81 respostas com perguntas referentes ao uso do Uber e de formas de pagamento. O questionário 2 foi criado por João Vítor no dia 15 de setembro e enviado para amigos e familiares do mesmo, obtendo 16 repostas. 
 
 ## 4. Questionários
 
