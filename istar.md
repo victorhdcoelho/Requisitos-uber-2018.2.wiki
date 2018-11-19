@@ -78,3 +78,4 @@ Trata-se de uma proposta de requisitos que se orienta pela especificação de me
 SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 21, 55 Slides. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 http://www.cs.toronto.edu/km/istar/
 
+### [Versões antigas](old_istar)
