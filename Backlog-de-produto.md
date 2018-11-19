@@ -92,7 +92,7 @@ Pagamento | Forma de Pagamento | US051 | Passageiro | Realizar pagamento com Ube
 Conta | Excluir | US052 | Passageiro | Excluir conta | Me desvincular do aplicativo | ... | 13 | Must | |
 Viagem | Pré-viagem | US053 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... | 13 | Must | [UC12](SelecaoCarros) / [Cenário 035](escolher-o-tipo-de-carro)
 Cadastro | Perfil | US054 | Passageiro | Me cadastrar com meu número de celular | Realizar o cadastro no uber através do meu número | ... | 6 | Should | 
-Ajuda | Viagem | US055| Passageiro | Relatar um acidente | Relatar a ocorrência de um acidente que envolveu um uber | ... | 8 | Must |  |
+Ajuda | Viagem | US055| Passageiro | Relatar um acidente | Relatar a ocorrência de um acidente que envolveu um uber | ... | 8 | Must | [Cenário 037](relatar-um-acidente) |
 Ajuda| Viagem | US056 | Passageiro | Solicitar revisão de valores ou taxas | Solicitar a revisão dos valores ou taxas cobrados durante uma corrida| ... | 5 | Could| |
 Viagem | Pré-viagem | US057 | Passageiro | Agendar viagem | Me programar | ... | 5 | Could | [UC02](Caso_de_uso_passageiro_agenda_viagem) | 
 
