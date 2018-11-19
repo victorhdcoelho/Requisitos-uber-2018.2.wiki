@@ -8,6 +8,7 @@
 |17/11/2018|2.0|Adição do item Referências|João Vítor| 
 |18/11/2018|2.1|Pequenas Correções|João Lucas|
 |19/11/2018|2.2|Mudança de versionamento|João Vítor|
+|19/11/2018|3.0|Adição de novas argumentações|João Vítor, Rômulo e Renan|
 
 # Sumário
 1. [Introdução](#1-Introdução)
