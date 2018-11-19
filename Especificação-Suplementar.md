@@ -24,7 +24,7 @@
 
 2. [Usabilidade](#2-Usabilidade)
 
-    2.1. [RU01](#2-1-RU01)
+    2.1. [RU01](#2.1-RU01)
 
     2.2. [RU02](#2.2-RU02)
 
