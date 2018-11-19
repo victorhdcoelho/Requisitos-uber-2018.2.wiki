@@ -36,35 +36,35 @@
 ## Cenário 043 - Realizar Viagem - V1.1 
 
 ### Objetivo: 
-* Realizar uma viagem no [aplicativo da Uber](aplicativo).
+* Realizar uma [viagem](viagem) no [aplicativo da Uber](aplicativo)
 
 ### Contexto / Pré-Condições: 
 * [C010 - Solicitar Viagem](solicitar-viagem)
-* [Passageiro]((léxico)-Passageiro) está com o aplicativo aberto
+* [Passageiro]((léxico)-Passageiro) está com o [aplicativo](aplicativo) aberto
 
 ### Atores: 
 * [Passageiro]((léxico)-passageiro)
 
 ### Recursos: 
-* Celular,  [Aplicativo](aplicativo), Conexão com a Internet, Localização
+* [Celular](smartphone),  [Aplicativo](aplicativo), Conexão com a Internet, Localização
 
 ### Episódios: 
-* [Passageiro]((léxico)-Passageiro) acompanha localização do motorista até chegar ao local de partida
-* [Passageiro]((léxico)-Passageiro) é notificado da chegada do motorista
-* [Passageiro]((léxico)-Passageiro) entra no carro
-* [Passageiro]((léxico)-Passageiro) é entregue em seu destino escolhido
+* [Passageiro]((léxico)-Passageiro) acompanha localização do [motorista]((léxico)-Motorista) até chegar ao [local de partida]((léxico)-local-de-partida)
+* [Passageiro]((léxico)-Passageiro) é notificado da chegada do [motorista]((léxico)-Motorista)
+* [Passageiro]((léxico)-Passageiro) entra no [carro]((Léxico)-carro)
+* [Passageiro]((léxico)-Passageiro) é entregue em seu [destino]((léxico)-destino-final) escolhido
 
 ### Pós-Condições:
-* [Passageiro]((léxico)-Passageiro) paga a viagem com o método de pagamento selecionado anteriormente
+* [Passageiro]((léxico)-Passageiro) paga a [viagem](viagem) com o método de pagamento selecionado anteriormente
 * [Motorista]((léxico)-Motorista) está apto a buscar novos [passageiros]((léxico)-Passageiro)
-* [Passageiro]((léxico)-Passageiro) pode solicitar novas viagens
+* [Passageiro]((léxico)-Passageiro) pode [solicitar novas viagens]((léxico)-chamar-um-uber)
 
 ### Restrições: 
-* [Passageiro]((léxico)-Passageiro) pode acompanhar o trajeto com a viagem em andamento 
+* [Passageiro]((léxico)-Passageiro) pode acompanhar o trajeto com a [viagem em andamento](viagem-em-andamento)
 
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber
-* [Passageiro]((léxico)-passageiro) não está no local de partida
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
+* [Passageiro]((léxico)-passageiro) não está no [local de partida]((léxico)-local-de-partida)
 * [Motorista]((léxico)-Motorista) não busca [passageiro]((léxico)-passageiro)
