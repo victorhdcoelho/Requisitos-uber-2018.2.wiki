@@ -81,6 +81,27 @@
 - [ ] A avaliação média deve ser escrita no formato (9,99)
 - [ ] A avaliação média deve estar no intervalo de 0,00 a 5,00.
 
+## US014 - Receber avisos e notícias da Uber
+- [ ] Os avisos devem ser enviados durante a execução do aplicativo.
+- [ ] Os avisos devem ser enviados através de notificações push fora do aplicativo.
+
+## US015 - Ter um atalho para ativar o serviço de localização do celular
+- [ ] Deve haver um ícone no topo do aplicativo para ativação do serviço.
+- [ ] A opção deve redirecionar o usuário para as configurações do GPS do celular.
+- [ ] Após a confirmação, deve-se retornar ao funcionamento normal do aplicativo.
+
+## US016 - Ter um menu de acesso rápido as principais funcões do aplicativo
+- [ ] O menu deve estar no lado esquerdo da tela do aplicativo
+- [ ] A opção de visualizar o perfil deve estar disponível no topo do menu
+- [ ] A opção "Suas viagens" deve estar disponível
+- [ ] A opção "Ajuda" deve estar disponível
+- [ ] A opção "Pagamento" deve estar disponível
+- [ ] A opção "Configurações" deve estar disponível
+
+## US017 - Exibir aos passageiros propagandas de outros serviços Uber
+- [ ] As propagandas devem ser exibidas no menu lateral do aplicativo
+- [ ] As propagandas devem ser exibidas através de notificações push fora do aplicativo
+
 ## US018 – Visualizar meu perfil / Motorista
 - [ ] Deve ser possível visualizar elogios feitos por passageiros.
 - [ ] Devem ser mostrados os comentários feitos pelos passageiros.
@@ -115,7 +136,11 @@
 - [ ] Deve mostrar a opção de visualizar o histórico de mensagens do suporte.
 
 ## US024 – Alterar configurações de privacidade / Passageiro
-Não tem critério de aceitação.
+- [ ] A opção deve estar disponivel em "Configurações".
+- [ ] Deve ser possível editar as preferências de acesso aos dados de localização.
+- [ ] Deve ser possível editar as preferências de acesso aos contatos.
+- [ ] Deve ser possível editar as mensagens a serem recebidas da Uber.
+- [ ] Deve ser possível definir as configurações da sincronização do calendário do celular.
 
 ## US025 – Editar minha conta
 - [ ] O usuário pode mudar seu nome.
@@ -170,7 +195,7 @@ Não tem critério de aceitação.
 - [ ] As informações devem ser apresentadas na tela respeitando o limite da tela do celular (sem opção de scroll). 
 - [ ] Todas as informações devem estar em uma forma confortavél com a leitura, com pouco contraste com o restante das cores da tela.
 
-## US034 -Criar um perfil familiar
+## US034 - Criar um perfil familiar
 - [ ] O usuário deve poder escolher uma forma de pagamento padrão.
 - [ ] Deve ser mostrada a lista de contatos do usuário. 
 - [ ] O usuário deve poder convidar seus familiares que possuem uma conta no aplicativo.
@@ -205,10 +230,12 @@ Não tem critério de aceitação.
 ## US040 - Visualizar o local do meu passageiro 
 - [ ] A localização do passageiro deve ser mostrada no mapa no momento em que a viagem for oferecida ao motorista.
 - [ ] Deve ser mostrado no mapa o trajeto até o passageiro.
-- [ ] 
+- [ ] Deve ser exibido o endereço referente à localização do passageiro.
 
 ## US041 - Visualizar o melhor trajeto
-- [ ] Via GPS, deve-se recomendar o melhor trajeto da viagem, como menor tempo de viagem, menos trânsito e etc.
+- [ ] O trajeto deve ser exibido no mapa.
+- [ ] Deve ser exibido o tempo estimado para finalização da viagem
+- [ ] O trajeto deve conter as paradas escolhidas, caso haja alguma. 
 
 ## US042 - Cadastrar Veículo
 - [ ] Cadastrar o veículo do Motorista preenchendo os critérios: Fabricante, Modelo, Ano, Placa, Cor
@@ -246,42 +273,57 @@ Não tem critério de aceitação.
 - [ ] Preencher corretamente o campo de e-mail ou telefone
 - [ ] Preencher corretamente o campo de senha
 
-## US049 -  Realizar pagamento com dinheiro
+## US048 - Realizar pagamento com dinheiro
 - [ ]  O usuário deve solicitar viagem.
 - [ ]  Deve ser exibida tela com a seleção dos tipos de carros e formas de pagamento.
 - [ ]  Usuário deve selecionar a forma de pagamento como dinheiro, se não deve clicar em adicionar forma de pagamento e selecionar dinheiro.
 - [ ]  Usuário deve clicar em confirmar uber.
 
-## US050 -  Realizar pagamento com crédito/débito
+## US049 - Realizar pagamento com crédito/débito
 - [ ] O usuário deve solicitar viagem.
 - [ ] Deve ser exibida tela com a seleção dos tipos de carros e formas de pagamento.
 - [ ] Usuário deve selecionar a forma de pagamento como crédito/débito caso já tenha adicionado essa forma de pagamento, se não deve clicar em adicionar forma de pagamento crédito/débito.
 - [ ] Usuário deve clicar em confirmar uber.
 
-## US051 -  Realizar pagamento com PayPal
+## US050 - Realizar pagamento com PayPal
 - [ ] O usuário deve solicitar viagem.
 - [ ] Deve ser exibida tela com a seleção dos tipos de carros e formas de pagamento.
 - [ ] Usuário deve selecionar a forma de pagamento como crédito/débito caso já tenha adicionado essa forma de pagamento, se não deve clicar em adicionar forma de pagamento PayPal.
 - [ ] Usuário deve clicar em confirmar uber.
 
-## US052 -  Realizar pagamento com uber pré- pago
+## US051 - Realizar pagamento com uber pré- pago
 - [ ] O usuário deve solicitar viagem.
 - [ ] Deve ser exibida tela com a seleção dos tipos de carros e formas de pagamento.
 - [ ] Usuário deve selecionar a forma de pagamento como uber pré- pago caso já tenha adicionado essa forma de pagamento, se não deve clicar em adicionar forma de pagamento uber pré- pago.
 - [ ] Usuário deve clicar em confirmar uber.
 
+## US052 - Excluir conta
+- [ ] A opção deve estar disponível em "Configurações".
+- [ ] Deve ser exibido um campo para o usuário confirmar sua senha para excluir sua conta.
+- [ ] Deve ser exibido uma mensagem para o usuário confirmar a ação.
+
+## US053 - Escolher tipo de carro
+- [ ] As opções de carro devem ser exibidas após o usuário escolher a origem e o destino da viagem.
+- [ ] Devem ser exibidas as opções de carro disponíveis na sua região.
+- [ ] Cada tipo de carro deve possuir um ícone o caracterizando.
+- [ ] Deve ser exibido o preço de cada tipo de carro abaixo do ícone.
+
 ## US054 - Me cadastrar com meu número de celular
-- [ ] O usuário deve inserir um número de celular
-- [ ] Deve ser enviada uma mensagem de confirmação ao número de celular informado
-- [ ] Usuário deve inserir email válido
-- [ ] Usuário deve inserir nome
+- [ ] O usuário deve inserir um número de celular.
+- [ ] Deve ser enviada uma mensagem de confirmação ao número de celular informado.
+- [ ] Usuário deve inserir email válido.
+- [ ] Usuário deve inserir um nome.
+- [ ] Usuário deve inserir um sobrenome.
 
 ## US055 - Relatar um acidente
-- [ ] O usuário deve poder inserir detalhes sobre data, local, envolvidos e detalhes adicionais
-- [ ] Deve ser exibido um campo para o usuário inserir uma foto do acidente
+- [ ] O usuário deve poder inserir detalhes sobre data, local, envolvidos e detalhes adicionais.
+- [ ] Deve ser exibido um campo para o usuário inserir uma foto do acidente.
 
 ## US056 - Solicitar revisão de valores ou taxas
-- [ ] Deve ser exibida a opção para o usuário solicitar revisão do valor da viagem
-- [ ] O usuário deve receber uma mensagem informando se houve revisão após o pedido
+- [ ] Deve ser exibida a opção para o usuário solicitar revisão do valor da viagem.
+- [ ] O usuário deve receber uma mensagem informando se houve revisão após o pedido.
 
-
+## US057 - Agendar viagem
+- [ ] Devem ser exibidos os tipos de carro para seleção do usuário.
+- [ ] Deve ser possível escolher o horário de início da viagem (para chegada do motorista).
+- [ ] Deve ser possível escolher a origem e o destino da viagem.
