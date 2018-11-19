@@ -29,35 +29,35 @@
 ## Cenário 011 - Solicitar Uber Black - V1.1
 
 ### Objetivo: 
-* Efetuar a [viagem](Viagem) com um transporte de luxo e com maior conforto
+* Efetuar a [viagem](Viagem) com maior conforto
 
 ### Contexto / Pré-Condições: 
 * [Passageiro]((Léxico)-Passageiro) opta por [veiculo](Carro) com conforto interno
-* [Passageiro]((Léxico)-Passageiro) deve estar com o aplicativo aberto na tela inicial
-* C031 - Fazer Login
+* [Passageiro]((Léxico)-Passageiro) deve estar com o [aplicativo](aplicativo) aberto na tela inicial
+* [C031 - Fazer Login](fazer-login-no-aplicativo-de-passageiros)
 
 ### Atores: 
 * [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
 
 ### Recursos: 
-* [carro]((Léxico)-carro) de luxo, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet.
+* [Carro]((Léxico)-carro) de luxo, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet
 
 ### Episódios: 
-* [Passageiro]((Léxico)-Passageiro) insere o local de partida e destino
+* [Passageiro]((Léxico)-Passageiro) insere o [local de partida]((léxico)-local-de-partida) e destino((léxico)-destino-final)
 * [Passageiro]((Léxico)-Passageiro) visualiza a descrição do serviço Uber Black
 * [Passageiro]((Léxico)-Passageiro) visualiza o preço cobrado pelo serviço
-* [Passageiro]((Léxico)-Passageiro) visualiza o tempo estimado da viagem
-* [Passageiro]((Léxico)-Passageiro) solicita viagem com Uber Black
+* [Passageiro]((Léxico)-Passageiro) visualiza o tempo estimado da [viagem](viagem)
+* [Passageiro]((Léxico)-Passageiro) [solicita viagem]((léxico)-chamar-um-uber) com Uber Black
 
 ### Pós-Condições:
-* Motoristas do serviço Uber Black ao redor são notificados
+* [Motoristas]((léxicos)-motorista) do serviço Uber Black ao redor são notificados
 
 ### Restrições:
-* [carro]((Léxico)-carro) com máximo três anos de fabricação
-* [carro]((Léxico)-carro) ter bancos de couro
-* [carro]((Léxico)-carro) possuir ar condicionado e ter cor preta
+* [Carro]((Léxico)-carro) com máximo três anos de fabricação
+* [Carro]((Léxico)-carro) ter bancos de couro
+* [Carro]((Léxico)-carro) possuir ar condicionado e ter cor preta
 
 ### Exceções:
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber
+* Falha na transmissão de informações para a central de processamento Uber((léxico)-uber)
