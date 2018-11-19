@@ -1,4 +1,5 @@
-# Cenário 020 - Realizar Pagamento com Paypal
+## Cenário 020 - Realizar Pagamento com Paypal - V1.0
+
 ### Objetivo: 
 * Pagar a corrida com Paypal
 ### Contexto: 
@@ -41,5 +42,45 @@
 * Formas de Pagamento na Uber - https://www.youtube.com/watch?v=PbYaIOI2doY
 * Forma de pagamento UBER/ PAYPAL - https://www.youtube.com/watch?v=YHar55QnxV8
 
+## Cenário 020 - Realizar Pagamento com Paypal - V1.1
 
+### Objetivo: 
+* Pagar a corrida com Paypal
 
+### Contexto / Pré-Condições: 
+* [C046 - Realizar Viagem](realizar-viagem)
+
+### Atores: 
+* [Passageiro]((léxico)-passageiro)
+
+### Recursos: 
+* Celular, Aplicativo, Conexão com a Internet, conta no Paypal
+
+### Episódios:
+* [Passageiro]((léxico)-passageiro) é apresentado à tela de Pagamento
+* [Passageiro]((léxico)-passageiro) seleciona forma de pagamento com Paypal
+* [Passageiro]((léxico)-passageiro) será direcionado para o site do Paypal
+* [Passageiro]((léxico)-passageiro) realizará login no site do Paypal
+* [Passageiro]((léxico)-passageiro) escolherá sua forma de pagamento disponível no Paypal
+
+### Pós-Condições:
+* [Passageiro]((léxico)-passageiro) aguardará o processamento do pagamento pela Uber
+* [Passageiro]((léxico)-passageiro) recebe retorno dos sistema uber com o [pagamento com paypal realizado]((léxico)-pagamento-com-paypal-realizado)
+
+### Restrições: 
+* O [passageiro]((léxico)-passageiro) deve ter logado no aplicativo
+* O [passageiro]((léxico)-passageiro) deve ter [solicitado uma viagem](Solicitar-Viagem)
+* O [passageiro]((léxico)-passageiro) deve ter conta no Paypal
+
+### Exceções: 
+* Celular deixa de funcionar
+* Aplicativo trava
+* Falha na transmissão de informações para a central de processamento Uber
+* Pagamento recusado
+
+### Referências:
+* Uber Blog - https://www.uber.com/pt-BR/blog/baixada-santista/pague-seu-uber-com-paypal/
+* Uber Blog - https://www.uber.com/pt-BR/blog/todas-formas-pagamento-uber/
+* Aplicativo Uber
+* Formas de Pagamento na Uber - https://www.youtube.com/watch?v=PbYaIOI2doY
+* Forma de pagamento UBER/ PAYPAL - https://www.youtube.com/watch?v=YHar55QnxV8
