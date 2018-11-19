@@ -29,20 +29,21 @@ Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... 
 - [US04 - Visualizar meu histórico de destinos](#US04-Visualizar-meu-histórico-de-destinos)
 - [US05 - Ser informado sobre o valor da corrida](#US05-Ser-informado-sobre-o-valor-da-corrida)
 - [US06 - Ser informado sobre o tempo estimado da corrida](#US06-Ser-informado-sobre-o-tempo-estimado-da-corrida)
-- [US07 - Ser informado sobre meu método de pagamento padrão](US07-Ser-informado-sobre-meu-método-de-pagamento-padrão)
-- [US08 - Receber avisos de valores de corrida diferentes do normal](US08-Receber-avisos-de-valores-de-corrida-diferentes-do-normal)
-- [US09 - Visualizar meu histórico de viagens](US09-Visualizar-meu-histórico-de-viagens)
-- [US20 -  Identificação por foto / Motorista](US20-Identificação-por-foto-/-Motorista)
-- [US28 - Validar se as informações dos endereços realmente existem](US28-Validar-se-as-informações-dos-endereços-realmente-existem)
-- [US29 - Deve ser possível mostrar endereços e pontos de paradas próximos ao local escolhido](US29-Deve-ser-possível-mostrar-endereços-e-pontos-de-paradas-próximos-ao-local-escolhido)
-- [US30 - Solicitar um uber e fazer a viagem](US30-Solicitar-um-uber-e-fazer-a-viagem)
-- [US31 - Cancelar viagem solicitada](US31-Cancelar-viagem-solicitada)
+- [US07 - Ser informado sobre meu método de pagamento padrão](#US07-Ser-informado-sobre-meu-método-de-pagamento-padrão)
+- [US08 - Receber avisos de valores de corrida diferentes do normal](#US08-Receber-avisos-de-valores-de-corrida-diferentes-do-normal)
+- [US09 - Visualizar meu histórico de viagens](#US09-Visualizar-meu-histórico-de-viagens)
+- [US20 -  Identificação por foto / Motorista](#US20-Identificação-por-foto-/-Motorista)
+- [US28 - Validar se as informações dos endereços realmente existem](#US28-Validar-se-as-informações-dos-endereços-realmente-existem)
+- [US29 - Deve ser possível mostrar endereços e pontos de paradas próximos ao local escolhido](#US29-Deve-ser-possível-mostrar-endereços-e-pontos-de-paradas-próximos-ao-local-escolhido)
+- [US30 - Solicitar um uber e fazer a viagem](#US30-Solicitar-um-uber-e-fazer-a-viagem)
+- [US31 - Cancelar viagem solicitada](#US31-Cancelar-viagem-solicitada)
 - [US32 - Notificar motorista da forma de pagamento escolhida pelo passageiro](US32-Notificar-motorista-da-forma-de-pagamento-escolhida-pelo-passageiro)
 - [US33 - Ver informações do motorista que aceitou a viagem](US33-Ver-informações-do-motorista-que-aceitou-a-viagem)
-- [US40 - Cadastrar Veículo](US40-Cadastrar-Veículo)
-- [US41 - Cadastrar mais veículos](US41-Cadastrar-mais-veículos)
-- [US55 - Relatar um acidente](US55-Relatar-um-acidente)
-- [US56 - Solicitar revisão de valores ou taxas](US56-Solicitar-revisão-de-valores-ou-taxas)
+- [US36 - Justificar o motivo do cancelamento](#US36-Justificar-o-motivo-do-cancelamento)
+- [US40 - Visualizar o local do meu passageiro ](#US40-Visualizar-o-local-do-meu-passageiro)
+- [US41 - Visualizar o melhor trajeto](#US41-Visualizar-o-melhor-trajeto)
+- [US55 - Relatar um acidente](#US55-Relatar-um-acidente)
+- [US56 - Solicitar revisão de valores ou taxas](#US56-Solicitar-revisão-de-valores-ou-taxas)
 
 ## US01 - Visualizar mapa da minha redondeza
 - [ ] O mapa deve utilizar a API do serviço de mapa do Google
@@ -53,14 +54,19 @@ Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... 
 - [ ] Para que o mapa seja visualizado o sistema de localização do celular do usuário deve estar ligado
 - [ ] Movimento de pinça faz o mapa ampliar e o movimento contrário faz o mapa diminuir
 
-## US02 - Re-centralizar meu mapa
-- [ ] O botão para re-centralizar o mapa deve se localizar na lateral direita na parte inferior da tela
-- [ ] Animação de re-centralizar
+## US002 - Re-centralizar meu mapa
+- [ ] O botão para re-centralizar o mapa deve se localizar na lateral direita na parte inferior da tela.
+- [ ] Deve executar uma animação ao clicar no botão de re-centralizar.
+- [ ] A opção deve estar disponível a partir do momento que o usuário amplia ou reduz o mapa.
 
-## US03 - Inserir o meu local de destino
-- [ ] O campo para escrever o local de destino deve se localizar na parte superior da tela
-- [ ] O aplicativo deve sugerir locais conforme o usuário digita baseado na API do Google
-- [ ] O aplicativo deve retornar resultados próximos ao que o usuário digitou
+## US003 - Inserir o meu local de destino
+- [ ] O campo para escrever o local de destino deve se localizar na parte superior da tela.
+- [ ] O aplicativo deve sugerir locais conforme o usuário digita baseado na API do Google.
+- [ ] O aplicativo deve retornar resultados próximos ao que o usuário digitou.
+- [ ] Devem ser mostrados os locais salvos do usuário.
+- [ ] Deve haver a opção de adicionar destinos de paradas para a viagem.
+- [ ] Deve ser possível definir o destino direto no mapa.
+- [ ] Deve haver a opção de inserir o destino depois da solicitação da viagem.
 
 ## US04 - Visualizar meu histórico de destinos
 - [ ] O histórico deve aparecer abaixo do campo de digitar endereço
@@ -68,73 +74,82 @@ Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... 
 - [ ] Ao selecionar um destino do histórico, é mostrado o caminho da localização do usuário até esse destino
 
 ## US05 - Ser informado sobre o valor da corrida
-- [ ] O valor mostrado deve ser em reais
-- [ ] O valor estimado deve ser calculado com base no caminho, horário e quantia de motoristas nas redondezas
+- [ ] O valor mostrado deve ser em reais.
+- [ ] O valor estimado deve ser calculado com base na distância, horário e quantia de motoristas nas redondezas.
+- [ ] Deve ser mostrado o valor da mesma corrida para os outros tipos de veículo.
+
 
 ## US06 - Ser informado sobre o tempo estimado da corrida
-- [ ] O tempo estimado deve ser mostrado no formato "Tempo estimado da viagem é de 40 minutos"
-- [ ] O tempo estimado é calculado com base na distância do motorista até o passageiro, distância do passageiro até seu destino final e o trânsito que incide sobre o caminho
+- [ ] O tempo estimado deve ser mostrado no formato "Tempo estimado da viagem é de 40 minutos".
+- [ ] O tempo estimado deve ser calculado com base na distância do motorista até o passageiro, distância do passageiro até seu destino final e o trânsito que incide sobre o caminho.
+- [ ] Deve ser mostrado o tempo de chegada do motorista até a localização do passageiro.
 
-## US07 - Ser informado sobre meu método de pagamento padrão
-- [ ] O método de pagamento padrão deve aparecer na parte inferior esquerda da tela
-- [ ] O formato para cartões é (****9999) contendo os últimos 4 dígitos do cartão
-- [ ] Um ícone deve aparecer ilustrando o método de pagamento
+## US07 - Ser informado sobre meu método de pagamento padrão.
+- [ ] O método de pagamento padrão deve aparecer na parte inferior esquerda da tela.
+- [ ] Deve haver a opção de selecionar outro método de pagamento.
+- [ ] O formato para cartões a ser utilizado deve ser (****9999) contendo os últimos 4 dígitos do cartão.
+- [ ] Um ícone deve aparecer ilustrando o método de pagamento.
 
 ## US08 - Receber avisos de valores de corrida diferentes do normal
-- [ ] Mensagem deve ser exibida na parte central da tela, acima da tela de seleção de carros
+- [ ] A mensagem deve ser exibida na parte central da tela, acima da tela de seleção de carros.
+- [ ] Deve ser enviada uma notificação ao celular quando a tarifa do embarque mais recente diminuir.
+- [ ] A mensagem deve conter a tarifa a alterar o valor da viagem no momento em que é exibida.
 
 ## US09 - Visualizar meu histórico de viagens
-- [ ] Histórico pode ser acessado através do menu, na opção "Minhas viagens"
-- [ ] Na opção "Minhas viagens" deve ser mostrado o trajeto percorrido, a data, o carro usado, a avaliação dada ao motorista e o valor da corrida
+- [ ] Histórico pode ser acessado através do menu, na opção "Suas viagens".
+- [ ] Na opção "Minhas viagens" deve ser mostrado o trajeto percorrido, a data, o carro usado, a avaliação dada ao motorista e o valor da corrida.
+- [ ] Devem ser mostradas as opções de reclamação sobre a viagem e recibo. 
 
-## US20 -  Identificação por foto / Motorista
-- [ ] O sistema deve pedir uma foto ao motorista antes de cada viagem.
+## US20 - Confirmar minha identidade por foto / Motorista
+- [ ] Deve ser pedido ao motorista uma foto de perfil ao se cadastrar no aplicativo.
+- [ ] Deve ser uma foto apenas do motorista, sem nenhuma outra pessoa no enquadramento, bem iluminada, com foco e boa resolução.
 
 ## US28 - Validar se as informações dos endereços realmente existem
-- [ ] Ao pesquisar uma corrida o aplicativo tem que validar se o aplicativo realmente existe;
-- [ ] Caso não exista o aplicativo tem que dar uma mensagem de erro de não encontrado ou inexistente;
+- [ ] O aplicativo deve validar a existência do endereço no momento em que este for pesquisado.
+- [ ] Deve ser apresentada uma mensagem de erro caso o endereço não seja encontrado ou seja inexistente.
 
-## US29 - Deve ser possível mostrar endereços e pontos de paradas próximos ao local escolhido
-- [ ] Ao pesquisar o local de destino o mapa tem que ter todos os pontos de restaurantes, bares e etc. Que seja perto daquele escolhido.
-- [ ] Os pontos próximos tem que está bem destacados no mapa do aplicativo.
-- [ ] O passageiro tem que ter acesso aos locais de parada mais utilizados no aplicativo e eles tem que está destados no mapa.
+## US29 - Mostrar endereços e pontos de paradas próximos ao local escolhido
+- [ ] Ao pesquisar o local de destino, o mapa deve apresentar todos os estabelecimentos que sejam perto daquele escolhido.
+- [ ] Os pontos próximos devem estar destacados no mapa do aplicativo.
+- [ ] Devem ser mostrados os locais de parada mais utilizados e estes devem estar destacados.
 
 ## US30 - Solicitar um uber e fazer a viagem
-- [ ] O passageiro ao pesquisar um endereço tem que conseguir solicitar um tipo de uber para leva-lo ao destino.
-- [ ] A solicitação tem que mostrar uma mensagem caso seja feita com sucesso.
-- [ ] A solicitação tem que mostrar uma notifcação caso tenha ocorrido algum erro.
+- [ ] O passageiro, ao pesquisar um endereço, tem que conseguir solicitar um tipo de uber para leva-lo ao destino.
+- [ ] O usuário deve poder selecionar o tipo de carro para a viagem.
+- [ ] O aplicativo deve mostrar no mapa os carros, correspondentes ao tipo selecionado, próximos à localização da origem da viagem.
+- [ ] O aplicativo deve mostrar uma mensagem caso a solicitação seja feita com sucesso.
+- [ ] O aplicativo deve mostrar uma mensagem de erro caso a solicitação não tenha sido completada.
 
 ## US31 - Cancelar viagem solicitada
 - [ ] O motorista tem que ter a opção de cancelar uma viagem que tenha sido solicitada na sua área naquele momento.
 - [ ] O motorista tem que ser notificado caso a viagem tenha sido cancelada com sucesso.
 - [ ] O motorista tem que ser notifcado caso tenha tido algum erro na hora do cancelamento.
+- [ ] O passageiro deve ter a opção de cancelar a viagem a qualquer momento após solicitada. 
 - [ ] O passageiro tem que receber a notifacação que o motorista cancelou a viagem na qual ele solicitou.
-- [ ] O motorista tem que ter acesso aos dados de cancelamento logo após ele cancelar a viagem bem como porcetagem de cancelamentos que ainda tem e quanto falta para a uber comerçar a notifca-lo.
+- [ ] O motorista tem que ter acesso aos dados de cancelamento logo após ele cancelar a viagem, bem como a porcentagem de cancelamentos disponíveis.
 
 ## US32 - Notificar motorista da forma de pagamento escolhida pelo passageiro
 - [ ] O aplicativo tem que notifcar o motorista da forma de pagamento que foi usada para solicitar a viagem.
-- [ ] O motorista tem que ter como trasferir dinheiro do troco via aplicativo caso não tenha troco físico na hora.
-- [ ] O motorista tem que ter conseguir notifcar o passageiro do quanto de troco ele precisará ter para que não ocorra desavenças na hora de dar o troco ao passageiro.
-- [ ] O passageiro tem que notificar via app a nota(R$100,00; R$50,00 ; R$20,00; ...) que ele levará caso seja em dinheiro.
+- [ ] O motorista deve ser capaz de trasferir o valor do troco via aplicativo caso não tenha troco físico no ato do pagamento.
+- [ ] O motorista deve ser capaz de notificar o passageiro acerca do valor de troco necessário para que não ocorram desavenças no ato do pagamento.
+- [ ] O passageiro tem que notificar, via app, a cédula(R$100,00; R$50,00 ; R$20,00; ...) que ele levará, caso a opção de pagamento selecionada seja dinheiro.
 
 ## US33 - Ver informações do motorista que aceitou a viagem
-- [ ] Antes da viagem começar o passageiro tem que ter acesso as informaçẽos do motorista que aceitou sua solicitaação, para que assim decida se vai continuar ou não aquela corrida.
-- [ ] As informações tem que está de forma coesa na tela sem que caiba qualquer tipo de dupla interpretação.
-- [ ] As informações tem que está todas na mesma tela de forma a não precisar nenhum tipo de scroll para visualizar todas as informaçoes;
-- [ ] Todas as informações tem que está em uma forma confortavél com a leitura sem muito contraste com o restante das cores da tela;
+- [ ] O passageiro deve ter acesso ao perfil do motorista antes do início da viagem
+- [ ] As informações devem estar coesas na tela.
+- [ ] As informações devem ser apresentadas na tela respeitando o limite da tela do celular (sem opção de scroll). 
+- [ ] Todas as informações devem estar em uma forma confortavél com a leitura, com pouco contraste com o restante das cores da tela
 
-## US40 - Cadastrar Veículo
-- [ ] Cadastrar o veículo do Motorista preenchendo os critérios: Fabricante, Modelo, Ano, Placa, Cor
-- [ ] Todos os critérios devem ser preenchidos para realização do cadastro
+## US36 - Justificar o motivo do cancelamento
+- [ ] A opção deve estar disponível em "Suas viagens".
+- [ ] Devem haver opções usuais/frequentes sobre o motivo do cancelamento.
 
-## US41 - Cadastrar mais veículos
-### Cadastrar mais veículos do Motorista preenchendo os critérios:
-- [ ] Fabricante
-- [ ] Modelo
-- [ ] Ano
-- [ ] Placa
-- [ ] Cor
-- [ ] Todos os critérios devem ser preenchidos para realização do cadastro
+## US40 - Visualizar o local do meu passageiro 
+- [ ] A localização do passageiro deve ser mostrada no mapa no momento em que a viagem for oferecida ao motorista.
+- [ ] Deve ser mostrado no mapa o trajeto até o passageiro.
+
+## US41 - Visualizar o melhor trajeto
+- [ ] Via GPS, deve-se recomendar o melhor trajeto da viagem, como menor tempo de viagem, menos trânsito e etc.
 
 ## US55 - Relatar um acidente
 - [ ] O usuário deve poder inserir detalhes sobre data, local, envolvidos e detalhes adicionais
