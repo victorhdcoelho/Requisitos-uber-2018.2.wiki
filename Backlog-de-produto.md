@@ -85,16 +85,17 @@ Recursos Adicionais| Cupom de Desconto| US039| Passageiro| Adicionar código pro
 | Recursos Adicionais | Extras | US045 | Motorista | Visualizar os destaques dos melhores motoristas | saber se a UBER irá recompensa-los pelo bom serviço | ... | 8 | Could | [BS01](Brainstorming) |
 | Cadastro | Perfil | US046 | Motorista | Cadastrar uma conta da UBER como Motorista | Realizar uma conta para começar a trabalhar como Motorista UBER | ... | 5 | Must | [Cenário 021](Criar-Perfil-de-Motoristas) |
 | Login | Perfil | US047 | Motorista | Fazer login a uma conta da UBER como Motorista | Logar com a conta para começar a trabalhar como Motorista UBER | ... | 8 | Must |  [UC10](FazerLogin-Motorista)/[Cenário 022](fazer-login-motorista)  |
-Pagamento | Forma de Pagamento | US048 | Passageiro | Adicionar uma forma de pagameto | Realizar o pagamento de uma viagem com o meu método padrão/favorito de pagamento | ... | 13 | Must |[Cenário 016](adicionar-uma-forma-de-pagamento)
-Pagamento | Forma de Pagamento | US049 | Passageiro | Realizar pagamento com dinheiro | Realizar o pagamento de uma viagem em dinheiro | ... | 3 | Must | [Cenário 019](realizar-pagamento-com-dinheiro)
-Pagamento | Forma de Pagamento | US050 | Passageiro | Realizar pagamento com crédito/débito | Realizar o pagamento de uma viagem com crédito/débito | ... | 13 | Must | [Cenário 039](Realizar-pagamento-com-crédito-débito)
-Pagamento | Forma de Pagamento | US051 | Passageiro | Realizar pagamento com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | 13 | Must | [Cenário 020](realizar-pagamento-com-paypal)
-Pagamento | Forma de Pagamento | US052 | Passageiro | Realizar pagamento com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | 13 | Must | [Cenário 040](Realizar-pagamento-com-uber-pré-pago)
-Pagamento | Promoções | US053 | Passageiro | Adicionar código promocional | Utilizar um código promocional na viagem | ... | 8 | Must | [Cenário 018](Adicionar-código-promocional)
-Conta | Excluir | US054 | Passageiro | Excluir conta | Me desvincular do aplicativo | ... |  | Must | |
-Viagem | Pré-viagem | US055 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... |  | Must | [UC12](SelecaoCarros) / [Cenário 035](escolher-o-tipo-de-carro)
-Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... |  | Must | [UC02](Caso_de_uso_passageiro_agenda_viagem) | 
-Ajuda | Pós-viagem | US057 | Passageiro | Visualizar histórico de viagem | Verificar viagens passadas | ... |  | Must | [Cenário 44](Visualizar-Historico-de-Viagens) |
+Pagamento | Forma de Pagamento | US048 | Passageiro | Realizar pagamento com dinheiro | Realizar o pagamento de uma viagem em dinheiro | ... | 3 | Must | [Cenário 019](realizar-pagamento-com-dinheiro)
+Pagamento | Forma de Pagamento | US049 | Passageiro | Realizar pagamento com crédito/débito | Realizar o pagamento de uma viagem com crédito/débito | ... | 13 | Must | [Cenário 039](Realizar-pagamento-com-crédito-débito)
+Pagamento | Forma de Pagamento | US050 | Passageiro | Realizar pagamento com PayPal | Realizar o pagamento de uma viagem através do PayPal | ... | 13 | Must | [Cenário 020](realizar-pagamento-com-paypal)
+Pagamento | Forma de Pagamento | US051 | Passageiro | Realizar pagamento com Uber pré-pago | Realizar o pagamento de uma viagem com uber pré-pago | ... | 13 | Must | [Cenário 040](Realizar-pagamento-com-uber-pré-pago)
+Conta | Excluir | US052 | Passageiro | Excluir conta | Me desvincular do aplicativo | ... | 13 | Must | |
+Viagem | Pré-viagem | US053 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... | 13 | Must | [UC12](SelecaoCarros) / [Cenário 035](escolher-o-tipo-de-carro)
+Cadastro | Perfil | US054 | Passageiro | Me cadastrar com meu número de celular | Realizar o cadastro no uber através do meu número | ... | 6 | Should | 
+Ajuda | Viagem | US055| Passageiro | Relatar um acidente | Relatar a ocorrência de um acidente que envolveu um uber | ... | 8 | Must |  |
+Ajuda| Viagem | US056 | Passageiro | Solicitar revisão de valores ou taxas | Solicitar a revisão dos valores ou taxas cobrados durante uma corrida| ... | 5 | Could| |
+Viagem | Pré-viagem | US057 | Passageiro | Agendar viagem | Me programar | ... | 5 | Could | [UC02](Caso_de_uso_passageiro_agenda_viagem) | 
+Ajuda | Pós-viagem | US058 | Passageiro | Visualizar histórico de viagem | Verificar viagens passadas | ... | 8 | Could | [Cenário 44](Visualizar-Historico-de-Viagens) |
 
 ## 5. Conclusão
 Foi possível realizar o levantamento das principais funcionalidades que podem ser implementadas na primeira sprint, que são funcionalidades relacionadas ao funcionamento básico do aplicativo, como pagamento, cadastro do motorista/passageiro, cadastro de automóveis e viagem no geral, gerando um total de 57 histórias do usuário. 
