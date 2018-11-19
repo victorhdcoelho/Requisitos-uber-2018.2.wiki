@@ -123,42 +123,46 @@ Não tem critério de aceitação.
 - [ ] O usuário pode mudar seu telefone.
 - [ ] O usuário pode mudar seu e-mail.
 - [ ] O usuário pode mudar sua senha.
+- [ ] O usuário pode mudar sua foto de perfil
 
 ## US026 – Logout / Passageiro
-
 - [ ] O usuário vai ser direcionado para a tela de login após realizar o logout.
+- [ ] A opção deve estar disponível em "Configurações", no menu lateral do aplicativo.
 
 ## US027 - Portabilizar o app para android e IOS
-- [ ] O aplicativo tem que está portável para Android ;
-- [ ] O aplicativo tem que está portável para IOS;
-- [ ] O aplicativo tem que está nas lojas officiais(google play, apple store);
+- [ ] O aplicativo tem que estar disponível para Android.
+- [ ] O aplicativo tem que estar disponível para IOS.
+- [ ] O aplicativo tem que estar nas lojas oficiais (Play Store e App Store).
 
 ## US028 - Validar se as informações dos endereços realmente existem
-- [ ] Ao pesquisar uma corrida o aplicativo tem que validar se o aplicativo realmente existe;
-- [ ] Caso não exista o aplicativo tem que dar uma mensagem de erro de não encontrado ou inexistente;
+- [ ] O aplicativo deve validar a existência do endereço no momento em que este for pesquisado.
+- [ ] Deve ser apresentada uma mensagem de erro caso o endereço não seja encontrado ou seja inexistente.
 
 ## US029 - Deve ser possível mostrar endereços e pontos de paradas próximos ao local escolhido
-- [ ] Ao pesquisar o local de destino o mapa tem que ter todos os pontos de restaurantes, bares e etc. Que seja perto daquele escolhido.
-- [ ] Os pontos próximos tem que está bem destacados no mapa do aplicativo.
-- [ ] O passageiro tem que ter acesso aos locais de parada mais utilizados no aplicativo e eles tem que está destados no mapa.
+- [ ] Ao pesquisar o local de destino, o mapa deve apresentar todos os pontos de restaurantes, bares que sejam perto daquele escolhido.
+- [ ] Os pontos próximos devem estar destacados no mapa do aplicativo.
+- [ ] Devem ser mostrados os locais de parada mais utilizados e estes devem estar destacados.
 
 ## US030 - Solicitar um uber e fazer a viagem
-- [ ] O passageiro ao pesquisar um endereço tem que conseguir solicitar um tipo de uber para leva-lo ao destino.
-- [ ] A solicitação tem que mostrar uma mensagem caso seja feita com sucesso.
-- [ ] A solicitação tem que mostrar uma notifcação caso tenha ocorrido algum erro.
+- [ ] O passageiro, ao pesquisar um endereço, tem que conseguir solicitar um tipo de uber para leva-lo ao destino.
+- [ ] O usuário deve poder selecionar o tipo de carro para a viagem.
+- [ ] O aplicativo deve mostrar no mapa os carros, correspondentes ao tipo selecionado, próximos à localização da origem da viagem.
+- [ ] O aplicativo deve mostrar uma mensagem caso a solicitação seja feita com sucesso.
+- [ ] O aplicativo deve mostrar uma mensagem de erro caso a solicitação não tenha sido completada.
 
 ## US031 - Cancelar viagem solicitada
 - [ ] O motorista tem que ter a opção de cancelar uma viagem que tenha sido solicitada na sua área naquele momento.
 - [ ] O motorista tem que ser notificado caso a viagem tenha sido cancelada com sucesso.
 - [ ] O motorista tem que ser notifcado caso tenha tido algum erro na hora do cancelamento.
+- [ ] O passageiro deve ter a opção de cancelar a viagem a qualquer momento após solicitada. 
 - [ ] O passageiro tem que receber a notifacação que o motorista cancelou a viagem na qual ele solicitou.
-- [ ] O motorista tem que ter acesso aos dados de cancelamento logo após ele cancelar a viagem bem como porcetagem de cancelamentos que ainda tem e quanto falta para a uber comerçar a notifca-lo.
+- [ ] O motorista tem que ter acesso aos dados de cancelamento logo após ele cancelar a viagem, bem como a porcentagem de cancelamentos disponíveis.
 
 ## US032 - Notificar motorista da forma de pagamento escolhida pelo passageiro
 - [ ] O aplicativo tem que notifcar o motorista da forma de pagamento que foi usada para solicitar a viagem.
-- [ ] O motorista tem que ter como trasferir dinheiro do troco via aplicativo caso não tenha troco físico na hora.
-- [ ] O motorista tem que ter conseguir notifcar o passageiro do quanto de troco ele precisará ter para que não ocorra desavenças na hora de dar o troco ao passageiro.
-- [ ] O passageiro tem que notificar via app a nota(R$100,00; R$50,00 ; R$20,00; ...) que ele levará caso seja em dinheiro.
+- [ ] O motorista deve ser capaz de trasferir o valor do troco via aplicativo caso não tenha troco físico no ato do pagamento.
+- [ ] O motorista deve ser capaz de notificar o passageiro acerca do valor de troco necessário para que não ocorram desavenças no ato do pagamento.
+- [ ] O passageiro tem que notificar via app a cédula(R$100,00; R$50,00 ; R$20,00; ...) que ele levará, caso a opção de pagamento selecionada seja dinheiro.
 
 ## US033 - Ver informações do motorista que aceitou a viagem
 - [ ] Antes da viagem começar o passageiro tem que ter acesso as informaçẽos do motorista que aceitou sua solicitaação, para que assim decida se vai continuar ou não aquela corrida.
