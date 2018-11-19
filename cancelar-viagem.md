@@ -28,5 +28,5 @@
 * O [cancelamento de viagem](cancelar-viagem) permite que o [passageiro]((léxico)-passageiro) [solicite novas viagens]((léxico)-chamar-um-uber) e o [motorista](léxico)-motorista) [receba novas viagens]((léxico)-receber-viagem)
 * [Motoristas](léxico)-motorista) e [passageiros]((léxico)-passageiro) que cancelam muitas viagens recebem punições
 
-Sinônimos
+### Sinônimos
 * Cancelar corrida, cancelamento de viagem
