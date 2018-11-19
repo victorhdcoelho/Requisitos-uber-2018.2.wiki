@@ -71,7 +71,7 @@
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
 * [Passageiro]((léxico)-passageiro) seleciona a localização errada
 * [Passageiro]((léxico)-passageiro) não confirma [solicitação]((léxico)-chamar-um-uber)
 
