@@ -52,8 +52,8 @@
 * [Celular](smartphone), [Corrida](viagem), [Aplicativo](aplicativo), Conexão com internet
 
 ### Episódios: 
-* [Passageiro]((léxico)-passageiro) inicia o app da Uber
-* [Passageiro]((léxico)-passageiro) abre menu lateral
+* [Passageiro]((léxico)-passageiro) inicia o app da [Uber][Uber]((léxico)-uber)
+* [Passageiro]((léxico)-passageiro) abre [menu lateral]((léxico)-menu)
 * [Passageiro]((léxico)-passageiro) seleciona Pagamento
 * [Passageiro]((léxico)-passageiro) seleciona [adicionar código promocional]((léxico)-adicionar-um-código-promocional)
 
