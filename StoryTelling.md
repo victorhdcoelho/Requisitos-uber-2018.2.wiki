@@ -18,7 +18,7 @@ Para o story telling foi convidado uma pessoa, que preferiu não se indentificar
 Apesar de ser um método bem subestimado o storytelling mostra que se bem feito se pode tirar informações de conteúdo sensível ao problema de forma e enriquecer ainda mais os requisitos já retirados de outros métodos. Além disso, também se mostrou muito parecido com a instrospecção por ambas trabalharem com experiências de usuário que utiliza ou já utilizou o app.
 
 # Referências
-[https://migreseunegocio.com.br/storytelling/](https://migreseunegocio.com.br/storytelling/)   
+Alves. Vinicius Cunha, Storytelling – O que é e como criar uma boa história para a sua empresa, Disponível em: < [https://migreseunegocio.com.br/storytelling/](https://migreseunegocio.com.br/storytelling/) >   
 [http://blog.kudoos.com.br/scrum/storytelling-estorias-aplicadas-no-scrum/](http://blog.kudoos.com.br/scrum/storytelling-estorias-aplicadas-no-scrum/ )   
 [http://www2.uniriotec.br/ppgi/banco-de-dissertacoes-ppgi-unirio/ano-2010/story-mining-elicitacao-de-processos-de-negocio-a-partir-de-group-storytelling-e-tecnicas-de-mineracao-de-texto-1/view ](http://www2.uniriotec.br/ppgi/banco-de-dissertacoes-ppgi-unirio/ano-2010/story-mining-elicitacao-de-processos-de-negocio-a-partir-de-group-storytelling-e-tecnicas-de-mineracao-de-texto-1/view)    
 
