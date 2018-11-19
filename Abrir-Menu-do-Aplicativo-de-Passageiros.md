@@ -8,7 +8,7 @@
 * [Passageiro]((léxico)-passageiro) está com o aplicativo aberto na tela inicial
 
 ### Atores: 
-* [Passageiros]((léxico)passageiro)
+* [Passageiros]((léxico)-passageiro)
 
 ### Recursos: 
 * Celular, [Aplicativo](aplicativo), Conexão com a Internet
