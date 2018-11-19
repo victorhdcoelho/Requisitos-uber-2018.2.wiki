@@ -11,11 +11,12 @@
 |19/11/2018|1.9|Arrumando as linkagens de Richpictures|João Lucas|
 |19/11/2018|1.10|Arrumando as linkagens de Cenários|João Lucas|
 |19/11/2018|1.11|Arrumando as linkagens de Léxicos|João Lucas|
+|19/11/2018|2.0|Dividindo a tabela em duas para melhor visualização|João Lucas|
 
 ## Backward-From: Requisitos Funcionais
 
-|  **ID** | **Requisitos** | **Rich Picture** | **Técnicas de Elicitação** | **Cenários** | **Léxicos** | **Casos de Uso** | **Backlog de Produto** | **NFR Softgoal** | **IStar** |
-|  :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
+|  **ID** | **Requisitos** | **Rich Picture** | **Técnicas de Elicitação** | **Cenários** | **Léxicos** |
+|  :------: | :------: | :------: | :------: | :------: | :------: | 
 |  **RF001** | **Realizar cadastro** | [RP007](Versao1-0)<br/>[RP015](Versao1-2) | [ST1](StoryTelling)<br/>[OBS1](Observacao) | [C021](Criar-Perfil-de-Motoristas)<br/> | [L016]((Léxico)-Conta)<br/>[L026]((Léxico)-Motorista)<br/>[L033]((Léxico)-Passageiro) | [UC13](Caso_de_uso_login) | [US046](Backlog-de-produto)<br/> | [NFR02](NFR-Softgoal)<br/>[NFR05](NFR-Softgoal) |  |
 |  **RF002** | **Efetuar login** | [RP006](Versao1-0) | [ST1](StoryTelling)<br/>[OBS1](Observacao) | [C022](Fazer-Login-Motorista) | [L016]((Léxico)-Conta) | [UC08](FazerLogin)<br/>[UC09](FazerLoginNumeroCelular)<br/>[UC10](FazerLogin-Motorista)<br/>[UC13](Caso_de_uso_login) | [US047](Backlog-de-produto) | [NFR05](NFR-Softgoal) |  |
 |  **RF003** | **Editar o perfil de usuário** |  | [ST1](StoryTelling)<br/>[OBS1](Observacao) |  | [L026]((Léxico)-Motorista)<br/>[L033]((Léxico)-Passageiro) | [UC08](FazerLogin)<br/>[UC14](Aplicativo-Motorista)<br/>[UC15](AbrirConfig) | [US025](Backlog-de-produto) |  |  |
@@ -94,3 +95,85 @@
 |  **RF076** | **Compartilhar localização com a Uber** |  | [INT3](Introspecção) |  |  |  | [US024](Backlog-de-produto) | [NFR09](NFR-Softgoal) |  |
 |  **RF077** | **Compartilhar localização em tempo real com o motorista** |  | [INT3](Introspecção) |  |  |  | [US024](Backlog-de-produto) | [NFR09](NFR-Softgoal) |  |
 |  **RF078** | **Permitir sincronização dos contatos do telefone com o aplicativo** |  | [INT3](Introspecção) |  |  |  | [US024](Backlog-de-produto) | [NFR09](NFR-Softgoal) |  |
+
+
+|  **ID** | **Requisitos** | **Casos de Uso** | **Backlog de Produto** | **NFR Softgoal** | **IStar** |
+|  :------: | :------: | :------: | :------: | :------: | :------: | 
+|  **RF001** | **Realizar cadastro** | [UC13](Caso_de_uso_login) | [US046](Backlog-de-produto)<br/> | [NFR02](NFR-Softgoal)<br/>[NFR05](NFR-Softgoal) |  |
+|  **RF002** | **Efetuar login** |[UC08](FazerLogin)<br/>[UC09](FazerLoginNumeroCelular)<br/>[UC10](FazerLogin-Motorista)<br/>[UC13](Caso_de_uso_login) | [US047](Backlog-de-produto) | [NFR05](NFR-Softgoal) |  |
+|  **RF003** | **Editar o perfil de usuário** | [UC08](FazerLogin)<br/>[UC14](Aplicativo-Motorista)<br/>[UC15](AbrirConfig) | [US025](Backlog-de-produto) |  |  |
+|  **RF004** | **Exluir a conta do usuário** |  | [US054](Backlog-de-produto) |  |  |
+|  **RF005** | **Inserir local de partida** | [UC01](Caso_de_uso_passageiro_solicita_viagem) | [US001](Backlog-de-produto)<br/>[US002](Backlog-de-produto) | [NFR01](NFR-Softgoal) | [I*01](istar) |
+|  **RF006** | **Inserir destino** | [UC01](Caso_de_uso_passageiro_solicita_viagem) | [US003](Backlog-de-produto) |  | [I*01](istar)<br/>[I*03](istar) |
+|  **RF007** | **Salvar locais recentes** | [UC06](AdicionarLocalSalvoUC) | [US054](Backlog-de-produto) | [NFR02](NFR-Softgoal) |  |
+|  **RF008** | **Exibir valor do trajeto para outros tipos de carro** |  | [US005](Backlog-de-produto) |  |  |
+|  **RF009** | **Exibir tempo estimado do trajeto** |  | [US041](Backlog-de-produto) |  |  |
+|  **RF010** | **Selecionar tipo de carro** | [UC12](SelecaoCarros) | [US055](Backlog-de-produto) |  |  |
+|  **RF011** | **Escolher entre formas de pagamento** | [UC03](Caso_de_uso_formas_pagamento) | [US049](Backlog-de-produto)<br/>[US050](Backlog-de-produto)<br/>[US051](Backlog-de-produto)<br/>[US052](Backlog-de-produto) |  | [I*09](istar)<br/>[I*10](istar) |
+|  **RF012** | **Exibir valor do trajeto** | [UC04](CancelamentoPassageiroUC) <br/>[UC05](CancelamentoMotoristaUC) | [US005](Backlog-de-produto) |  |  |
+|  **RF013** | **Notificar motorista da forma de pagamento utilizada** |  | [US032](Backlog-de-produto) |  |  |
+|  **RF014** | **Notificar motoristas próximos sobre uma nova corrida** | [UC02](Caso_de_uso_passageiro_agenda_viagem)| [US030](Backlog-de-produto) |  |  |
+|  **RF015** | **Confirmar corrida** |  | [US030](Backlog-de-produto) |  | [I*01](istar) |
+|  **RF016** | **Exibir dados do motorista** |  | [US033](Backlog-de-produto) |  |  |
+|  **RF017** | **Cancelar corrida antes do motorista chegar ao local de partida** | [UC04](CancelamentoPassageiroUC) <br/>[UC05](CancelamentoMotoristaUC) | [US031](Backlog-de-produto) | [NFR03](NFR-Softgoal) | [I*03](istar)<br/>[I*04](istar) |
+|  **RF018** | **Mostrar opções de embarque em locais de muito movimento** |  |  |  |  |
+|  **RF019** | **Cancelar corrida em andamento** | [UC04](CancelamentoPassageiroUC) <br/>[UC05](CancelamentoMotoristaUC) | [US031](Backlog-de-produto) | [NFR03](NFR-Softgoal) | [I*03](istar)<br/>[I*04](istar) |
+|  **RF020** | **Notificar cancelamento** | [UC04](CancelamentoPassageiroUC) <br/>[UC05](CancelamentoMotoristaUC)| [US031](Backlog-de-produto) | [NFR03](NFR-Softgoal) | [I*03](istar)<br/>[I*04](istar) |
+|  **RF021** | **Exibir taxa de cancelamento** |  | [US031](Backlog-de-produto) |  |  |
+|  **RF022** | **Reembolsar taxa de cancelamento** |[UC04](CancelamentoPassageiroUC) <br/>[UC05](CancelamentoMotoristaUC) | [US031](Backlog-de-produto)<br/>[US033](Backlog-de-produto) | [NFR03](NFR-Softgoal) | [I*03](istar)<br/>[I*04](istar) |
+|  **RF023** | **Avaliar através de estrelas** | [UC07](AvalicaoUC) | [US010](Backlog-de-produto)<br/>[US011](Backlog-de-produto) | [NFR04](NFR-Softgoal)<br/>[NFR05](NFR-Softgoal) | [I*01](istar)<br/>[I*07](istar)<br/>[I*08](istar)<br/> |
+|  **RF024** | **Salvar localizações específicas** |[UC06](AdicionarLocalSalvoUC) | [US029](Backlog-de-produto)<br/>[US054](Backlog-de-produto) |  |  |
+|  **RF025** | **Recalcular média de avaliações** | [UC07](AvalicaoUC) | <br/>[US012](Backlog-de-produto)<br/>[US013](Backlog-de-produto) | [NFR04](NFR-Softgoal)<br/>[NFR05](NFR-Softgoal) | [I*01](istar)<br/>[I*07](istar)<br/>[I*08](istar) |
+|  **RF026** | **Adicionar contatos de segurança** |  |  |  |  |
+|  **RF027** | **Editar perfil do passageiro** |[UC08](FazerLogin)<br/>[UC14](Aplicativo-Motorista)<br/>[UC15](AbrirConfig) | [US034](Backlog-de-produto)<br/>[US025](Backlog-de-produto) |  |  |
+|  **RF028** | **Editar perfil do motorista** | [UC08](FazerLogin)<br/>[UC14](Aplicativo-Motorista)<br/>[UC15](AbrirConfig) | [US034](Backlog-de-produto)<br/>[US025](Backlog-de-produto) |  |  |
+|  **RF029** | **Visualizar histórico de viagens** | | [US004](Backlog-de-produto)<br/>[US009](Backlog-de-produto)<br/>[US034](Backlog-de-produto) |  |  |
+|  **RF030** | **Inserir plano de carreira** |  | [US037](Backlog-de-produto) |  |  |
+|  **RF031** | **Recalcular plano de carreira a cada corrida** |  | [US037](Backlog-de-produto) |  |  |
+|  **RF032** | **Resgatar cupom de desconto** |  | [US056](Backlog-de-produto)<br/>[US039](Backlog-de-produto) |  | [I*09](istar)<br/>[I*10](istar) |
+|  **RF033** | **Validar cupom de desconto** |  | [US039](Backlog-de-produto) |  | [I*10](istar) |
+|  **RF034** | **Validar as informações do motorista** | | [US020](Backlog-de-produto) | [NFR05](NFR-Softgoal) |  |
+|  **RF035** | **Agendar viagem** | [UC02](Caso_de_uso_passageiro_agenda_viagem) | [US056](Backlog-de-produto)<br/> |  |  |
+|  **RF036** | **Exibir localização atual** | | [US002](Backlog-de-produto) |  |  |
+|  **RF037** | **Exibir carros da Uber disponíveis nas redondezas** |  | [US001](Backlog-de-produto) |  |  |
+|  **RF038** | **Exibir a flutuação de preços** | | [US008](Backlog-de-produto) |  |  |
+|  **RF039** | **Exibir descrição do tipo de carro selecionado** | [UC12](SelecaoCarros) | [US055](Backlog-de-produto) |  |  |
+|  **RF040** | **Visualizar a média das avaliações** |  | [US012](Backlog-de-produto)<br/>[US013](Backlog-de-produto) |  |  |
+|  **RF041** | **Exibir tela de mensagens** |  |  | [NFR02](NFR-Softgoal) |  |
+|  **RF042** | **Compartilhar código promocional** |  |  |  |  |
+|  **RF043** | **Exibir menu lateral** | [UC11](AbrirMenu) | [US016](Backlog-de-produto) |  |  |
+|  **RF044** | **Exibir propagandas de outros serviços Uber** |  | [US017](Backlog-de-produto) |  |  |
+|  **RF045** | **Exibir recibo da viagem** |  | [US057](Backlog-de-produto) |  |  |
+|  **RF046** | **Reportar acidente** |  [UC16](Diagrama-de-caso-de-uso-Passageiro-envolvido-em-acidente) | [US023](Backlog-de-produto) | [NFR06](NFR-Softgoal) |  |
+|  **RF047** | **Revisar valores** | | [US023](Backlog-de-produto) | [NFR06](NFR-Softgoal) |  |
+|  **RF048** | **Reportar item perdido** |  | [US023](Backlog-de-produto) | [NFR06](NFR-Softgoal) |  |
+|  **RF049** | **Adicionar um novo perfil de usuário** |  | [US034](Backlog-de-produto) | [NFR02](NFR-Softgoal) |  |
+|  **RF050** | **Exibir promoções da Uber com parceiras** | | [US014](Backlog-de-produto) |  |  |
+|  **RF051** | **Gerenciar contatos de confiança** |  |  |  |  |
+|  **RF052** | **Criar perfil familiar** |  | [US034](Backlog-de-produto) | [NFR02](NFR-Softgoal) |  |
+|  **RF053** | **Gerenciar perfil familiar** |  | [US034](Backlog-de-produto) | [NFR02](NFR-Softgoal) |  |
+|  **RF054** | **Gerenciar configurações de privacidade** |  | [US024](Backlog-de-produto) | [NFR09](NFR-Softgoal) |  |
+|  **RF055** | **Realizar logout** |[UC17](Sair-Aplicativo) | [US026](Backlog-de-produto) |  |  |
+|  **RF056** | **Reportar bug** |  |  |  |  |
+|  **RF057** | **Remover forma de pagamento** |  |  |  |  |
+|  **RF058** | **Exibir dicas e tutoriais do aplicativo** | | [US014](Backlog-de-produto) | [NFR02](NFR-Softgoal) |  |
+|  **RF059** | **Navegar pelo mapa** | | [US001](Backlog-de-produto) |  |  |
+|  **RF060** | **Adicionar nova forma de pagamento** |  | [US038](Backlog-de-produto) |  | [I*09](istar)                    [I*10](istar) |
+|  **RF061** | **Retornar para minha localização atual** |  | [US002](Backlog-de-produto) |  |  |
+|  **RF062** | **Solicitar viagem** | [UC01](Caso_de_uso_passageiro_solicita_viagem)<br/>[UC04](CancelamentoPassageiroUC) <br/>[UC05](CancelamentoMotoristaUC) | [US030](Backlog-de-produto) |  | [I*01](istar)                   [I*06](istar) |
+|  **RF063** | **Ver os dados do motorista e do carro solicitado pelo aplicativo** |  | [US033](Backlog-de-produto) |  |  |
+|  **RF064** | **Falar com o motorista pelo aplicativo** |  |  |  |  |
+|  **RF065** | **Ver a localização do carro do motorista em tempo real** |  | [US030](Backlog-de-produto) |  |  |
+|  **RF066** | **Dar feedback** | | [US010](Backlog-de-produto) |  |  |
+|  **RF067** | **Fazer um elogio** | | [US010](Backlog-de-produto) |  |  |
+|  **RF068** | **Dar gorjeta** |  | [US010](Backlog-de-produto) |  |  |
+|  **RF069** | **Verificar trajeto** |  | [US001](Backlog-de-produto) |  |  |
+|  **RF070** | **Visualizar foto de perfil** |  | [US018](Backlog-de-produto) |  |  |
+|  **RF071** | **Visualizar informações legais do aplicativo** |  |  |  |  |
+|  **RF072** | **Visualizar detalhes da viagem** | | [US057](Backlog-de-produto) |  |  |
+|  **RF073** | **Visualizar viagens agendadas** | [UC02](Caso_de_uso_passageiro_agenda_viagem) | [US056](Backlog-de-produto) |  |  |
+|  **RF074** | **Sincronizar o calendário do celular com o aplicativo** | | [US024](Backlog-de-produto) | [NFR09](NFR-Softgoal) |  |
+|  **RF075** | **Alterar preferências das notificações** |  | [US024](Backlog-de-produto) | [NFR09](NFR-Softgoal) |  |
+|  **RF076** | **Compartilhar localização com a Uber** |  | [US024](Backlog-de-produto) | [NFR09](NFR-Softgoal) |  |
+|  **RF077** | **Compartilhar localização em tempo real com o motorista** | | [US024](Backlog-de-produto) | [NFR09](NFR-Softgoal) |  |
+|  **RF078** | **Permitir sincronização dos contatos do telefone com o aplicativo** |  | [US024](Backlog-de-produto) | [NFR09](NFR-Softgoal) |  |
