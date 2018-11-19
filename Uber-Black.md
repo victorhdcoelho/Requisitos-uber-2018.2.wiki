@@ -43,6 +43,7 @@
 * [Carro](Carro) de luxo, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet.
 
 ### Episódios: 
+* [Passageiro](Passageiro) insere o local de partida e destino
 * [Passageiro](Passageiro) visualiza a descrição do serviço Uber Black
 * [Passageiro](Passageiro) visualiza o preço cobrado pelo serviço
 * [Passageiro](Passageiro) visualiza o tempo estimado da viagem
