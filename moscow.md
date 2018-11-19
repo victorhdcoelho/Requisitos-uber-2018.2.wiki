@@ -32,7 +32,8 @@ A metodologia aplicada foi uma análise em grupo de cada requisito levantado. Ne
 Essa metodologia é muito rápida na hora da priorização do requistos e possui grande flexibilidade na hora de revisar a prioridade daquele requisito, pois pode ser feito novamente sem muito esforço. Ela não apenas conseguiu priorizar os requisitos de uma forma ótima visto que a maioria dos integrantes concordaram com o valor de negócio dado a cada requisito mas também se mostrou mais que eficiente na poda de requisitos que fogem do escopo do projeto ou não são importantes no contexto do app.
 
 # Referências
-[https://www.agilebusiness.org/content/moscow-prioritisation](https://www.agilebusiness.org/content/moscow-prioritisation)   
+The DSDM Agile Project Framework (2014 Onwards), Disponível em: <
+[https://www.agilebusiness.org/content/moscow-prioritisation](https://www.agilebusiness.org/content/moscow-prioritisation) >    
 [https://www.hotpmo.com/blog/moscow-kano-prioritize](https://www.hotpmo.com/blog/moscow-kano-prioritize)   
 [https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos](https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos/)   
 [https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa](https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa)   
