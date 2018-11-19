@@ -1,7 +1,7 @@
 ## Cenário 032 - Abrir menu do Aplicativo de Passageiros - V1.0
 
 ### Objetivo: 
-* Descrever as etapas para abrir o [menu]((léxico)menu) e qual o impacto dessa ação no contexto geral
+* Descrever as etapas para abrir o [menu]((léxico)-menu) e qual o impacto dessa ação no contexto geral
 
 ### Contexto: 
 * [Passageiro]((léxico)-passageiro) deseja ver alguma opção do menu
