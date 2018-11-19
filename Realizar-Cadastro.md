@@ -4,8 +4,8 @@
 * Mostrar o processo de cadastro no [aplicativo](aplicativo) de [passageiros](Passageiro)
 
 ### Contexto / Pré-Condições: 
-* [Passageiro](Passageiro) não tem uma conta Uber
-* [Passageiro](Passageiro) deseja utilizar os serviços providos pela Uber
+* [Passageiro]((Léxico)-Passageiro) não tem uma conta Uber
+* [Passageiro]((Léxico)-Passageiro) deseja utilizar os serviços providos pela Uber
 
 ### Atores:
 * [Passageiro]((léxico)-Passageiro)

@@ -5,13 +5,13 @@
 
 ### Contexto: 
 * [Passageiro]((léxico)-passageiro) [solicitou uma viagem]((léxico)-chamar-um-uber)
-* [Motorista](motorista) [confirmou a viagem]((léxico)-confirmar-viagem)
-* [Motorista](motorista) chegou ao [local de partida]((léxico)-local-de-partida)
+* [Motorista]((Léxico)-Motorista) [confirmou a viagem]((léxico)-confirmar-viagem)
+* [Motorista]((Léxico)-Motorista) chegou ao [local de partida]((léxico)-local-de-partida)
 * [Passageiro]((léxico)-passageiro) [embarcou]((léxico)-viagem-em-andamento)
 * [Passageiro]((léxico)-passageiro) deseja [cancelar a viagem](cancelar-viagem)
 
 ### Atores: 
-* [Passageiro]((léxico)-passageiro) e [Motorista](motorista)
+* [Passageiro]((léxico)-passageiro) e [Motorista]((Léxico)-Motorista)
 
 ### Recursos: 
 * [Carro]((léxico)carro), [Celular](smartphone), [Corrida](viagem), [Aplicativo](aplicativo), Conexão com a Internet.
@@ -20,23 +20,23 @@
 * [Passageiro]((léxico)-passageiro) solicita cancelamento
 * [Passageiro]((léxico)-passageiro) recebe informações acerca do cancelamento
 * [Passageiro]((léxico)-passageiro) confirma cancelamento
-* [Motorista](motorista) é informado do cancelamento pelo [passageiro]((léxico)-passageiro) ou [aplicativo](aplicativo)
+* [Motorista]((Léxico)-Motorista) é informado do cancelamento pelo [passageiro]((léxico)-passageiro) ou [aplicativo](aplicativo)
 * [Passageiro]((léxico)-passageiro) para de ser cobrado a partir daquele ponto
-* [Motorista](motorista) deixa o [passageiro]((léxico)-passageiro) em algum local próximo
-* [Motorista](motorista) está apto a [receber novas viagens]((léxico)-receber-viagem)
+* [Motorista]((Léxico)-Motorista) deixa o [passageiro]((léxico)-passageiro) em algum local próximo
+* [Motorista]((Léxico)-Motorista) está apto a [receber novas viagens]((léxico)-receber-viagem)
 * [Passageiro]((léxico)-passageiro) está apto a [solicitar novas viagens]((léxico)-chamar-um-uber)
 
 ### Restrições: 
 * O [passageiro]((léxico)-passageiro) deve ter [solicitado a viagem]((léxico)-chamar-um-uber)
-* O [motorista](motorista) deve ter [confirmado a viagem]((léxico)-confirmar-viagem)
+* O [Motorista]((Léxico)-Motorista) deve ter [confirmado a viagem]((léxico)-confirmar-viagem)
 * O [passageiro]((léxico)-passageiro) deve estar [embarcado]((léxico)-viagem-em-andamento)
 
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Travamento do aplicativo](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
-* Falha na recepção de informações por parte do [motorista](motorista)
-* Caso o [passageiro]((léxico)-passageiro) [cancele a viagem](cancelar-viagem) por acidente, o [motorista](motorista) poderá deixá-lo no [destino final]((léxico)-destino-final) e solicitar um reajuste de valor a Uber.
+* Falha na recepção de informações por parte do [Motorista]((Léxico)-Motorista)
+* Caso o [passageiro]((léxico)-passageiro) [cancele a viagem](cancelar-viagem) por acidente, o [Motorista]((Léxico)-Motorista) poderá deixá-lo no [destino final]((léxico)-destino-final) e solicitar um reajuste de valor a Uber.
 
 ### Fonte:
 https://help.uber.com/h/6bec690f-ee35-40ba-96ee-c38a8ae796e0
@@ -54,7 +54,7 @@ https://help.uber.com/h/6bec690f-ee35-40ba-96ee-c38a8ae796e0
 * [Passageiro]((léxico)-passageiro) deseja [cancelar a viagem](cancelar-viagem)
 
 ### Atores: 
-* [Passageiro]((léxico)-passageiro) e [Motorista](motorista)
+* [Passageiro]((léxico)-passageiro) e [Motorista]((Léxico)-Motorista)
 
 ### Recursos: 
 * [Carro]((léxico)carro), [Celular](smartphone), [Corrida](viagem), [Aplicativo](aplicativo), Conexão com a Internet.
@@ -63,12 +63,12 @@ https://help.uber.com/h/6bec690f-ee35-40ba-96ee-c38a8ae796e0
 * [Passageiro]((léxico)-passageiro) solicita cancelamento
 * [Passageiro]((léxico)-passageiro) recebe informações acerca do cancelamento
 * [Passageiro]((léxico)-passageiro) confirma cancelamento
-* [Motorista](motorista) é informado do cancelamento pelo [passageiro]((léxico)-passageiro) ou [aplicativo](aplicativo)
+* [Motorista]((Léxico)-Motorista) é informado do cancelamento pelo [passageiro]((léxico)-passageiro) ou [aplicativo](aplicativo)
 
 ### Pós-Condições:
 * [Passageiro]((léxico)-passageiro) para de ser cobrado a partir daquele ponto
-* [Motorista](motorista) deixa o [passageiro]((léxico)-passageiro) em algum local próximo
-* [Motorista](motorista) está apto a [receber novas viagens]((léxico)-receber-viagem)
+* [Motorista]((Léxico)-Motorista) deixa o [passageiro]((léxico)-passageiro) em algum local próximo
+* [Motorista]((Léxico)-Motorista) está apto a [receber novas viagens]((léxico)-receber-viagem)
 * [Passageiro]((léxico)-passageiro) está apto a [solicitar novas viagens]((léxico)-chamar-um-uber)
 
 ### Restrições: 
@@ -78,8 +78,8 @@ https://help.uber.com/h/6bec690f-ee35-40ba-96ee-c38a8ae796e0
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Travamento do aplicativo](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
-* Falha na recepção de informações por parte do [motorista](motorista)
-* Caso o [passageiro]((léxico)-passageiro) [cancele a viagem](cancelar-viagem) por acidente, o [motorista](motorista) poderá deixá-lo no [destino final]((léxico)-destino-final) e solicitar um reajuste de valor a Uber
+* Falha na recepção de informações por parte do [Motorista]((Léxico)-Motorista)
+* Caso o [passageiro]((léxico)-passageiro) [cancele a viagem](cancelar-viagem) por acidente, o [Motorista]((Léxico)-Motorista) poderá deixá-lo no [destino final]((léxico)-destino-final) e solicitar um reajuste de valor a Uber
 
 ### Referências:
 https://help.uber.com/h/6bec690f-ee35-40ba-96ee-c38a8ae796e0

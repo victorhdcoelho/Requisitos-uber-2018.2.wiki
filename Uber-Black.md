@@ -4,25 +4,25 @@
 * Efetuar a [viagem](Viagem) com um transporte de luxo e com maior conforto
 
 ### Contexto: 
-* [Passageiro](Passageiro) sente necessidade de ter uma [viagem](Viagem) em um [veiculo](Carro) preto de luxo.
-* [Passageiro](Passageiro) opta por [veiculo](Carro) com conforto interno.
-* [Motorista](Motorista) é profissional.
+* [Passageiro]((Léxico)-Passageiro) sente necessidade de ter uma [viagem](Viagem) em um [veiculo](Carro) preto de luxo.
+* [Passageiro]((Léxico)-Passageiro) opta por [veiculo](Carro) com conforto interno.
+* [Motorista]((Léxico)-Motorista) é profissional.
 * [Carro](Carro) com máximo três anos de fabricação
 * [Carro](Carro) ter bancos de couro.
 * [Carro](Carro) possuir ar condicionado e ter cor preta.
-* [Passageiro](Passageiro) decide ultilizar o [serviço](Servico).
+* [Passageiro]((Léxico)-Passageiro) decide ultilizar o [serviço](Servico).
 
 ### Atores: 
-* [Passageiro](Passageiro) e [Motorista](Motorista)
+* [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
 
 ### Recursos: 
 * [Carro](Carro) preto de luxo, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet.
 
 ### Episódios: 
-* [Passageiro](Passageiro) executivo necessita ir a uma [viagem](Viagem) para trabalho
-* [Passageiro](Passageiro) deseja conforto em sua [viagem](Viagem)
-* [Passageiro](Passageiro) possui dinheiro para optar por [serviço](Servico) mais caro
-* [Passageiro](Passageiro) deseja que a [viagem](Viagem) seja feita por [motorista](Motorista) profissional
+* [Passageiro]((Léxico)-Passageiro) executivo necessita ir a uma [viagem](Viagem) para trabalho
+* [Passageiro]((Léxico)-Passageiro) deseja conforto em sua [viagem](Viagem)
+* [Passageiro]((Léxico)-Passageiro) possui dinheiro para optar por [serviço](Servico) mais caro
+* [Passageiro]((Léxico)-Passageiro) deseja que a [viagem](Viagem) seja feita por [Motorista]((Léxico)-Motorista) profissional
 
 ---
 
@@ -32,22 +32,22 @@
 * Efetuar a [viagem](Viagem) com um transporte de luxo e com maior conforto
 
 ### Contexto / Pré-Condições: 
-* [Passageiro](Passageiro) opta por [veiculo](Carro) com conforto interno
-* [Passageiro](Passageiro) deve estar com o aplicativo aberto na tela inicial
+* [Passageiro]((Léxico)-Passageiro) opta por [veiculo](Carro) com conforto interno
+* [Passageiro]((Léxico)-Passageiro) deve estar com o aplicativo aberto na tela inicial
 * C031 - Fazer Login
 
 ### Atores: 
-* [Passageiro](Passageiro) e [Motorista](Motorista)
+* [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista)
 
 ### Recursos: 
 * [Carro](Carro) de luxo, [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com a Internet.
 
 ### Episódios: 
-* [Passageiro](Passageiro) insere o local de partida e destino
-* [Passageiro](Passageiro) visualiza a descrição do serviço Uber Black
-* [Passageiro](Passageiro) visualiza o preço cobrado pelo serviço
-* [Passageiro](Passageiro) visualiza o tempo estimado da viagem
-* [Passageiro](Passageiro) solicita viagem com Uber Black
+* [Passageiro]((Léxico)-Passageiro) insere o local de partida e destino
+* [Passageiro]((Léxico)-Passageiro) visualiza a descrição do serviço Uber Black
+* [Passageiro]((Léxico)-Passageiro) visualiza o preço cobrado pelo serviço
+* [Passageiro]((Léxico)-Passageiro) visualiza o tempo estimado da viagem
+* [Passageiro]((Léxico)-Passageiro) solicita viagem com Uber Black
 
 ### Pós-Condições:
 * Motoristas do serviço Uber Black ao redor são notificados

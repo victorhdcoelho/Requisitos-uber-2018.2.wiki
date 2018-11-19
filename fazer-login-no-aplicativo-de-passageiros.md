@@ -4,8 +4,8 @@
 * Mostrar o processo de login no [aplicativo](aplicativo) de [passageiros](Passageiro)
 
 ### Contexto: 
-* [Passageiro](Passageiro) deseja entrar no aplicativo sendo que já está cadastrado
-* [Passageiro](Passageiro) está com o aplicativo aberto na tela de login
+* [Passageiro]((Léxico)-Passageiro) deseja entrar no aplicativo sendo que já está cadastrado
+* [Passageiro]((Léxico)-Passageiro) está com o aplicativo aberto na tela de login
 
 ### Atores: 
 * [Passageiros]((léxico)-Passageiro)
@@ -38,7 +38,7 @@
 
 ### Contexto / Pré-Condições: 
 * C045 - Realizar Cadastro
-* [Passageiro](Passageiro) está com o aplicativo aberto na tela de login
+* [Passageiro]((Léxico)-Passageiro) está com o aplicativo aberto na tela de login
 
 ### Atores: 
 * [Passageiro]((léxico)-Passageiro)

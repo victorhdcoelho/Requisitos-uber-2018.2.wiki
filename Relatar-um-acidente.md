@@ -1,33 +1,33 @@
 # Cenário 037 - Relatar um acidente
 
 ### Objetivo:
-* Relatar um acidente sofrido pelo [Passageiro](passageiro) durante uma [viagem](viagem)
+* Relatar um acidente sofrido pelo [Passageiro]((Léxico)-Passageiro) durante uma [viagem](viagem)
 
 ### Contexto: 
 
 * Após concluída a [viagem](viagem) e [avaliação](avaliação-do-motorista)
 * Em qualquer localização
-* [Passageiro](passageiro)/[Motorista](motorista) envolvidos em um acidente 
+* [Passageiro]((Léxico)-Passageiro)/[Motorista]((Léxico)-Motorista) envolvidos em um acidente 
 
 ### Atores: 
-* [Passageiro](passageiro), [motorista](motorista) e suporte Uber
+* [Passageiro]((Léxico)-Passageiro), [Motorista]((Léxico)-Motorista) e suporte Uber
 
 ### Recursos: 
 * [Smartphone](smartphone), [aplicativo](aplicativo) da Uber, conexão com internet
 
 ### Episódios: 
-* [Passageiro](passageiro) abre o aplicativo
-* [Passageiro](passageiro) consulta viagem já realizada
-* [Passageiro](passageiro) acessa [Ajuda]((Léxico)-Ajuda)
-* [Passageiro](passageiro) relata o acidente 
-* Suporte da Uber entra em contato com o [Passageiro](passageiro) no aplicativo 
+* [Passageiro]((Léxico)-Passageiro) abre o aplicativo
+* [Passageiro]((Léxico)-Passageiro) consulta viagem já realizada
+* [Passageiro]((Léxico)-Passageiro) acessa [Ajuda]((Léxico)-Ajuda)
+* [Passageiro]((Léxico)-Passageiro) relata o acidente 
+* Suporte da Uber entra em contato com o [Passageiro]((Léxico)-Passageiro) no aplicativo 
 
 ### Restrições:
 * Acidente deve ter ocorrido
-* [Passageiro](passageiro)/[motorista](motorista) devem estar envolvidos no acidente
+* [Passageiro]((Léxico)-Passageiro)/[Motorista]((Léxico)-Motorista) devem estar envolvidos no acidente
 
 ### Exceções:
 * Problemas com o [smartphone](smartphone)
 * [Aplicativo](aplicativo) deixa de funcionar
-* [Passageiro](passageiro) não envolvido no acidente
+* [Passageiro]((Léxico)-Passageiro) não envolvido no acidente
 * Acidente não ocorreu

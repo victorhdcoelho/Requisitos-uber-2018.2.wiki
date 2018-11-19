@@ -68,6 +68,6 @@
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Travamento do aplicativo](aplicativo-não-funciona)
 * Falha na transmissão de informações para a central de processamento Uber
-* Falha na recepção de informações por parte do [motorista](motorista)
+* Falha na recepção de informações por parte do [Motorista]((Léxico)-Motorista)
 
 ### Referências:
