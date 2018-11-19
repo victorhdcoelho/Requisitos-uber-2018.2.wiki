@@ -8,7 +8,9 @@
 |29/10/2018|1.5|Adição dos Softgoal referente a Pagamentos versão 2 | Luciano Santos |
 |29/10/2018|1.6|Adição dos Softgoal referente à Manutenção dos Aplicativos | João Lucas |
 |04/11/2018|1.7|Correção do Softgoal referente à Usabilidade | Rômulo Souza |
-|18/11/2018|1.8|Evolução do Softgoal referente a Pagamentos para Plataforma Segura | Rômulo Souza |
+|18/11/2018|1.8|Adição do Softgoal referente à Plataforma Segura | Rômulo Souza |
+|18/11/2018|1.9|Adição do Softgoal referente à Qualidade do Produto | Rômulo Souza |
+|18/11/2018|2.0|Evolução do Softgoal referente à Suporte | Rômulo Souza |
 
 ## Sumário
 
@@ -99,9 +101,10 @@ Inicialmente, o grupo se dividiu, para possibilitar uma abordagem de mais requis
 
 ![NFR10b](https://i.imgur.com/AsmNhlF.png)
 
-## 9.0 - Privacidade
+## 4.11 - Privacidade - v1.0
+
 ![NFR11](http://i68.tinypic.com/2hmh91j.jpg)
 
-## 9.1 - Privacidade
+---
 
 ![NFR11](http://i67.tinypic.com/r0sb9c.jpg)
