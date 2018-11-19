@@ -20,7 +20,7 @@
 * Verbo
 
 ### Noção
-* Ato realizado pelo [passageiro]((léxico)-passageiro) ou [motorista](léxico)-motorista)
+* Ato realizado pelo [passageiro]((léxico)-passageiro) ou [motorista]((léxico)-motorista)
 * Interrompe uma [viagem em andamento]((léxico)-viagem-em-andamento) ou impede que uma nova [viagem](viagem) comece
 
 ### Impacto
