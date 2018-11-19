@@ -25,7 +25,7 @@
 * Efetuar a [viagem](viagem) compartilhada 
 
 ### Contexto / Pré-Condições: 
-* [Passageiro]((Léxico)-Passageiro) vê possibilidade de compartilhar uma [viagem](viagem) para baratear o [serviço](Servico) 
+* [Passageiro]((Léxico)-Passageiro) vê possibilidade de compartilhar uma [viagem](viagem) para baratear o serviço
 * [Passageiro]((Léxico)-Passageiro) seleciona [destino]((léxico)-destino-final) e quantidade de lugares
 * [C031 - Fazer Login](fazer-login-no-aplicativo-de-passageiros)
 
@@ -36,7 +36,7 @@
 * [Carro]((Léxico)-carro), [Celular](Smartphone), [Aplicativo](Aplicativo), Conexão com internet
 
 ### Episódios: 
-* [Passageiro]((Léxico)-Passageiro) insere o local de partida e [destino]((léxico)-destino-final)
+* [Passageiro]((Léxico)-Passageiro) insere o [local de partida]((léxico)-local-de-partida) e [destino]((léxico)-destino-final)
 * [Passageiro]((Léxico)-Passageiro) visualiza a descrição do serviço Uber Pool
 * [Passageiro]((Léxico)-Passageiro) visualiza o preço cobrado pelo serviço
 * [Passageiro]((Léxico)-Passageiro) visualiza o tempo estimado da [viagem](viagem)
