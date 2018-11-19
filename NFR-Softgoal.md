@@ -32,7 +32,7 @@ Este documento tem o propósito de mostrar como os critérios de qualidade da Ub
 
 ## 3. Metodologia
 
-Inicialmente, o grupo se dividiu, para possibilitar uma abordagem de mais requisitos não funcionais, de diferentes temas. Alguns integrantes obtiveram uma base sólida nas primeiras versões do NFR, permitindo que estas fossem evoluídas para versões posteriores. Alguns modelos iniciais não alcançaram o objetivo de um NFR, o que resultou na inviabilidade de serem evoluídos. Para a realização dos NFRs, foi utilizada a ferramenta Leaf 2.0, disponível em http://www.cs.toronto.edu/~amgrubb/leaf-2.0/Tool.html.
+Inicialmente, o grupo se dividiu, para possibilitar uma abordagem de mais requisitos não funcionais, de diferentes temas. Alguns integrantes obtiveram uma base sólida nas primeiras versões do NFR, permitindo que estas fossem evoluídas para versões posteriores. Alguns modelos iniciais não alcançaram o objetivo de um NFR, o que resultou na inviabilidade de serem evoluídos. Para a realização dos NFRs, foi utilizada a ferramenta draw.io.
 
 ## 4. NFRs
 
