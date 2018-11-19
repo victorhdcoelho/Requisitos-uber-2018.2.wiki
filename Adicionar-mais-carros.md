@@ -55,7 +55,7 @@
 * O [Motorista]((léxico)-motorista) informa as principais informações do novo [carro]((léxico)-carro) a ser [cadastrado](cadastrar-carro-de-motorista): fabricante, o modelo, o ano, a placa do veículo e sua cor exterior
 
 ### Pós-Condições:
-* Carro é avaliado pela Uber
+* [Carro]((léxico)-carro) é avaliado pela [Uber]((léxico)-uber)
 
 ### Restrições: 
 * O [Motorista]((léxico)-motorista) deve ter um [perfil](criar-perfil-de-motoristas) para adicionar o [carro]((léxico)-carro)
