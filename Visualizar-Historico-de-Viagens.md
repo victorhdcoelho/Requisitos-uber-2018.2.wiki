@@ -33,11 +33,11 @@
 ## Cenário 044 - Visualizar histórico de viagens - V1.1
 
 ### Objetivo: 
-* Visualizar histórico de (viagens)[viagem]
+* Visualizar histórico de [viagens](viagem)
 
 ### Contexto: 
 * [C031 - Fazer Login](fazer-login-no-aplicativo-de-passageiros)
-* [Passageiro]((léxico)-passageiro) deseja ver seu histórico de (viagens)[viagem]
+* [Passageiro]((léxico)-passageiro) deseja ver seu histórico de [viagens](viagem)
 * [Passageiro]((léxico)-passageiro) está com o [aplicativo](aplicativo) aberto na tela inicial
 
 ### Atores: 
@@ -49,11 +49,11 @@
 ### Episódios:
 * [Passageiro]((léxico)-passageiro) abre o [menu lateral]((léxico)-menu)
 * [Passageiro]((léxico)-passageiro) seleciona opção "Minhas Viagens"
-* [Passageiro]((léxico)-passageiro) tem acesso a lista de (viagens)[viagem] feitas exibindo algumas informações
-* [Passageiro]((léxico)-passageiro) clica na (viagem)[viagem] desejada
+* [Passageiro]((léxico)-passageiro) tem acesso a lista de [viagens](viagem) feitas exibindo algumas informações
+* [Passageiro]((léxico)-passageiro) clica na [viagem](viagem) desejada
 
 ### Pós-Condições:
-* [Passageiro]((léxico)-passageiro) tem acesso a diversas informações e recibo da (viagem)[viagem]
+* [Passageiro]((léxico)-passageiro) tem acesso a diversas informações e recibo da [viagem](viagem)
 
 ### Restrições: 
 * O [passageiro]((léxico)-passageiro) não pode interagir com outras áreas do [aplicativo](aplicativo) enquanto o [menu]((léxico)-menu) está aberto
