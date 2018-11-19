@@ -35,7 +35,7 @@
 
 ### Contexto / Pré-Condições: 
 
-* Ainda no veículo do [motorista]((Léxico)-Motorista)
+* Ainda no [veículo]((léxico)-carro) do [motorista]((Léxico)-Motorista)
 * [C043 - Realizar Viagem](realizar-viagem)
 * [Passageiro]((Léxico)-Passageiro) deseja dar gorjeta ao [motorista]((Léxico)-Motorista)
 
