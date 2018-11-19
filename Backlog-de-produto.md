@@ -71,7 +71,7 @@ Viagem| Pré viagem| US031 | Motorista| Cancelar viagem solicitada | Para que po
 Viagem| Pré viagem| US032 | Empresa| Notificar motorista da forma de pagamento escolhida pelo passageiro| Para que ele consiga troco no caso de dinheiro|...|2| Must| [ST01](StoryTelling) |
 Viagem| Pré viagem| US033 | Passageiro| Ver informações do motorista que aceitou a viagem| Para que consiga ver a avaliação e com isso cancelar ou não a viagem|...|2|Must| [ST01](StoryTelling) |
 Recursos Adicionais| Perfil Familiar| US034| Passageiro| Criar um perfil familiar| Monitorar as viagens da minha família | ...| 8| Must| [ST01](StoryTelling) |
-Recursos Adicionais  | Local Salvo | US054 | Passageiro | Salvar local | Selecioná-lo facilmente ao fazer uma nova viagem | ... | 5 | Could | [Cenário 004](Adicionar-Local-Salvo)
+Recursos Adicionais  | Local Salvo | US035 | Passageiro | Salvar local | Selecioná-lo facilmente ao fazer uma nova viagem | ... | 5 | Could | [Cenário 004](Adicionar-Local-Salvo)
 Viagem| Pré viagem/ Pós viagem| US036| Passageiro| Justificar motivo do cancelamento via app| Para que possa ou não ter o dinheiro devolvido| ...|8|Must| [ST01](StoryTelling) |
 Recursos Adicionais| Plano de Trabalho| US037| Motorista| O motorista tem que ser capaz de colocar seu plano de trabalho no aplicativo e assim o aplicativo fazer os calculos em cima de todas as corridas que ele fez| Para que ele possa ter controle melhor sobre aquilo que tem que fazer na uber para alcançar seus objetivos| ...|13|Should| [ST01](StoryTelling) |
 Recursos Adiconais| Forma de Pagamento| US038| Passageiro| Adicionar mais formas de pagamento| Para que haja mais flexibilidade na hora de pagar as corridas| ...| 13 |Should| [ST01](StoryTelling) |
