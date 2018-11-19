@@ -55,63 +55,69 @@
 ## US010 - Avaliar o motorista
 - [ ] Quando há corridas não avaliadas, um pop-up de avaliação deve aparecer na tela inicial do aplicativo
 - [ ] Uma corrida pode não conter uma avaliação, mas uma avaliação necessariamente contém uma corrida
-- [ ] Só está disponível no aplicativo do passageiro
-- [ ] O passageiro tem que ter acesso as informaçẽos da corrida e na mesma tela poder avaliar de 1 a 5 estrelas o rendimento do motorista naquela corrida.
-- [ ] O passageiro tem que conseguir ver todas as informações na tela sem ter que dar scroll na página para isso;
+- [ ] A opção só está disponível no aplicativo do passageiro
+- [ ] O passageiro tem que ter acesso as informações da corrida e na mesma tela poder avaliar de 1 a 5 estrelas o rendimento do motorista naquela corrida.
+- [ ] As informações devem ser mostradas na tela respeitando o seu limite (sem a opção de scroll).
 - [ ] As informações devem ser de fácil entendimento e de fácil leitura.
 - [ ] A informações não podem constrastar muito com a paleta de cores do app.
-- [ ] Caso a corrida tenha tido uma avaliação muito baixo tem aparecer uma tela para que o passageiro possa falar o porque daquela avaliação.
+- [ ] Caso a corrida tenha tido uma avaliação muito baixa, deve ser mostrada uma tela para que o passageiro possa explicar o motivo. 
 
 ## US011 - Avaliar o passageiro
 - [ ] O motorista tem que ter acesso as informações da corrida após seu termino bem como uma barra de 1 a 5 estrelas para avaliar o rendimento do passageiro no seu carro durante a corrida.
 - [ ] O motorista tem que ver as infromações na tela de forma de fácil compreensão sem que haja a necessidade de links ou scroll na página para acessar essas informações.
 - [ ] As informações tem que está de fácil entendimento e de fácil leitura.
 - [ ] A informações não podem constrastar muito com a paleta de cores do app.
-- [ ] Caso a corrida tenha tido uma avaliação muito baixo tem aparecer uma tela para que o motorista possa falar o porque daquela avaliação.
+- [ ] Caso a corrida tenha tido uma avaliação muito baixa, deve ser mostrada uma tela para que o motorista posssa explicar o motivo.
 
 ## US012 - Visualizar minha avaliação média (Passageiro)
 - [ ] A avaliação média pode ser visualizada no topo do menu
 - [ ] A avaliação média deve conter duas casas decimais de precisão
 - [ ] A avaliação média deve ser escrita no formato (9,99)
+- [ ] A avaliação média deve estar no intervalo de 0,00 a 5,00.
 
 ## US013 - Visualizar minha avaliação média (Motorista)
 - [ ] A avaliação média pode ser visualizada no topo do menu
 - [ ] A avaliação média deve conter duas casas decimais de precisão
 - [ ] A avaliação média deve ser escrita no formato (9,99)
+- [ ] A avaliação média deve estar no intervalo de 0,00 a 5,00.
 
 ## US018 – Visualizar Perfil / Motorista
-
-- [ ] O usuário deve ter acesso ao perfil a partir do menu lateral.
+- [ ] Deve ser possível visualizar elogios feitos por passageiros.
+- [ ] Devem ser mostrados os comentários feitos pelos passageiros.
+- [ ] Devem ser mostradas as conquistas alcançadas pelo motorista.
 
 ## US019 – Sistema de Conquistas / Motorista
-
 - [ ] O usuário deve receber uma conquista quando o requisito para cumpri-la for terminado.
 - [ ] O usuário pode visualizar suas conquistas no seu perfil.
+- [ ] As conquistas devem estar dispoíveis para visualização dos passageiros.
 
 ## US020 -  Identificação por foto / Motorista
-
-- [ ] O sistema deve pedir uma foto ao motorista antes de cada viagem.
+- [ ] Deve ser pedido ao motorista uma foto de perfil ao se cadastrar no aplicativo.
+- [ ] Deve ser uma foto apenas do motorista, sem nenhuma outra pessoa no enquadramento, bem iluminada, com foco e boa resolução.
 
 ## US021 – Login por telefone / Passageiro
-
 - [ ] O sistema deve validar o número e a senha inseridos pelo usuário.
+- [ ] O sistema deve enviar um SMS com o código de verificação a ser inserido no momento do cadastro.
+- [ ] Deve haver a opção de receber o código de verificação através de ligação telefônica (sem custos).
 - [ ] O sistema deve mandar uma mensagem de erro caso o número ou a senha estejam incorretos.
 
 ## US022 – Login por rede social / Passageiro
-
 - [ ] O sistema deve validar o login na rede social e a senha inseridos pelo usuário.
 - [ ] O sistema deve mandar uma mensagem de erro caso o login da rede social ou a senha estejam incorretos.
 
 ## US023 – Receber Ajuda / Passageiro
-
-- [ ] O usuário pode entrar em contato com a empresa por e-mail.
+- [ ] A opção "Ajuda" deve estar no menu lateral do aplicativo. 
+- [ ] Deve ser mostrada a última viagem realizada.
+- [ ] Deve mostrar a opção de revisão do valor de viagens
+- [ ] Deve mostrar a opção de dúvidas sobre a conta e pagamento.
+- [ ] Deve mostrar a opção de acessibilidade.
+- [ ] Deve mostrar o guia do aplicativo, com tutoriais.
+- [ ] Deve mostrar a opção de visualizar o histórico de mensagens do suporte.
 
 ## US024 – Alterar configurações de privacidade / Passageiro
-
 Não tem critério de aceitação.
 
 ## US025 – Editar Conta
-
 - [ ] O usuário pode mudar seu nome.
 - [ ] O usuário pode mudar seu sobrenome.
 - [ ] O usuário pode mudar seu telefone.
