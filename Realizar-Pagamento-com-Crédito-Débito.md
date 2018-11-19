@@ -39,34 +39,34 @@
 ## Cenário 039 - Realizar Pagamento com Crédito/Débito - V1.1
 
 ### Objetivo: 
-* Pagar a corrida com Crédito/Débito
+* Pagar a (corrida)[viagem] com Crédito/Débito
 
 ### Contexto: 
-* O [Passageiro]((léxico)-passageiro) após solicitar o carro tem em sua disposição Cartões de Crédito/Débito como forma de pagamento
+* O [Passageiro]((léxico)-passageiro) após solicitar o [carro]((léxico)-carro) tem em sua disposição Cartões de Crédito/Débito como forma de pagamento
 * [C043 - Realizar Viagem](realizar-viagem)
 
 ### Atores: 
 * [Passageiro]((léxico)-passageiro)
 
 ### Recursos: 
-* Celular, [Aplicativo](aplicativo), Conexão com a Internet, cartão de Crédito/Débito
+* [Celular](smartphone), [Aplicativo](aplicativo), Conexão com a Internet, cartão de Crédito/Débito
 
 ### Episódios:  
 * [Passageiro]((léxico)-passageiro) é apresentado a tela de Pagamento
 * [Passageiro]((léxico)-passageiro) seleciona forma de pagamento com crédito/débito
-* [Passageiro]((léxico)-passageiro) aguardará o processamento do pagamento pela Uber
+* [Passageiro]((léxico)-passageiro) aguardará o processamento do pagamento pela [Uber]((léxico)-uber)
 
 ### Pós-Condições:
-* [Passageiro]((léxico)-passageiro) recebe retorno dos sistema Uber com o [pagamento com crédito/débito realizado]((léxico)-pagamento-com-crédito-débito-realizado)
+* [Passageiro]((léxico)-passageiro) recebe retorno do sistema [Uber]((léxico)-uber) com o [pagamento com crédito/débito realizado]((léxico)-pagamento-com-crédito-débito-realizado)
 
 ### Restrições: 
 * O [passageiro]((léxico)-passageiro) deve ter logado no aplicativo
-* O [passageiro]((léxico)-passageiro) deve ter solicitado Uber
+* O [passageiro]((léxico)-passageiro) deve ter solicitado [Uber]((léxico)-uber)
 
 ### Exceções: 
-* Celular deixa de funcionar
-* Aplicativo trava
-* Falha na transmissão de informações para a central de processamento Uber
+* [Celular deixa de funcionar](problemas-com-o-smartphone)
+* [Aplicativo trava](aplicativo-não-funciona)
+* Falha na transmissão de informações para a central de processamento [Uber]((léxico)-uber)
 * Pagamento recusado
 
 ### Referências:
