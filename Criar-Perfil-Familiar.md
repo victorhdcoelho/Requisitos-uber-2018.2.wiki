@@ -47,7 +47,7 @@ https://help.uber.com/pt_BR/h/eb8c3d1b-a604-41df-a0dc-2f45d8a2d5e9
 ### Contexto / Pré-Condições: 
 * [Passageiro]((léxico)-passageiro) deseja configurar um [perfil familiar]((léxico)-perfil-familiar)
 * [Passageiro]((léxico)-passageiro) está com o [aplicativo](aplicativo) aberto na tela inicial
-* C031 - Fazer login
+* [C031 - Fazer login](fazer-login-no-aplicativo-de-passageiros)
 
 ### Atores: 
 * [Passageiros]((léxico)-passageiro)
@@ -75,7 +75,7 @@ https://help.uber.com/pt_BR/h/eb8c3d1b-a604-41df-a0dc-2f45d8a2d5e9
 ### Exceções: 
 * [Celular deixa de funcionar](problemas-com-o-smartphone)
 * [Aplicativo trava](aplicativo-não-funciona)
-* Falha na transmissão de informações para a central de processamento Uber
+* Falha na transmissão de informações para a central de processamento Uber((léxico)-uber)
 * [Passageiro]((léxico)-passageiro) seleciona os contatos errados
 
 ### Referências:
