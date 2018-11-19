@@ -47,6 +47,9 @@
 * [Passageiro]((léxico)-passageiro) abre [menu lateral]((léxico)-menu), interagindo com o botão no canto superior esquerdo
 * [Menu]((léxico)-menu) aparece na barra lateral esquerda e ocupa quase a tela inteira
 
+### Pós-Condições:
+* [Passageiro]((léxico)-passageiro) pode acessar as opções disponíveis no [menu]((léxico)-menu)
+
 ### Restrições: 
 * O [passageiro]((léxico)-passageiro) não pode interagir com outras áreas do aplicativo enquanto o [menu]((léxico)-menu) está aberto
 * O [passageiro]((léxico)-passageiro) deve ter conexão com a internet
