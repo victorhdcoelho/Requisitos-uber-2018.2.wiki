@@ -1,3 +1,32 @@
+# Sumário
+[1. Introdução](#1-Introdução)
+
+[2. Objetivo](#2-Objetivo)
+
+[3. Metodologia](#3-Metodologia)
+
+[4. Product Backlog](#4-Product-Backlog)
+
+[5. Conclusão](#5-Conclusão)
+
+[6. Referências](#6-Referências)
+
+## 1. Introdução
+Este documento tem como objetivo apresentar os critérios de aceitação para as histórias dos usuários 
+presentes no product backlog do uber com foco em modelagem de requisitos para metodologia ágil.
+
+## 2. Objetivo
+Aplicar a modelagem de requisitos para o levantamento dos critérios de aceitação, que consistem em uma lista de critérios que precisam ser alcançados para que a User Story (USX) atenda os requisitos do usuário e seja aceita pelo Product Owner. Os critérios de aceitação contém informações adicionais que não foram inseridas nas users stories para não poluir o corpo principal do texto.
+
+## 3. Metodologia
+Cada integrante do grupo ficou responsável por uma parte das funcionalidades já levantadas anteriormente com a utilização da metodologia de priorização MoScoW, junto à modelagem por Cenários e Casos de Uso. A escolha das funcionalidades chaves para implementação na primeira sprint, se deu pelas necessidades básicas já notadas para a execução do aplicativo.
+
+
+
+
+
+
+
 ## US001 - Visualizar mapa da minha redondeza
 - [ ] O mapa deve utilizar a API do serviço de mapa do Google.
 - [ ] Mapa deve mostrar as vias principais.
@@ -327,3 +356,11 @@
 - [ ] Devem ser exibidos os tipos de carro para seleção do usuário.
 - [ ] Deve ser possível escolher o horário de início da viagem (para chegada do motorista).
 - [ ] Deve ser possível escolher a origem e o destino da viagem.
+
+
+## 5. Conclusão
+Dessa forma tornou-se possível realizar o levantamento das principais funcionalidades que podem ser implementadas na primeira sprint, que são funcionalidades relacionadas ao funcionamento básico do aplicativo, como pagamento, cadastro do motorista/passageiro, cadastro de automóveis e viagem no geral.
+
+## 6. Referências
+SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 20. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+
