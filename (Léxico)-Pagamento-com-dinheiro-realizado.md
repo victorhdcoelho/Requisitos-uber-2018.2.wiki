@@ -1,4 +1,4 @@
-## Léxico 29 - Pagamento com dinheiro realizado - V1.0
+## Léxico 029 - Pagamento com dinheiro realizado - V1.0
 
 ### Classificação
 * Estado
@@ -13,7 +13,7 @@
 ### Sinonimos 
 * Pagamento com Dinheiro Efetuado
 
-## Léxico 29 - Pagamento com dinheiro realizado - V1.1
+## Léxico 029 - Pagamento com dinheiro realizado - V1.1
 
 ### Classificação
 * Estado
