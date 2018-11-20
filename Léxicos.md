@@ -25,7 +25,7 @@ Este documento tem por finalidade apresentar os léxicos mais importantes, prese
 Inicialmente, os integrantes do grupo fizeram os léxicos correspondentes a cada cenário por qual estavam responsáveis. Depois, foram verificados quais léxicos estavam se repetindo, juntando-os em apenas um léxico.
 
 ## 4. Léxicos
-* [L01 - Aceitar]((léxico)-aceitar)
+* [L01 - Aceitar - Modelo não evoluído - Integrado ao L15]((léxico)-aceitar)
 * [L02 - Adicionar Forma de Pagamento]((léxico)-adicionar-forma-de-pagamento)
 * [L03 - Adicionar um código promocional]((léxico)-adicionar-um-código-promocional)
 * [L04 - Ajuda]((Léxico)-Ajuda)
@@ -34,14 +34,14 @@ Inicialmente, os integrantes do grupo fizeram os léxicos correspondentes a cada
 * [L07 - Aplicativo não Funciona](aplicativo-não-funciona)
 * [L08 - Avaliação do Motorista](avaliação-do-motorista)
 * [L09 - Avaliação do Passageiro](avaliação-do-passageiro)
-* [L10 - Avaliar]((léxico)-avaliar)
+* [L10 - Avaliar - Modelo não evoluído - Integrado ao L08 e L09]((léxico)-avaliar)
 * [L11- Carro]((léxico)-carro)
 * [L12- Cancelar Viagem](cancelar-viagem)
 * [L13 - Chamar um Uber]((léxico)-chamar-um-uber)
 * [L14 - Código Promocional Aceito]((léxico)-código-promocional-aceito)
 * [L15 - Confirmar Viagem]((léxico)-confirmar-viagem)
 * [L16 - Conta]((léxico)-conta)
-* [L17 - Corrida]((léxico)-corrida)
+* [L17 - Corrida - Modelo não evoluído - Integrado ao L47]((léxico)-corrida)
 * [L18 - Destino Final]((Léxico)-Destino-Final)
 * [L19 - Detalhes da Viagem]((Léxico)Detalhes-da-Viagem)
 * [L20 - Dirigir]((léxico)-dirigir)
