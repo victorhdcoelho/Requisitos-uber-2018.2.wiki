@@ -1,4 +1,4 @@
-## Léxico 28 - Pagamento com crédito/débito realizado - V1.0
+## Léxico 028 - Pagamento com crédito/débito realizado - V1.0
 ### Classificação
 * Estado
 
@@ -12,7 +12,7 @@
 ### Sinonimos 
 * Pagamento com crédito/débito Efetuado
 
-## Léxico 28 - Pagamento com crédito/débito realizado - V1.1
+## Léxico 028 - Pagamento com crédito/débito realizado - V1.1
 ### Classificação
 * Estado
 
