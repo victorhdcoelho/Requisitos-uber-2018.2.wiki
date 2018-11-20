@@ -19,8 +19,8 @@ Viagem| Pré viagem| US033 | Passageiro| Ver informações do motorista que acei
 Viagem| Pré viagem/ Pós viagem| US036| Passageiro| Justificar motivo do cancelamento via app| Para que possa ou não ter o dinheiro devolvido| ...|8|Must| [ST01](StoryTelling) |
 | Viagem | Mapa | US040 | Motorista | Visualizar o local do meu Passageiro | Ter a localização ideal para buscá-lo | ... | 3 | Must | [QST01](Questionário) | |
 | Viagem | Mapa | US041 | Motorista | Visualizar o melhor trajeto | Realizar os trajetos de viagem rapidamente  | ... | 5 | Should | [QST01](Questionário) |
-Viagem | Pré-viagem | US055 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... |  | Must | [UC12](SelecaoCarros) / [Cenário 035](escolher-o-tipo-de-carro)
-Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... |  | Must | [UC02](Caso_de_uso_passageiro_agenda_viagem) | 
+Viagem | Pré-viagem | US053 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... |  | Must | [UC12](SelecaoCarros) / [Cenário 035](escolher-o-tipo-de-carro)
+Viagem | Pré-viagem | US057 | Passageiro | Agendar viagem | Me programar | ... |  | Must | [UC02](Caso_de_uso_passageiro_agenda_viagem) | 
 
 ## Viagem
 - [US01 - Visualizar mapa da minha redondeza](#US01-Visualizar-mapa-da-minha-redondeza)
@@ -42,6 +42,7 @@ Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... 
 - [US36 - Justificar o motivo do cancelamento](#US36-Justificar-o-motivo-do-cancelamento)
 - [US40 - Visualizar o local do meu passageiro ](#US40-Visualizar-o-local-do-meu-passageiro)
 - [US41 - Visualizar o melhor trajeto](#US41-Visualizar-o-melhor-trajeto)
+- [US53 - Escolher tipo de carro](US53-Escolher-tipo-de-carro)
 - [US55 - Relatar um acidente](#US55-Relatar-um-acidente)
 - [US56 - Solicitar revisão de valores ou taxas](#US56-Solicitar-revisão-de-valores-ou-taxas)
 
@@ -150,6 +151,12 @@ Viagem | Pré-viagem | US056 | Passageiro | Agendar viagem | Me programar | ... 
 
 ## US41 - Visualizar o melhor trajeto
 - [ ] Via GPS, deve-se recomendar o melhor trajeto da viagem, como menor tempo de viagem, menos trânsito e etc.
+
+## US53 - Escolher tipo de carro
+- [ ] As opções de carro devem ser exibidas após o usuário escolher a origem e o destino da viagem.
+- [ ] Devem ser exibidas as opções de carro disponíveis na sua região.
+- [ ] Cada tipo de carro deve possuir um ícone o caracterizando.
+- [ ] Deve ser exibido o preço de cada tipo de carro abaixo do ícone.
 
 ## US55 - Relatar um acidente
 - [ ] O usuário deve poder inserir detalhes sobre data, local, envolvidos e detalhes adicionais
