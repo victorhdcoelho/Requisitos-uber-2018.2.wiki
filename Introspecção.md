@@ -27,6 +27,9 @@ A técnica de introspecção foi escolhida por alguns integrantes do grupo. Esse
 
 ![INT01](https://image.ibb.co/f1DfQL/Introspec-o-Formas-de-Pagamento.png)
 
+### INT02
+[Audio](https://vocaroo.com/i/s1GOGUNPw87t)
+
 ### INT03 - Perspectiva do Passageiro
 Quanto ao passageiro
 
