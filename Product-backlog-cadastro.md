@@ -9,7 +9,7 @@ Cadastro | Perfil | US054 | Passageiro | Me cadastrar com meu número de celular
 - [US42 - Cadastrar Veículo](#US42-Cadastrar-Veículo)
 - [US43 - Cadastrar mais veículos](#US43-Cadastrar-mais-veículos)
 - [US46 - Cadastrar um conta da UBER como Motorista](#US46-Cadastrar-um-conta-da-UBER-como-Motorista)
-- [US54 - Me cadastrar com meu número de celular](US54-Me-cadastrar-com-meu-número-de-celular)
+- [US54 - Me cadastrar com meu número de celular](#US54-Me-cadastrar-com-meu-número-de-celular)
 
 ## US42 - Cadastrar Veículo
 - [ ] Cadastrar o veículo do Motorista preenchendo os critérios: Fabricante, Modelo, Ano, Placa, Cor
