@@ -1,4 +1,4 @@
-## Léxico 32 - Pagamento realizado - V1.0
+## Léxico 032 - Pagamento realizado - V1.0
 ### Classificação
 * Estado
 
@@ -12,7 +12,7 @@
 ### Sinonimos 
 * Pagamento Efetuado
 
-## Léxico 32 - Pagamento realizado - V1.1
+## Léxico 032 - Pagamento realizado - V1.1
 ### Classificação
 * Estado
 
