@@ -7,7 +7,7 @@
 
 ![INT01](https://image.ibb.co/f1DfQL/Introspec-o-Formas-de-Pagamento.png)
 
-## INT02 - Perspectiva do Passageiro
+## INT03 - Perspectiva do Passageiro
 Quanto ao passageiro
 
 GPS:
