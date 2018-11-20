@@ -25,7 +25,6 @@
 
 ### Impacto
 * O Pagamento com Dinheiro é realizado quando o [passageiro]((léxico)-passageiro) repassa o dinheiro para o motorista uber: ESTADO – Pagamento com dinheiro realizado.
-* Após o pagamento com dinheiro ser realizado, a viagem pode ser finalizada.
 
 ### Sinonimos 
 * Pagamento com Dinheiro Efetuado
