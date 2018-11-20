@@ -1,4 +1,4 @@
-## Léxico 30 - Pagamento com paypal realizado - V1.0
+## Léxico 030 - Pagamento com paypal realizado - V1.0
 ### Classificação
 * Estado
 
@@ -13,7 +13,7 @@
 * Pagamento com Paypal Efetuado
 
 
-## Léxico 30 - Pagamento com paypal realizado - V1.1
+## Léxico 030 - Pagamento com paypal realizado - V1.1
 ### Classificação
 * Estado
 
