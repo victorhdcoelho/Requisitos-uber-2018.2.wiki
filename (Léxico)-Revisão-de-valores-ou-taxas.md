@@ -17,7 +17,7 @@
 * Correção de valores cobrados
 * Retificação do valor de uma viagem
 
-## Léxico 041 - Revisão de valores ou taxas - V1.0
+## Léxico 041 - Revisão de valores ou taxas - V1.1
 
 ### Classificação
 * Estado
