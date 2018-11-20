@@ -1,7 +1,7 @@
 ## Tabela Geral de Requisitos
 
-| ID | Requisito | Técnica | Presente no |
-| ---- | - | - | - |
+| ID | Requisito | Presente no |
+| ---- | - | - |
 |RF001| Realizar cadastro | AP e AM |
 |RF002| Efetuar login | AP e AM |
 |RF003| Editar o perfil de usuário | AP e AM |
@@ -87,8 +87,8 @@
 
 ## Tabela de Requisitos Não Funcionais
 
-| ID | Requisito | Técnica | Presente no |
-| ---- | - | - | - |
+| ID | Requisito |Presente no |
+| ---- | - | - |
 |RNF001| Plataforma segura |  |
 |RNF002| Autenticação de usuário |  |
 |RNF003| Facilidade de uso |
