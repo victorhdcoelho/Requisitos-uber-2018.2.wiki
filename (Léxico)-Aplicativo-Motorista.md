@@ -9,7 +9,7 @@
 * Responsável da comunicação entre [Motorista]((Léxico)-Motorista) com [Passageiro]((Léxico)-Passageiro) e [Motorista]((Léxico)-Motorista) com a [UBER]((léxico)-uber)
 
 ### Impacto
-* Informa as solicitações de [viagens](Viagem) do [passageiro]((Léxico)-Passageiro) ao [Motorista]((Léxico)-Motorista).
+* Informa as [solicitações de viagens]((léxico)-chamar-um-uber) do [passageiro]((Léxico)-Passageiro) ao [Motorista]((Léxico)-Motorista).
 * Informa as trajetórias das [corridas](Viagem) via GPS.
 * O Programa permite o [cadastro](Cadastrar-Carro-de-Motorista) de um ou mais [carros]((Léxico)-carro).
 * Apresenta as opções de [forma de pagamento]((Léxico)-Forma-de-pagamento-definida) por [cartão crédito/débito]((Léxico)-pagamento-com-crédito-débito-realizado).
