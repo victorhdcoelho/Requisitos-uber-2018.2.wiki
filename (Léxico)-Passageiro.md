@@ -1,21 +1,17 @@
-# Passageiro
+## L033 - Passageiro - V1.0
 
 ### Classificação
 * Sujeito
 
 ### Noção
-* Pessoa que utiliza os serviços Uber.
-* Responsável por escolher a forma de pagamentos.
-* Responsável por solicitar o Uber.
-* Responsável por realizar pagamento.
-* Responsável por inserir código promocional.
+* Pessoa que utiliza os serviços [Uber]((léxico)-uber).
 
 ### Impacto
-* O Passageiro realiza as tarefas: Escolher o método de pagamento, definir um
-método de pagamento favorito, definir o trajeto, definir o tipo carro, possuir código
-promocional, inserir código promocional.
+* O [passageiro]((léxico)-passageiro) é responsável por escolher a forma de pagamento.
+* O [passageiro]((léxico)-passageiro) é responsável por [solicitar o Uber]((léxico)-chamar-um-uber).
+* O [passageiro]((léxico)-passageiro) é responsável por [realizar pagamento]((Léxico)-Realizar-um-pagamento).
+* O [passageiro]((léxico)-passageiro) é responsável por [inserir código promocional]((Léxico)-Adicionar-um-código-promocional).
 
 
-
-### Sinonimos 
-* Passageiro
+### Sinônimos 
+* Passageiros
