@@ -24,7 +24,7 @@
 ### Impacto
 * Ao sair do [local de partida]((léxico)-local-de-partida) e fazer a [corrida](viagem) o [passageiro]((léxico)-passageiro) é entregue no [destino final]((léxico)-destino-final)
 * O [passageiro]((léxico)-passageiro) define o [destino final]((léxico)-destino-final) antes do começo da [viagem](viagem)
-* Ao ser entregue no [destino final]((léxico)-destino-final) a [viagem é finalizada]((léxico)-viagem-finalizada)
+* Ao ser entregue no [destino final]((léxico)-destino-final) a [viagem é finalizada](viagem-finalizada)
 
 ### Sinonimos 
 * Local de entrega do passageiro
