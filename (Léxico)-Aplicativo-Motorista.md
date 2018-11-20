@@ -16,7 +16,7 @@
 * Apresenta a opção de [transferência]((Léxico)-repassar) de ganhos a [UBER]((léxico)-uber).
 * Recebe as [avaliações](Avaliação-dos-Passageiros) dos seus [passageiros]((Léxico)-Passageiro).
 * Executa as [avaliações](Avaliação-dos-Motoristas) dos seus [passageiros]((Léxico)-Passageiro).
-* Apresenta [ajuda]((Léxico)-Ajuda) e dicas aos [motoristas]((Léxico)-Motorista) sobre o uso do aplicativo.
+* Apresenta [ajuda]((Léxico)-Ajuda) e dicas aos [motoristas]((Léxico)-Motorista) sobre o uso do [aplicativo](aplicativo).
 
 
 ### Sinônimos 
