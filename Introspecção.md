@@ -100,3 +100,7 @@ Menu lateral – Configurações – privacidade
 ## 5. Conclusões
 
 A técnica de instrospecção se mostrou muito produtiva e prática. A experiência como usuários do serviço Uber também influenciou bastante no resultado, o que pode ser percebido pelo elevado número de requisitos funcionais obtidos. No entanto, a técnica se mostrou falha quanto à elicitação de requisitos não funcionais.
+
+## 6. Referências
+
+* SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
