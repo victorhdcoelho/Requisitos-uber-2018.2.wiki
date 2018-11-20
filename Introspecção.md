@@ -4,10 +4,18 @@
 |18/11/2018|1.1|Adição de introspecção sobre perspectiva do passageiro | Rômulo Souza |
 |19/11/2018|1.2|Criação de tópicos para a página| Rômulo Souza |
 
+### Sumário
+1. [Introdução](#1-Introdução)
+2. [Objetivo](#2-Objetivo)
+3. [Metodologia](#3-Metodologia)
+4. [Introspecções](#4-Introspecções)
+5. [Conclusão](#5-Conclusão)
+6. [Referências](#6-Referências)
+
 ## 1. Introdução
 Introspecção é uma das técnicas de elicitação de requisitos. É uma técnica simples, que pode ser realizada por qualquer integrante do grupo, mas que, se realizada da forma correta, pode ser muito rica e gerar bons requisitos.
 
-## 2. Objetivos
+## 2. Objetivo
 Este documento tem por finalidade apresentar os requisitos funcionais elicitados pela técnica de introspecção.
 
 ## 3. Metodologia
@@ -97,7 +105,7 @@ Menu lateral – Configurações – privacidade
 - Deve ser possível sincronizar o calendário do celular com o aplicativo (não existe mais) 
 - Deve ser possível exluir a conta do usuário 
 
-## 5. Conclusões
+## 5. Conclusão
 
 A técnica de instrospecção se mostrou muito produtiva e prática. A experiência como usuários do serviço Uber também influenciou bastante no resultado, o que pode ser percebido pelo elevado número de requisitos funcionais obtidos. No entanto, a técnica se mostrou falha quanto à elicitação de requisitos não funcionais.
 
