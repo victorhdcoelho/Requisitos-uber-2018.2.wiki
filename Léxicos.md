@@ -25,7 +25,7 @@ Este documento tem por finalidade apresentar os léxicos mais importantes, prese
 Inicialmente, os integrantes do grupo fizeram os léxicos correspondentes a cada cenário por qual estavam responsáveis. Depois, foram verificados quais léxicos estavam se repetindo, juntando-os em apenas um léxico.
 
 ## 4. Léxicos
-* [L01 - Aceitar - Modelo não evoluído - Integrado ao L15]((léxico)-aceitar)
+* [L01 - Aceitar]((léxico)-aceitar) - Modelo não evoluído - Integrado ao L15
 * [L02 - Adicionar Forma de Pagamento]((léxico)-adicionar-forma-de-pagamento)
 * [L03 - Adicionar um código promocional]((léxico)-adicionar-um-código-promocional)
 * [L04 - Ajuda]((Léxico)-Ajuda)
