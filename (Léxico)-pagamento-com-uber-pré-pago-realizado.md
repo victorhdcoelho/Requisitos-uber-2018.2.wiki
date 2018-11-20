@@ -1,4 +1,4 @@
-## Léxico 31 - Pagamento com uber pré-pago realizado - V1.0
+## Léxico 031 - Pagamento com uber pré-pago realizado - V1.0
 
 ### Classificação
 * Estado
@@ -13,7 +13,7 @@
 ### Sinonimos 
 * Pagamento com uber pré-pago Efetuado
 
-## Léxico 31 - Pagamento com uber pré-pago realizado - V1.1
+## Léxico 031 - Pagamento com uber pré-pago realizado - V1.1
 
 ### Classificação
 * Estado
