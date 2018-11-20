@@ -40,7 +40,6 @@ Trata-se de uma proposta de requisitos que se orienta pela especificação de me
 
 ## i*01 - Uber é pedido pelo passageiro 2.0
 ![](https://image.ibb.co/f3dkLL/index.png)
-[versão 1.0](istar_passageiro)
 
 ## i*02 - Passageiro faz reclamação
 ![](https://image.ibb.co/cvvq6V/SD-suporte-corrigido.png)
