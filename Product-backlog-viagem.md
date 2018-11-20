@@ -19,8 +19,9 @@ Viagem| Pré viagem| US033 | Passageiro| Ver informações do motorista que acei
 Viagem| Pré viagem/ Pós viagem| US036| Passageiro| Justificar motivo do cancelamento via app| Para que possa ou não ter o dinheiro devolvido| ...|8|Must| [ST01](StoryTelling) |
 | Viagem | Mapa | US040 | Motorista | Visualizar o local do meu Passageiro | Ter a localização ideal para buscá-lo | ... | 3 | Must | [QST01](Questionário) | |
 | Viagem | Mapa | US041 | Motorista | Visualizar o melhor trajeto | Realizar os trajetos de viagem rapidamente  | ... | 5 | Should | [QST01](Questionário) |
-Viagem | Pré-viagem | US053 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... |  | Must | [UC12](SelecaoCarros) / [Cenário 035](escolher-o-tipo-de-carro)
-Viagem | Pré-viagem | US057 | Passageiro | Agendar viagem | Me programar | ... |  | Must | [UC02](Caso_de_uso_passageiro_agenda_viagem) | 
+Viagem | Pré-viagem | US053 | Passageiro | Escolher tipo de carro | Usufruir de um serviço diferenciado | ... | 13 | Must | [UC12](SelecaoCarros) / [Cenário 035](escolher-o-tipo-de-carro)
+Ajuda| Viagem | US056 | Passageiro | Solicitar revisão de valores ou taxas | Solicitar a revisão dos valores ou taxas cobrados durante uma corrida| ... | 5 | Could| |
+Viagem | Pré-viagem | US057 | Passageiro | Agendar viagem | Me programar | ... | 5 | Must | [UC02](Caso_de_uso_passageiro_agenda_viagem) | 
 
 ## Viagem
 - [US01 - Visualizar mapa da minha redondeza](#US01-Visualizar-mapa-da-minha-redondeza)
