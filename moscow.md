@@ -35,8 +35,9 @@ Essa metodologia é muito rápida na hora da priorização do requistos e possui
 The DSDM Agile Project Framework (2014 Onwards), Disponível em: <
 [https://www.agilebusiness.org/content/moscow-prioritisation](https://www.agilebusiness.org/content/moscow-prioritisation) >    
 McIntyre. John, MoSCoW or Kano Models - how do you prioritize?, Disponível em: < [https://www.hotpmo.com/blog/moscow-kano-prioritize](https://www.hotpmo.com/blog/moscow-kano-prioritize) >      
-[https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos](https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos/)   
-[https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa](https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa)   
+Aranha. Frederico, Técnica MoSCoW na Priorização dos Requisitos Disponível em: <
+ [https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos](https://sitecampus.com.br/tecnica-moscow-na-priorizacao-dos-requisitos/) >   
+Costa. Flávio, Técnica MoSCoW na Priorização dos Requisitos, Disponível em: < [https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa](https://www.linkedin.com/pulse/t%C3%A9cnica-moscow-na-prioriza%C3%A7%C3%A3o-dos-requisitos-fl%C3%A1vio-costa) >   
 
 # ST1   
 |**ID**	| **Requisito**	| **Prioridade**| **Rastro** |
