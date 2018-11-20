@@ -2,12 +2,24 @@
 |----|------|---------|-----|
 |18/11/2018|1.0|Adição de introspecção sobre pagamento | Luciano Santos |
 |18/11/2018|1.1|Adição de introspecção sobre perspectiva do passageiro | Rômulo Souza |
+|19/11/2018|1.2|Criação de tópicos para a página| Rômulo Souza |
 
-## INT01 - Pagamento
+## 1. Introdução
+Introspecção é uma das técnicas de elicitação de requisitos. É uma técnica simples, que pode ser realizada por qualquer integrante do grupo, mas que, se realizada da forma correta, pode ser muito rica e gerar bons requisitos.
+
+## 2. Objetivos
+Este documento tem por finalidade apresentar os requisitos funcionais elicitados pela técnica de introspecção.
+
+## 3. Metodologia
+A técnica de introspecção foi escolhida por alguns integrantes do grupo. Esses integrantes a escolheram por causa que estes possuíam familiaridade com o serviço Uber. Para realizar a técnica, cada integrante mentalizou o funcionamento da aplicação, sobre um tema relacionado, e assim, escreveu as funcionalidades que julgaram existir. Além disso, alguns integrantes, após essa etapa, abriram o aplicativo e navegaram por ele, para verificar se havia algo a acrescentar.
+
+## 4. Introspecções
+
+### INT01 - Pagamento
 
 ![INT01](https://image.ibb.co/f1DfQL/Introspec-o-Formas-de-Pagamento.png)
 
-## INT03 - Perspectiva do Passageiro
+### INT03 - Perspectiva do Passageiro
 Quanto ao passageiro
 
 GPS:
@@ -84,3 +96,7 @@ Menu lateral – Configurações – privacidade
 - Deve ser possível alterar as preferências das notificações 
 - Deve ser possível sincronizar o calendário do celular com o aplicativo (não existe mais) 
 - Deve ser possível exluir a conta do usuário 
+
+## 5. Conclusões
+
+A técnica de instrospecção se mostrou muito produtiva e prática. A experiência como usuários do serviço Uber também influenciou bastante no resultado, o que pode ser percebido pelo elevado número de requisitos funcionais obtidos. No entanto, a técnica se mostrou falha quanto à elicitação de requisitos não funcionais.
