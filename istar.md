@@ -38,35 +38,35 @@ Trata-se de uma proposta de requisitos que se orienta pela especificação de me
 </p>
 
 
-## 1 - Uber é pedido pelo passageiro 2.0
+## i*01 - Uber é pedido pelo passageiro 2.0
 ![](https://image.ibb.co/f3dkLL/index.png)
 [versão 1.0](istar_passageiro)
 
-## 2 - Passageiro faz reclamação
+## i*02 - Passageiro faz reclamação
 ![](https://image.ibb.co/cvvq6V/SD-suporte-corrigido.png)
 
-## 3 - Cancelamento de Viagem
+## i*03 - Cancelamento de Viagem
 ![](http://i63.tinypic.com/512gpy.png)
 
-## 4 - Cancelamento de Viagem - Passageiro
+## i*04 - Cancelamento de Viagem - Passageiro
 ![](https://image.ibb.co/eXMSZf/index.png)
 
-## 5 - Avaliação do Passageiro
+## i*05 - Avaliação do Passageiro
 ![](https://image.ibb.co/eU3ruf/avaliacao.png)
 
-## 6 - Uber é pedido pelo passageiro
+## i*06 - Uber é pedido pelo passageiro
 ![](https://preview.ibb.co/e92y70/index.png)
 
-## 7 - Motorista 
+## i*07 - Motorista 
 ![](https://image.ibb.co/dBEvqq/SD.png)
 
-## 8 - Motorista
+## i*08 - Motorista
 ![](https://image.ibb.co/nesFqq/sr-uber.png)
 
-## 9 - Realizar Pagamento
+## i*09 - Realizar Pagamento
 ![](https://image.ibb.co/bQnvOA/pagamento-SD-V1.png)
 
-## 10 - Realizar pagamento
+## i*10 - Realizar pagamento
 ![](https://image.ibb.co/mTB5OA/pagamento-SR-V2.png)
 
 ## 5. Conclusão
