@@ -1,4 +1,4 @@
-[<img style="display: block; margin: 0 auto;" src="https://i.ibb.co/pKJvNcy/dda1983c-a4e9-44e6-885a-9d939bc024f8.jpg" width=300px height=200px align="middle">]()
+[<img style="display: block; margin: 0 auto;" src="https://image.ibb.co/bXvt9f/download.png" width=300px height=200px align="middle">]()
 
 ***
 
